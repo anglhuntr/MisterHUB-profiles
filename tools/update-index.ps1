@@ -7,6 +7,7 @@ $indexPath = Join-Path $root 'index.json'
 $index = Get-Content $indexPath -Raw -Encoding UTF8 | ConvertFrom-Json
 $listed = @{}
 foreach ($e in $index.profiles) {
+    if ($e.kind -notin 'app', 'game') { throw "kind must be app or game: $($e.id)" }
     if ($e.id -notmatch '^[a-z0-9-]{1,48}$') { throw "bad id: $($e.id)" }
     if ($listed.ContainsKey($e.id)) { throw "listed twice: $($e.id)" }
     $listed[$e.id] = $true
@@ -29,7 +30,7 @@ function Format-Value($v) {
     $s = $s.Replace('\', '\\').Replace('"', '\"')
     return '"' + $s + '"'
 }
-$fields = 'id', 'name', 'title', 'about', 'file', 'sha256', 'apps', 'icon', 'tested', 'group', 'source', 'license'
+$fields = 'id', 'name', 'title', 'about', 'file', 'sha256', 'apps', 'icon', 'tested', 'group', 'kind', 'source', 'license'
 $entries = foreach ($e in $index.profiles) {
     $lines = foreach ($k in $fields) {
         $v = $e.$k

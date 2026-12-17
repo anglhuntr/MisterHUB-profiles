@@ -1,0 +1,171 @@
+# Factorio's default keys. Source: Factorio Wiki, Controls (wiki.factorio.com/Controls).
+# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+[[profiles]]
+name = "Factorio"
+icon = "tabler:building-factory-2"
+base = "Base"
+apps = ["factorio"]
+
+[profiles.keypad]
+key_color = "#1C1710"
+text_color = "#FFF3E0"
+
+[profiles.lighting]
+color = "#FFA726"
+effect = "static"
+
+[[profiles.pages]]
+name = "Play"
+
+[[profiles.pages.keys]]
+key = 0
+icon = "tabler:map"
+label = "Map"
+color = "#FFA726"
+text_color = "#1C1710"
+action = { game_keys = "tab" }
+
+[[profiles.pages.keys]]
+key = 1
+icon = "tabler:flask"
+icon_color = "#FFA726"
+label = "Research"
+action = { game_keys = "t" }
+
+[[profiles.pages.keys]]
+key = 2
+icon = "tabler:chart-bar"
+icon_color = "#FFA726"
+label = "Stats"
+action = { game_keys = "p" }
+
+[[profiles.pages.keys]]
+key = 3
+icon = "tabler:topology-star-3"
+icon_color = "#FFA726"
+label = "Logistics"
+action = { game_keys = "l" }
+
+[[profiles.pages.keys]]
+key = 4
+icon = "tabler:template"
+icon_color = "#FFA726"
+label = "Blueprints"
+action = { game_keys = "b" }
+
+[[profiles.pages.keys]]
+key = 5
+icon = "train"
+icon_color = "#8BC34A"
+label = "Trains"
+action = { game_keys = "o" }
+
+[[profiles.pages.keys]]
+key = 6
+icon = "eye"
+icon_color = "#8BC34A"
+label = "Alt view"
+action = { game_keys = "alt" }
+
+[[profiles.pages.keys]]
+key = 7
+icon = "robot"
+icon_color = "#8BC34A"
+label = "Roboport"
+action = { game_keys = "alt+f" }
+
+[[profiles.pages.keys]]
+key = 8
+icon = "tabler:backpack"
+icon_color = "#8BC34A"
+label = "Character"
+action = { game_keys = "e" }
+
+[[profiles.pages.keys]]
+key = 9
+icon = "tabler:dots"
+icon_color = "#8BC34A"
+label = "More"
+action = { page = "next" }
+
+[[profiles.pages]]
+name = "Build"
+
+[[profiles.pages.keys]]
+key = 0
+icon = "tabler:file-plus"
+icon_color = "#FFA726"
+label = "Blueprint"
+action = { game_keys = "alt+b" }
+
+[[profiles.pages.keys]]
+key = 1
+icon = "tabler:hammer-off"
+icon_color = "#FFA726"
+label = "Deconstruct"
+action = { game_keys = "alt+d" }
+
+[[profiles.pages.keys]]
+key = 2
+icon = "tabler:arrow-big-up-lines"
+icon_color = "#FFA726"
+label = "Upgrade"
+action = { game_keys = "alt+u" }
+
+[[profiles.pages.keys]]
+key = 3
+icon = "undo"
+icon_color = "#FFA726"
+label = "Undo"
+action = { game_keys = "ctrl+z" }
+
+[[profiles.pages.keys]]
+key = 4
+icon = "redo"
+icon_color = "#FFA726"
+label = "Redo"
+action = { game_keys = "ctrl+y" }
+
+[[profiles.pages.keys]]
+key = 5
+icon = "search"
+icon_color = "#8BC34A"
+label = "Search"
+action = { game_keys = "ctrl+f" }
+
+[[profiles.pages.keys]]
+key = 6
+icon = "tabler:target-arrow"
+icon_color = "#8BC34A"
+label = "Artillery"
+action = { game_keys = "alt+t" }
+
+[[profiles.pages.keys]]
+key = 7
+icon = "tabler:bolt"
+icon_color = "#8BC34A"
+label = "Discharge"
+action = { game_keys = "alt+y" }
+
+[[profiles.pages.keys]]
+key = 8
+icon = "pause"
+icon_color = "#8BC34A"
+label = "Pause"
+action = { game_keys = "pause" }
+
+[[profiles.pages.keys]]
+key = 9
+icon = "tabler:arrow-back-up"
+icon_color = "#8BC34A"
+label = "Back"
+action = { page = 1 }
+
+[profiles.dial]
+label = "Zoom"
+screen = "cpu"
+turn = { scroll = 1 }
+
+[profiles.knobs.right]
+label = "Rotate"
+turn = { clockwise = { game_keys = "r" }, anticlockwise = { game_keys = "shift+r" } }

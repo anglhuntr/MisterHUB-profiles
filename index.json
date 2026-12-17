@@ -2,6 +2,51 @@
   "version": 1,
   "profiles": [
     {
+      "id": "media",
+      "name": "Media",
+      "title": "Media",
+      "about": "Play, pause and skip in any player, see what's playing, seek, mute and change the speakers. The dial shows the cover and turns the volume.",
+      "file": "profiles/media.toml",
+      "sha256": "16d1ccf1de95212356a54bf865c6b83dfcdb4d6ecd69adf02769585d7e738df5",
+      "apps": ["Spotify"],
+      "icon": "music",
+      "tested": true,
+      "group": "Everyday",
+      "kind": "app",
+      "source": "Windows' media controls",
+      "license": "MIT"
+    },
+    {
+      "id": "desktop",
+      "name": "Desktop",
+      "title": "Desktop and editing",
+      "about": "Copy, paste, undo and redo, save and find, snipping, files, the desktop and lock. The knobs scroll, undo and change tabs; the dial zooms.",
+      "file": "profiles/desktop.toml",
+      "sha256": "4147e730b3a91459c9ef5d4853bd330a37dbef2a197b1ffdb2c68972bae0d64f",
+      "apps": [],
+      "icon": "tabler:device-desktop",
+      "tested": true,
+      "group": "Everyday",
+      "kind": "app",
+      "source": "Windows' standard keyboard shortcuts",
+      "license": "MIT"
+    },
+    {
+      "id": "windows",
+      "name": "Windows",
+      "title": "File Explorer and desktop",
+      "about": "Turns on by itself in File Explorer and on the desktop: new folder, rename, copy, paste, delete and back on the keys, with Windows' own tools (snip, clipboard, emoji, Task Manager) on page 2.",
+      "file": "profiles/windows.toml",
+      "sha256": "663de728238187809e5a24eefcac5557a6d78b928a1d6fdeb3d27b41fabac274",
+      "apps": ["explorer"],
+      "icon": "tabler:folder",
+      "tested": false,
+      "group": "Everyday",
+      "kind": "app",
+      "source": "Windows' standard keyboard shortcuts",
+      "license": "MIT"
+    },
+    {
       "id": "teams",
       "name": "Teams",
       "title": "Microsoft Teams",
@@ -12,6 +57,7 @@
       "icon": "tabler:users-group",
       "tested": false,
       "group": "Calls",
+      "kind": "app",
       "source": "Microsoft's Teams shortcut article",
       "license": "MIT"
     },
@@ -26,6 +72,7 @@
       "icon": "tabler:video",
       "tested": false,
       "group": "Calls",
+      "kind": "app",
       "source": "Zoom's hot keys article",
       "license": "MIT"
     },
@@ -40,7 +87,23 @@
       "icon": "tabler:video",
       "tested": false,
       "group": "Calls",
+      "kind": "app",
       "source": "Google Meet Help",
+      "license": "MIT"
+    },
+    {
+      "id": "video-calls",
+      "name": "Video calls",
+      "title": "Video calls",
+      "about": "Teams and Zoom in one: a mute key that turns red while the mic is off, the mic's level on the dial, a key that lights up while a camera is on, and both apps' own shortcuts.",
+      "file": "profiles/video-calls.toml",
+      "sha256": "18ddd9f3acee1cb63d8ceb8a47984abe372136d82af5d5401f59e54546a5146a",
+      "apps": ["ms-teams", "Zoom"],
+      "icon": "tabler:video",
+      "tested": false,
+      "group": "Calls",
+      "kind": "app",
+      "source": "Microsoft's Teams shortcut article and Zoom's hot keys article",
       "license": "MIT"
     },
     {
@@ -54,6 +117,7 @@
       "icon": "tabler:message-chatbot",
       "tested": false,
       "group": "Calls",
+      "kind": "app",
       "source": "Discord's shortcut list, read through quotes of it",
       "license": "MIT"
     },
@@ -68,6 +132,7 @@
       "icon": "tabler:hash",
       "tested": false,
       "group": "Calls",
+      "kind": "app",
       "source": "Slack Help Center",
       "license": "MIT"
     },
@@ -82,6 +147,7 @@
       "icon": "tabler:file-text",
       "tested": false,
       "group": "Office",
+      "kind": "app",
       "source": "Microsoft's Word shortcut article",
       "license": "MIT"
     },
@@ -96,6 +162,7 @@
       "icon": "tabler:table",
       "tested": false,
       "group": "Office",
+      "kind": "app",
       "source": "Microsoft's Excel shortcut article",
       "license": "MIT"
     },
@@ -110,6 +177,7 @@
       "icon": "tabler:presentation",
       "tested": false,
       "group": "Office",
+      "kind": "app",
       "source": "Microsoft's PowerPoint shortcut articles",
       "license": "MIT"
     },
@@ -124,6 +192,7 @@
       "icon": "tabler:mail",
       "tested": false,
       "group": "Office",
+      "kind": "app",
       "source": "Microsoft's Outlook shortcut article",
       "license": "MIT"
     },
@@ -138,6 +207,7 @@
       "icon": "tabler:mail",
       "tested": false,
       "group": "Office",
+      "kind": "app",
       "source": "Microsoft's Outlook shortcut article",
       "license": "MIT"
     },
@@ -152,6 +222,7 @@
       "icon": "tabler:notebook",
       "tested": false,
       "group": "Office",
+      "kind": "app",
       "source": "Microsoft's OneNote shortcut article",
       "license": "MIT"
     },
@@ -166,6 +237,7 @@
       "icon": "tabler:notes",
       "tested": false,
       "group": "Office",
+      "kind": "app",
       "source": "Notion's shortcut page",
       "license": "MIT"
     },
@@ -180,6 +252,7 @@
       "icon": "tabler:file-type-pdf",
       "tested": false,
       "group": "Office",
+      "kind": "app",
       "source": "Adobe's Acrobat shortcut page",
       "license": "MIT"
     },
@@ -194,6 +267,7 @@
       "icon": "tabler:world",
       "tested": false,
       "group": "Browsers",
+      "kind": "app",
       "source": "Google's and Opera's shortcut pages",
       "license": "MIT"
     },
@@ -208,6 +282,7 @@
       "icon": "tabler:world",
       "tested": false,
       "group": "Browsers",
+      "kind": "app",
       "source": "Microsoft's Edge shortcut article",
       "license": "MIT"
     },
@@ -222,6 +297,7 @@
       "icon": "tabler:world",
       "tested": false,
       "group": "Browsers",
+      "kind": "app",
       "source": "Mozilla's Firefox shortcut article",
       "license": "MIT"
     },
@@ -236,6 +312,7 @@
       "icon": "tabler:code",
       "tested": false,
       "group": "Developer",
+      "kind": "app",
       "source": "VS Code's default keybindings",
       "license": "MIT"
     },
@@ -250,6 +327,7 @@
       "icon": "tabler:terminal-2",
       "tested": false,
       "group": "Developer",
+      "kind": "app",
       "source": "Microsoft Learn, Windows Terminal actions",
       "license": "MIT"
     },
@@ -264,6 +342,7 @@
       "icon": "tabler:brand-visual-studio",
       "tested": false,
       "group": "Developer",
+      "kind": "app",
       "source": "Microsoft Learn, Visual Studio default shortcuts",
       "license": "MIT"
     },
@@ -278,7 +357,23 @@
       "icon": "tabler:code",
       "tested": false,
       "group": "Developer",
+      "kind": "app",
       "source": "JetBrains' default Windows keymap",
+      "license": "MIT"
+    },
+    {
+      "id": "music",
+      "name": "Music",
+      "title": "Music",
+      "about": "Spotify and Apple Music: play, skip and seek, with Spotify's Like, search, shuffle and repeat. The dial shows the cover.",
+      "file": "profiles/music.toml",
+      "sha256": "e9479c790fa8b76e2ff6d0a6a5419107a7000fb36bc14b375f95bab8d4a66271",
+      "apps": ["spotify", "applemusic"],
+      "icon": "tabler:music",
+      "tested": false,
+      "group": "Video and audio",
+      "kind": "app",
+      "source": "Spotify's keyboard shortcuts and Apple's Keyboard shortcuts in Apple Music on Windows",
       "license": "MIT"
     },
     {
@@ -292,6 +387,7 @@
       "icon": "tabler:movie",
       "tested": false,
       "group": "Video and audio",
+      "kind": "app",
       "source": "VideoLAN wiki hotkeys table",
       "license": "MIT"
     },
@@ -306,6 +402,7 @@
       "icon": "tabler:broadcast",
       "tested": false,
       "group": "Video and audio",
+      "kind": "app",
       "source": "obs-websocket 5 protocol",
       "license": "MIT"
     },
@@ -320,6 +417,7 @@
       "icon": "tabler:movie",
       "tested": false,
       "group": "Video and audio",
+      "kind": "app",
       "source": "Adobe's Premiere Pro shortcut page",
       "license": "MIT"
     },
@@ -334,6 +432,7 @@
       "icon": "tabler:sparkles",
       "tested": false,
       "group": "Video and audio",
+      "kind": "app",
       "source": "Adobe's After Effects shortcut page",
       "license": "MIT"
     },
@@ -348,7 +447,23 @@
       "icon": "tabler:wave-square",
       "tested": false,
       "group": "Video and audio",
+      "kind": "app",
       "source": "Audacity manual",
+      "license": "MIT"
+    },
+    {
+      "id": "photoshop",
+      "name": "Photoshop",
+      "title": "Adobe Photoshop",
+      "about": "Tools, transform, deselect and colours on the keys; brush size, hardness and undo on the knobs; zoom on the dial.",
+      "file": "profiles/photoshop.toml",
+      "sha256": "52f0735e36d8da8a34d728af1a2a09f2eb68de5426f3f7c688f8923e42821967",
+      "apps": ["photoshop"],
+      "icon": "tabler:brush",
+      "tested": false,
+      "group": "Design and photos",
+      "kind": "app",
+      "source": "Adobe's Photoshop shortcut sheet",
       "license": "MIT"
     },
     {
@@ -362,6 +477,7 @@
       "icon": "tabler:photo",
       "tested": false,
       "group": "Design and photos",
+      "kind": "app",
       "source": "Adobe's Lightroom Classic shortcut page",
       "license": "MIT"
     },
@@ -376,6 +492,7 @@
       "icon": "tabler:vector-bezier",
       "tested": false,
       "group": "Design and photos",
+      "kind": "app",
       "source": "Adobe's Illustrator shortcut page",
       "license": "MIT"
     },
@@ -390,6 +507,7 @@
       "icon": "tabler:brush",
       "tested": false,
       "group": "Design and photos",
+      "kind": "app",
       "source": "GIMP 3 documentation",
       "license": "MIT"
     },
@@ -404,6 +522,7 @@
       "icon": "tabler:palette",
       "tested": false,
       "group": "Design and photos",
+      "kind": "app",
       "source": "Krita documentation",
       "license": "MIT"
     },
@@ -418,6 +537,7 @@
       "icon": "tabler:paint",
       "tested": false,
       "group": "Design and photos",
+      "kind": "app",
       "source": "Paint.NET documentation",
       "license": "MIT"
     },
@@ -432,6 +552,7 @@
       "icon": "tabler:vector",
       "tested": false,
       "group": "Design and photos",
+      "kind": "app",
       "source": "Figma Help Center",
       "license": "MIT"
     },
@@ -446,7 +567,23 @@
       "icon": "tabler:box",
       "tested": false,
       "group": "Design and photos",
+      "kind": "app",
       "source": "Blender manual",
+      "license": "MIT"
+    },
+    {
+      "id": "gaming",
+      "name": "Gaming",
+      "title": "Gaming",
+      "about": "For any game: Game Bar recording and screenshots, a mic mute, CPU and GPU temperatures and load, a timer, and the game's and Discord's volume on the knobs.",
+      "file": "profiles/gaming.toml",
+      "sha256": "86e0703b86bd81ea3ad781d82955900d5fa5c3091c3017e4613f3cb76b989462",
+      "apps": [],
+      "icon": "tabler:device-gamepad-2",
+      "tested": true,
+      "group": "Any game",
+      "kind": "game",
+      "source": "Microsoft's Xbox Game Bar keyboard shortcuts",
       "license": "MIT"
     },
     {
@@ -460,6 +597,7 @@
       "icon": "tabler:sword",
       "tested": false,
       "group": "Shooters and action",
+      "kind": "game",
       "source": "League of Legends Wiki, Controls and Hotkeys",
       "license": "MIT"
     },
@@ -474,6 +612,7 @@
       "icon": "tabler:car",
       "tested": false,
       "group": "Shooters and action",
+      "kind": "game",
       "source": "bisecthosting.com GTA V controls guide",
       "license": "MIT"
     },
@@ -488,6 +627,7 @@
       "icon": "tabler:sword",
       "tested": false,
       "group": "Shooters and action",
+      "kind": "game",
       "source": "Warframe Wiki, Controls",
       "license": "MIT"
     },
@@ -502,6 +642,7 @@
       "icon": "tabler:flame",
       "tested": false,
       "group": "Shooters and action",
+      "kind": "game",
       "source": "Official TF2 Wiki, List of default keys",
       "license": "MIT"
     },
@@ -516,6 +657,7 @@
       "icon": "tabler:shield",
       "tested": false,
       "group": "Shooters and action",
+      "kind": "game",
       "source": "switchbladegaming.com and magicgameworld.com Helldivers 2 guides",
       "license": "MIT"
     },
@@ -530,6 +672,7 @@
       "icon": "tabler:cpu",
       "tested": false,
       "group": "Shooters and action",
+      "kind": "game",
       "source": "Cyberpunk 2077 Wiki (Fextralife), Controls",
       "license": "MIT"
     },
@@ -544,6 +687,7 @@
       "icon": "tabler:horse",
       "tested": false,
       "group": "Shooters and action",
+      "kind": "game",
       "source": "mejoress.com RDR2 keyboard controls",
       "license": "MIT"
     },
@@ -558,6 +702,7 @@
       "icon": "tabler:tank",
       "tested": false,
       "group": "Shooters and action",
+      "kind": "game",
       "source": "defkey.com World of Tanks shortcuts",
       "license": "MIT"
     },
@@ -572,6 +717,7 @@
       "icon": "tabler:flame",
       "tested": false,
       "group": "Role-playing and MMOs",
+      "kind": "game",
       "source": "keyboardista.pages.dev Path of Exile 2 list",
       "license": "MIT"
     },
@@ -586,6 +732,7 @@
       "icon": "tabler:shield",
       "tested": false,
       "group": "Role-playing and MMOs",
+      "kind": "game",
       "source": "Warcraft Wiki and Engadget's shortcut list",
       "license": "MIT"
     },
@@ -600,6 +747,7 @@
       "icon": "tabler:wind",
       "tested": false,
       "group": "Role-playing and MMOs",
+      "kind": "game",
       "source": "magicgameworld.com Genshin Impact controls",
       "license": "MIT"
     },
@@ -614,6 +762,7 @@
       "icon": "tabler:rocket",
       "tested": false,
       "group": "Role-playing and MMOs",
+      "kind": "game",
       "source": "magicgameworld.com Honkai: Star Rail controls",
       "license": "MIT"
     },
@@ -628,6 +777,7 @@
       "icon": "tabler:bolt",
       "tested": false,
       "group": "Role-playing and MMOs",
+      "kind": "game",
       "source": "magicgameworld.com Zenless Zone Zero controls",
       "license": "MIT"
     },
@@ -642,6 +792,7 @@
       "icon": "tabler:wave-sine",
       "tested": false,
       "group": "Role-playing and MMOs",
+      "kind": "game",
       "source": "magicgameworld.com Wuthering Waves controls",
       "license": "MIT"
     },
@@ -656,6 +807,7 @@
       "icon": "tabler:sword",
       "tested": false,
       "group": "Role-playing and MMOs",
+      "kind": "game",
       "source": "gosunoob.com and Witcher 3 Wiki (Fextralife)",
       "license": "MIT"
     },
@@ -670,6 +822,7 @@
       "icon": "tabler:mountain",
       "tested": false,
       "group": "Role-playing and MMOs",
+      "kind": "game",
       "source": "magicgameworld.com Skyrim controls",
       "license": "MIT"
     },
@@ -684,6 +837,7 @@
       "icon": "tabler:dice-5",
       "tested": false,
       "group": "Role-playing and MMOs",
+      "kind": "game",
       "source": "bg3.wiki, Controls",
       "license": "MIT"
     },
@@ -698,6 +852,7 @@
       "icon": "tabler:flame",
       "tested": false,
       "group": "Role-playing and MMOs",
+      "kind": "game",
       "source": "segmentnext.com Diablo 4 keybinds",
       "license": "MIT"
     },
@@ -712,6 +867,7 @@
       "icon": "tabler:sword",
       "tested": false,
       "group": "Role-playing and MMOs",
+      "kind": "game",
       "source": "Old School RuneScape Wiki, Keyboard shortcuts",
       "license": "MIT"
     },
@@ -726,6 +882,7 @@
       "icon": "tabler:crystal-ball",
       "tested": false,
       "group": "Role-playing and MMOs",
+      "kind": "game",
       "source": "Console Games Wiki, FFXIV Controls",
       "license": "MIT"
     },
@@ -740,6 +897,7 @@
       "icon": "tabler:shield",
       "tested": false,
       "group": "Role-playing and MMOs",
+      "kind": "game",
       "source": "defkey.com Guild Wars 2 shortcuts",
       "license": "MIT"
     },
@@ -754,6 +912,7 @@
       "icon": "tabler:mountain",
       "tested": false,
       "group": "Role-playing and MMOs",
+      "kind": "game",
       "source": "defkey.com Elder Scrolls Online shortcuts (2020)",
       "license": "MIT"
     },
@@ -768,7 +927,23 @@
       "icon": "tabler:leaf",
       "tested": false,
       "group": "Role-playing and MMOs",
+      "kind": "game",
       "source": "defkey.com MapleStory shortcuts (Basic key preset)",
+      "license": "MIT"
+    },
+    {
+      "id": "factorio",
+      "name": "Factorio",
+      "title": "Factorio",
+      "about": "Map, research, production, logistics, blueprints, trains and more, one key each; rotate on a knob and zoom on the dial.",
+      "file": "profiles/factorio.toml",
+      "sha256": "689e120a07547062128b366f8b371d53795ddef2705c9a12fbacfd2695aaf825",
+      "apps": ["factorio"],
+      "icon": "tabler:building-factory-2",
+      "tested": false,
+      "group": "Survival and building",
+      "kind": "game",
+      "source": "Factorio Wiki, Controls",
       "license": "MIT"
     },
     {
@@ -782,6 +957,7 @@
       "icon": "tabler:pick",
       "tested": false,
       "group": "Survival and building",
+      "kind": "game",
       "source": "Minecraft Wiki, Controls",
       "license": "MIT"
     },
@@ -796,6 +972,7 @@
       "icon": "tabler:pick",
       "tested": false,
       "group": "Survival and building",
+      "kind": "game",
       "source": "Minecraft Wiki, Controls",
       "license": "MIT"
     },
@@ -810,6 +987,7 @@
       "icon": "tabler:tool",
       "tested": false,
       "group": "Survival and building",
+      "kind": "game",
       "source": "rustmates.com Rust keybinds",
       "license": "MIT"
     },
@@ -824,6 +1002,7 @@
       "icon": "tabler:trees",
       "tested": false,
       "group": "Survival and building",
+      "kind": "game",
       "source": "Official Terraria Wiki, Controls",
       "license": "MIT"
     },
@@ -838,6 +1017,7 @@
       "icon": "tabler:paw",
       "tested": false,
       "group": "Survival and building",
+      "kind": "game",
       "source": "shacknews.com Palworld PC keybindings",
       "license": "MIT"
     },
@@ -852,6 +1032,7 @@
       "icon": "tabler:axe",
       "tested": false,
       "group": "Survival and building",
+      "kind": "game",
       "source": "bisecthosting.com Valheim controls guide",
       "license": "MIT"
     },
@@ -866,6 +1047,7 @@
       "icon": "tabler:skull",
       "tested": false,
       "group": "Survival and building",
+      "kind": "game",
       "source": "7 Days to Die Wiki, Controls",
       "license": "MIT"
     },
@@ -880,6 +1062,7 @@
       "icon": "tabler:bone",
       "tested": false,
       "group": "Survival and building",
+      "kind": "game",
       "source": "ARK Wiki, Controls (written for Survival Evolved)",
       "license": "MIT"
     },
@@ -894,6 +1077,7 @@
       "icon": "tabler:building-factory",
       "tested": false,
       "group": "Survival and building",
+      "kind": "game",
       "source": "Official Satisfactory Wiki, Controls",
       "license": "MIT"
     },
@@ -908,6 +1092,7 @@
       "icon": "tabler:flame",
       "tested": false,
       "group": "Survival and building",
+      "kind": "game",
       "source": "Don't Starve Wiki, Controls (single-player)",
       "license": "MIT"
     },
@@ -922,6 +1107,7 @@
       "icon": "tabler:chess",
       "tested": false,
       "group": "Strategy and management",
+      "kind": "game",
       "source": "tentonhammer.com TFT shortcuts (old)",
       "license": "MIT"
     },
@@ -936,6 +1122,7 @@
       "icon": "tabler:building-fortress",
       "tested": false,
       "group": "Strategy and management",
+      "kind": "game",
       "source": "defkey.com Hearts of Iron IV shortcuts",
       "license": "MIT"
     },
@@ -950,6 +1137,7 @@
       "icon": "tabler:crown",
       "tested": false,
       "group": "Strategy and management",
+      "kind": "game",
       "source": "defkey.com Crusader Kings III shortcuts",
       "license": "MIT"
     },
@@ -964,6 +1152,7 @@
       "icon": "tabler:planet",
       "tested": false,
       "group": "Strategy and management",
+      "kind": "game",
       "source": "defkey.com Stellaris shortcuts (2020)",
       "license": "MIT"
     },
@@ -978,6 +1167,7 @@
       "icon": "tabler:building-monument",
       "tested": false,
       "group": "Strategy and management",
+      "kind": "game",
       "source": "keyboardista.pages.dev Civilization VI shortcuts",
       "license": "MIT"
     },
@@ -992,6 +1182,7 @@
       "icon": "tabler:building-castle",
       "tested": false,
       "group": "Strategy and management",
+      "kind": "game",
       "source": "ageofempires.com and diamondlobby.com hotkey guide",
       "license": "MIT"
     },
@@ -1006,6 +1197,7 @@
       "icon": "tabler:swords",
       "tested": false,
       "group": "Strategy and management",
+      "kind": "game",
       "source": "Xbox Wire, Total War: WARHAMMER III hot keys (official)",
       "license": "MIT"
     },
@@ -1020,6 +1212,7 @@
       "icon": "tabler:planet",
       "tested": false,
       "group": "Strategy and management",
+      "kind": "game",
       "source": "RimWorld Wiki, Controls",
       "license": "MIT"
     },
@@ -1034,6 +1227,7 @@
       "icon": "tabler:building-skyscraper",
       "tested": false,
       "group": "Strategy and management",
+      "kind": "game",
       "source": "shacknews.com Cities: Skylines 2 controls",
       "license": "MIT"
     },
@@ -1048,6 +1242,7 @@
       "icon": "tabler:ball-football",
       "tested": false,
       "group": "Strategy and management",
+      "kind": "game",
       "source": "magicgameworld.com Football Manager 27 shortcuts",
       "license": "MIT"
     },
@@ -1062,6 +1257,7 @@
       "icon": "tabler:horse",
       "tested": false,
       "group": "Strategy and management",
+      "kind": "game",
       "source": "bisecthosting.com Bannerlord controls guide",
       "license": "MIT"
     },
@@ -1076,6 +1272,7 @@
       "icon": "tabler:car-crash",
       "tested": false,
       "group": "Driving and sims",
+      "kind": "game",
       "source": "BeamNG documentation, default keyboard bindings",
       "license": "MIT"
     },
@@ -1090,6 +1287,7 @@
       "icon": "tabler:truck",
       "tested": false,
       "group": "Driving and sims",
+      "kind": "game",
       "source": "Truck Simulator Wiki, Getting Started (ETS2)",
       "license": "MIT"
     },
@@ -1104,6 +1302,7 @@
       "icon": "tabler:tractor",
       "tested": false,
       "group": "Driving and sims",
+      "kind": "game",
       "source": "Farming Simulator Wiki, FS25 manual transcription",
       "license": "MIT"
     },
@@ -1118,6 +1317,7 @@
       "icon": "tabler:rocket",
       "tested": false,
       "group": "Driving and sims",
+      "kind": "game",
       "source": "Star Citizen Wiki (starcitizen.tools), Keybinds",
       "license": "MIT"
     },
@@ -1132,6 +1332,7 @@
       "icon": "tabler:cube",
       "tested": false,
       "group": "Sandbox and family",
+      "kind": "game",
       "source": "techdows.com Roblox controls guide",
       "license": "MIT"
     },
@@ -1146,6 +1347,7 @@
       "icon": "tabler:home-heart",
       "tested": false,
       "group": "Sandbox and family",
+      "kind": "game",
       "source": "tutorialtactic.com Sims 4 shortcuts",
       "license": "MIT"
     },
@@ -1160,6 +1362,7 @@
       "icon": "tabler:plant",
       "tested": false,
       "group": "Sandbox and family",
+      "kind": "game",
       "source": "Prima Games via a search summary",
       "license": "MIT"
     }
