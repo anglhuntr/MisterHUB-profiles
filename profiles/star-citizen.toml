@@ -1,0 +1,31 @@
+# Star Citizen. Source: Star Citizen Wiki (starcitizen.tools), Keybinds.
+# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+[[profiles]]
+name = "Star Citizen"
+icon = "tabler:rocket"
+base = "Base"
+apps = ["StarCitizen"]
+
+[profiles.keypad]
+key_color = "#0A0E1A"
+text_color = "#E3F2FD"
+
+[profiles.lighting]
+color = "#1E88E5"
+effect = "static"
+
+[[profiles.pages]]
+name = "Star Citizen"
+keys = [
+  { key = 0, icon = "tabler:device-tablet", icon_color = "#90CAF9", label = "mobiGlas", action = { game_keys = "f1" } },
+  { key = 1, icon = "tabler:map", icon_color = "#90CAF9", label = "Starmap", action = { game_keys = "f2" } },
+  { key = 2, icon = "tabler:address-book", icon_color = "#90CAF9", label = "Contacts", action = { game_keys = "f11" } },
+  { key = 3, icon = "tabler:rocket", icon_color = "#90CAF9", label = "Flight ready", action = { game_keys = "r" } },
+  { key = 4, icon = "tabler:power", icon_color = "#90CAF9", label = "Power", action = { game_keys = "u" } },
+  { key = 5, icon = "tabler:bolt", icon_color = "#FFD54F", label = "Quantum", action = { game_keys = "b" } },
+  { key = 6, icon = "tabler:plane-arrival", icon_color = "#FFD54F", label = "Landing", action = { game_keys = "alt+n" } },
+  { key = 7, icon = "tabler:radar", icon_color = "#FFD54F", label = "Scanning", action = { game_keys = "v" } },
+  { key = 8, icon = "tabler:gauge", icon_color = "#FFD54F", label = "Cruise", action = { game_keys = "c" } },
+  { key = 9, icon = "tabler:arrows-split", icon_color = "#FFD54F", label = "Decoupled", action = { game_keys = "alt+c" } },
+  { key = 10, icon = "tabler:droplet", icon_color = "#80CBC4", label = "Wipe visor", action = { game_keys = "alt+x" } },
+]

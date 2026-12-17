@@ -1,0 +1,38 @@
+# VLC media player. Source: wiki.videolan.org/Hotkeys_table (default keys).
+[[profiles]]
+name = "VLC"
+icon = "tabler:movie"
+base = "Base"
+apps = ["vlc"]
+
+[profiles.keypad]
+key_color = "#1F1408"
+text_color = "#FFF3E0"
+
+[profiles.lighting]
+color = "#FF8800"
+effect = "static"
+
+[[profiles.pages]]
+name = "Watch"
+keys = [
+  { key = 0, icon = "tabler:player-play", icon_color = "#FFB74D", label = "Play", action = { keys = "space" } },
+  { key = 1, icon = "tabler:player-stop", icon_color = "#FFB74D", label = "Stop", action = { keys = "s" } },
+  { key = 2, icon = "tabler:player-skip-back", icon_color = "#FFB74D", label = "Previous", action = { keys = "p" } },
+  { key = 3, icon = "tabler:player-skip-forward", icon_color = "#FFB74D", label = "Next", action = { keys = "n" } },
+  { key = 4, icon = "tabler:maximize", icon_color = "#FFB74D", label = "Full screen", action = { keys = "f" } },
+  { key = 5, icon = "tabler:volume-off", icon_color = "#90CAF9", label = "Mute", action = { keys = "m" } },
+  { key = 6, icon = "tabler:language", icon_color = "#90CAF9", label = "Subtitles", action = { keys = "v" } },
+  { key = 7, icon = "tabler:music", icon_color = "#90CAF9", label = "Audio track", action = { keys = "b" } },
+  { key = 8, icon = "tabler:camera", icon_color = "#90CAF9", label = "Snapshot", action = { keys = "shift+s" } },
+  { key = 9, icon = "tabler:player-track-next", icon_color = "#90CAF9", label = "Frame", action = { keys = "e" } },
+]
+
+[profiles.dial]
+label = "Jump 10 s"
+turn = { clockwise = { keys = "alt+right" }, anticlockwise = { keys = "alt+left" } }
+
+[profiles.knobs.right]
+label = "Speed"
+turn = { clockwise = { keys = "plus" }, anticlockwise = { keys = "-" } }
+press = { keys = "=" }

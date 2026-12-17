@@ -1,0 +1,34 @@
+# Football Manager 26 and 27. Source: magicgameworld.com Football Manager 27 shortcuts.
+# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+# The keys come from a Football Manager 27 list; Football Manager 26 is expected to share them.
+[[profiles]]
+name = "Football Manager"
+icon = "tabler:ball-football"
+base = "Base"
+apps = ["fm"]
+
+[profiles.keypad]
+key_color = "#0A1220"
+text_color = "#E3F2FD"
+
+[profiles.lighting]
+color = "#00897B"
+effect = "static"
+
+[[profiles.pages]]
+name = "Football Manager"
+keys = [
+  { key = 0, icon = "tabler:player-play", icon_color = "#80CBC4", label = "Continue", action = { game_keys = "space" } },
+  { key = 1, icon = "tabler:beach", icon_color = "#80CBC4", label = "Holiday", action = { game_keys = "shift+space" } },
+  { key = 2, icon = "tabler:home", icon_color = "#80CBC4", label = "Portal", action = { game_keys = "1" } },
+  { key = 3, icon = "tabler:users", icon_color = "#80CBC4", label = "Squad", action = { game_keys = "2" } },
+  { key = 4, icon = "tabler:chess", icon_color = "#80CBC4", label = "Tactics", action = { game_keys = "3" } },
+  { key = 5, icon = "tabler:user-search", icon_color = "#FFD54F", label = "Recruitment", action = { game_keys = "4" } },
+  { key = 6, icon = "tabler:run", icon_color = "#FFD54F", label = "Training", action = { game_keys = "5" } },
+  { key = 7, icon = "tabler:building-stadium", icon_color = "#FFD54F", label = "Club", action = { game_keys = "6" } },
+  { key = 8, icon = "tabler:calendar", icon_color = "#FFD54F", label = "Calendar", action = { game_keys = "c" } },
+  { key = 9, icon = "tabler:mail", icon_color = "#FFD54F", label = "Next message", action = { game_keys = "u" } },
+  { key = 10, icon = "tabler:book", icon_color = "#90CAF9", label = "FMPedia", action = { game_keys = "h" } },
+  { key = 11, icon = "tabler:search", icon_color = "#90CAF9", label = "Search", action = { game_keys = "ctrl+f" } },
+  { key = 12, icon = "tabler:device-floppy", icon_color = "#90CAF9", label = "Save", action = { game_keys = "ctrl+s" } },
+]

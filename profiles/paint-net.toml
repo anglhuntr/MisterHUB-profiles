@@ -1,0 +1,37 @@
+# Paint.NET. Source: paint.net/doc/latest/KeyboardMouseCommands.html.
+[[profiles]]
+name = "Paint.NET"
+icon = "tabler:paint"
+base = "Base"
+apps = ["paintdotnet"]
+
+[profiles.keypad]
+key_color = "#0E1624"
+text_color = "#E3F2FD"
+
+[profiles.lighting]
+color = "#4F8FE8"
+effect = "static"
+
+[[profiles.pages]]
+name = "Tools"
+keys = [
+  { key = 0, icon = "tabler:brush", icon_color = "#90CAF9", label = "Brush", action = { keys = "b" } },
+  { key = 1, icon = "tabler:eraser", icon_color = "#90CAF9", label = "Eraser", action = { keys = "e" } },
+  { key = 2, icon = "tabler:marquee-2", icon_color = "#90CAF9", label = "Select", action = { keys = "s" } },
+  { key = 3, icon = "tabler:arrows-move", icon_color = "#90CAF9", label = "Move", action = { keys = "m" } },
+  { key = 4, icon = "tabler:typography", icon_color = "#90CAF9", label = "Text", action = { keys = "t" } },
+  { key = 5, icon = "tabler:bucket", icon_color = "#FFCC80", label = "Fill", action = { keys = "f" } },
+  { key = 6, icon = "tabler:square-off", icon_color = "#FFCC80", label = "Deselect", action = { keys = "ctrl+d" } },
+  { key = 7, icon = "tabler:crop", icon_color = "#FFCC80", label = "Crop", action = { keys = "ctrl+shift+x" } },
+  { key = 8, icon = "tabler:resize", icon_color = "#FFCC80", label = "Resize", action = { keys = "ctrl+r" } },
+  { key = 9, icon = "tabler:square-plus", icon_color = "#FFCC80", label = "New layer", action = { keys = "ctrl+shift+n" } },
+]
+
+[profiles.dial]
+label = "Undo"
+turn = { clockwise = { keys = "ctrl+y" }, anticlockwise = { keys = "ctrl+z" } }
+
+[profiles.knobs.right]
+label = "Fit"
+press = { keys = "ctrl+b" }

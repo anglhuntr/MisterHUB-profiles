@@ -1,0 +1,34 @@
+# Zenless Zone Zero. Source: magicgameworld.com Zenless Zone Zero controls.
+# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+# HoYoverse forbids macros, so this has menu keys only, one per press.
+# The game runs as administrator; Windows only lets keys reach it from a program that does too.
+[[profiles]]
+name = "Zenless Zone Zero"
+icon = "tabler:bolt"
+base = "Base"
+apps = ["ZenlessZoneZero"]
+
+[profiles.keypad]
+key_color = "#141008"
+text_color = "#FFF8E1"
+
+[profiles.lighting]
+color = "#F9A825"
+effect = "static"
+
+[[profiles.pages]]
+name = "Zenless Zone Zero"
+keys = [
+  { key = 0, icon = "tabler:map", icon_color = "#FFD54F", label = "Map", action = { game_keys = "m" } },
+  { key = 1, icon = "tabler:backpack", icon_color = "#FFD54F", label = "Storage", action = { game_keys = "b" } },
+  { key = 2, icon = "tabler:users", icon_color = "#FFD54F", label = "Agents", action = { game_keys = "c" } },
+  { key = 3, icon = "tabler:world", icon_color = "#FFD54F", label = "Inter-Knot", action = { game_keys = "j" } },
+  { key = 4, icon = "tabler:message", icon_color = "#FFD54F", label = "Messages", action = { game_keys = "q" } },
+  { key = 5, icon = "tabler:compass", icon_color = "#90CAF9", label = "Navigation", action = { game_keys = "n" } },
+  { key = 6, icon = "tabler:photo", icon_color = "#90CAF9", label = "Photos", action = { game_keys = "l" } },
+  { key = 7, icon = "tabler:calendar-event", icon_color = "#90CAF9", label = "Events", action = { game_keys = "f1" } },
+  { key = 8, icon = "tabler:book", icon_color = "#90CAF9", label = "Compendium", action = { game_keys = "f2" } },
+  { key = 9, icon = "tabler:antenna", icon_color = "#90CAF9", label = "Signal", action = { game_keys = "f4" } },
+  { key = 10, icon = "tabler:shopping-cart", icon_color = "#CE93D8", label = "Store", action = { game_keys = "f5" } },
+  { key = 11, icon = "tabler:notebook", icon_color = "#CE93D8", label = "Handbook", action = { game_keys = "g" } },
+]

@@ -1,0 +1,33 @@
+# Adobe After Effects. Source: Adobe Help, After Effects keyboard shortcuts reference.
+[[profiles]]
+name = "After Effects"
+icon = "tabler:sparkles"
+base = "Base"
+apps = ["afterfx"]
+
+[profiles.keypad]
+key_color = "#0F0F24"
+text_color = "#E8EAF6"
+
+[profiles.lighting]
+color = "#9999FF"
+effect = "static"
+
+[[profiles.pages]]
+name = "Layers"
+keys = [
+  { key = 0, icon = "tabler:player-play", icon_color = "#9FA8DA", label = "Preview", action = { keys = "space" } },
+  { key = 1, icon = "tabler:square-plus", icon_color = "#9FA8DA", label = "New comp", action = { keys = "ctrl+n" } },
+  { key = 2, icon = "tabler:square", icon_color = "#9FA8DA", label = "Solid", action = { keys = "ctrl+y" } },
+  { key = 3, icon = "tabler:adjustments", icon_color = "#9FA8DA", label = "Adjustment", action = { keys = "ctrl+alt+y" } },
+  { key = 4, icon = "tabler:box", icon_color = "#9FA8DA", label = "Null", action = { keys = "ctrl+alt+shift+y" } },
+  { key = 5, icon = "tabler:stack-2", icon_color = "#FFB74D", label = "Precompose", action = { keys = "ctrl+shift+c" } },
+  { key = 6, icon = "tabler:cut", icon_color = "#FFB74D", label = "Split", action = { keys = "ctrl+shift+d" } },
+  { key = 7, icon = "tabler:brackets-contain-start", icon_color = "#FFB74D", label = "Trim in", action = { keys = "alt+[" } },
+  { key = 8, icon = "tabler:brackets-contain-end", icon_color = "#FFB74D", label = "Trim out", action = { keys = "alt+]" } },
+  { key = 9, icon = "tabler:wave-sine", icon_color = "#FFB74D", label = "Easy ease", action = { keys = "f9" } },
+]
+
+[profiles.dial]
+label = "Frames"
+turn = { clockwise = { keys = "pagedown" }, anticlockwise = { keys = "pageup" } }

@@ -1,0 +1,30 @@
+# The new Outlook for Windows. Source: Microsoft's "Keyboard shortcuts for Outlook" article,
+# new Outlook section. Its program name, olk, is believed right but not yet checked.
+[[profiles]]
+name = "New Outlook"
+icon = "tabler:mail"
+base = "Base"
+apps = ["olk"]
+
+[profiles.keypad]
+key_color = "#0B1724"
+text_color = "#E1F5FE"
+
+[profiles.lighting]
+color = "#0F78D4"
+effect = "static"
+
+[[profiles.pages]]
+name = "Mail"
+keys = [
+  { key = 0, icon = "tabler:mail-plus", icon_color = "#81D4FA", label = "New", action = { keys = "ctrl+n" } },
+  { key = 1, icon = "tabler:arrow-back-up", icon_color = "#81D4FA", label = "Reply", action = { keys = "ctrl+r" } },
+  { key = 2, icon = "tabler:arrow-back-up-double", icon_color = "#81D4FA", label = "Reply all", action = { keys = "ctrl+shift+r" } },
+  { key = 3, icon = "tabler:arrow-forward-up", icon_color = "#81D4FA", label = "Forward", action = { keys = "ctrl+f" } },
+  { key = 4, icon = "tabler:send", icon_color = "#81D4FA", label = "Send", action = { keys = "ctrl+enter" } },
+  { key = 5, icon = "tabler:inbox", icon_color = "#FFCC80", label = "Mail", action = { keys = "ctrl+1" } },
+  { key = 6, icon = "tabler:calendar", icon_color = "#FFCC80", label = "Calendar", action = { keys = "ctrl+2" } },
+  { key = 7, icon = "tabler:mail-opened", icon_color = "#FFCC80", label = "Read", action = { keys = "ctrl+q" } },
+  { key = 8, icon = "tabler:flag", icon_color = "#FFCC80", label = "Flag", action = { keys = "insert" } },
+  { key = 9, icon = "tabler:trash", icon_color = "#FFCC80", label = "Delete", action = { keys = "delete" } },
+]

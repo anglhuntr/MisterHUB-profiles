@@ -1,0 +1,28 @@
+# HELLDIVERS 2. Source: switchbladegaming.com and magicgameworld.com Helldivers 2 guides.
+# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+[[profiles]]
+name = "HELLDIVERS 2"
+icon = "tabler:shield"
+base = "Base"
+apps = ["helldivers2"]
+
+[profiles.keypad]
+key_color = "#12120A"
+text_color = "#FFFDE7"
+
+[profiles.lighting]
+color = "#FFE710"
+effect = "static"
+
+[[profiles.pages]]
+name = "HELLDIVERS 2"
+keys = [
+  { key = 0, icon = "tabler:map", icon_color = "#FFF176", label = "Map", action = { game_keys = "tab" } },
+  { key = 1, icon = "tabler:first-aid-kit", icon_color = "#FFF176", label = "Stim", action = { game_keys = "v" } },
+  { key = 2, icon = "tabler:reload", icon_color = "#FFF176", label = "Reload", action = { game_keys = "r" } },
+  { key = 3, icon = "tabler:hand-stop", icon_color = "#FFF176", label = "Melee", action = { game_keys = "f" } },
+  { key = 4, icon = "tabler:backpack", icon_color = "#FFF176", label = "Backpack", action = { game_keys = "5" } },
+  { key = 5, icon = "tabler:arrow-down", icon_color = "#81D4FA", label = "Crouch", action = { game_keys = "c" } },
+  { key = 6, icon = "tabler:arrow-bar-to-down", icon_color = "#81D4FA", label = "Prone", action = { game_keys = "z" } },
+  { key = 7, icon = "tabler:users-plus", icon_color = "#81D4FA", label = "Reinforce", action = { game_keys = "space" } },
+]

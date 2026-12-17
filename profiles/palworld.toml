@@ -1,0 +1,28 @@
+# Palworld. Source: shacknews.com Palworld PC keybindings.
+# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+[[profiles]]
+name = "Palworld"
+icon = "tabler:paw"
+base = "Base"
+apps = ["Palworld-Win64-Shipping"]
+
+[profiles.keypad]
+key_color = "#0C141A"
+text_color = "#E1F5FE"
+
+[profiles.lighting]
+color = "#29B6F6"
+effect = "static"
+
+[[profiles.pages]]
+name = "Palworld"
+keys = [
+  { key = 0, icon = "tabler:ball-football", icon_color = "#81D4FA", label = "Throw Sphere", action = { game_keys = "q" } },
+  { key = 1, icon = "tabler:paw", icon_color = "#81D4FA", label = "Summon", action = { game_keys = "e" } },
+  { key = 2, icon = "tabler:sparkles", icon_color = "#81D4FA", label = "Partner skill", action = { game_keys = "f" } },
+  { key = 3, icon = "tabler:switch-horizontal", icon_color = "#81D4FA", label = "Change sphere", action = { game_keys = "2" } },
+  { key = 4, icon = "tabler:message-dots", icon_color = "#81D4FA", label = "Pal commands", action = { game_keys = "4" } },
+  { key = 5, icon = "tabler:rotate-clockwise", icon_color = "#FFD54F", label = "Roll", action = { game_keys = "ctrl" } },
+  { key = 6, icon = "tabler:reload", icon_color = "#FFD54F", label = "Reload", action = { game_keys = "r" } },
+  { key = 7, icon = "tabler:arrow-down", icon_color = "#FFD54F", label = "Crouch", action = { game_keys = "c" } },
+]

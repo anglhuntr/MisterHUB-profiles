@@ -1,0 +1,32 @@
+# Rust. Source: rustmates.com Rust keybinds.
+# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+# Rust uses Easy Anti-Cheat. No rule against keys sent from other programs was found either way.
+[[profiles]]
+name = "Rust"
+icon = "tabler:tool"
+base = "Base"
+apps = ["RustClient"]
+
+[profiles.keypad]
+key_color = "#1A0E0A"
+text_color = "#FBE9E7"
+
+[profiles.lighting]
+color = "#CE422B"
+effect = "static"
+
+[[profiles.pages]]
+name = "Rust"
+keys = [
+  { key = 0, icon = "tabler:backpack", icon_color = "#FFAB91", label = "Inventory", action = { game_keys = "tab" } },
+  { key = 1, icon = "tabler:message", icon_color = "#FFAB91", label = "Chat", action = { game_keys = "t" } },
+  { key = 2, icon = "tabler:terminal", icon_color = "#FFAB91", label = "Console", action = { game_keys = "f1" } },
+  { key = 3, icon = "tabler:reload", icon_color = "#FFAB91", label = "Reload", action = { game_keys = "r" } },
+  { key = 4, icon = "tabler:flag", icon_color = "#FFAB91", label = "Report", action = { game_keys = "f7" } },
+  { key = 5, icon = "tabler:circle-number-1", icon_color = "#FFD54F", label = "Slot 1", action = { game_keys = "1" } },
+  { key = 6, icon = "tabler:circle-number-2", icon_color = "#FFD54F", label = "Slot 2", action = { game_keys = "2" } },
+  { key = 7, icon = "tabler:circle-number-3", icon_color = "#FFD54F", label = "Slot 3", action = { game_keys = "3" } },
+  { key = 8, icon = "tabler:circle-number-4", icon_color = "#FFD54F", label = "Slot 4", action = { game_keys = "4" } },
+  { key = 9, icon = "tabler:circle-number-5", icon_color = "#FFD54F", label = "Slot 5", action = { game_keys = "5" } },
+  { key = 10, icon = "tabler:circle-number-6", icon_color = "#B0BEC5", label = "Slot 6", action = { game_keys = "6" } },
+]

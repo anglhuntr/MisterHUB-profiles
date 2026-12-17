@@ -1,0 +1,30 @@
+# Total War: WARHAMMER III. Source: Xbox Wire, Total War: WARHAMMER III hot keys (official).
+# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+[[profiles]]
+name = "Total War: Warhammer III"
+icon = "tabler:swords"
+base = "Base"
+apps = ["Warhammer3"]
+
+[profiles.keypad]
+key_color = "#1A0A0A"
+text_color = "#FBE9E7"
+
+[profiles.lighting]
+color = "#B71C1C"
+effect = "static"
+
+[[profiles.pages]]
+name = "Total War: Warhammer III"
+keys = [
+  { key = 0, icon = "tabler:player-skip-forward", icon_color = "#EF9A9A", label = "End turn", action = { game_keys = "enter" } },
+  { key = 1, icon = "tabler:player-track-next", icon_color = "#EF9A9A", label = "Skip warnings", action = { game_keys = "shift+enter" } },
+  { key = 2, icon = "tabler:map", icon_color = "#EF9A9A", label = "Strategic map", action = { game_keys = "tab" } },
+  { key = 3, icon = "tabler:coin", icon_color = "#EF9A9A", label = "Finance", action = { game_keys = "-" } },
+  { key = 4, icon = "tabler:building-castle", icon_color = "#EF9A9A", label = "Buildings", action = { game_keys = "3" } },
+  { key = 5, icon = "tabler:user-plus", icon_color = "#FFD54F", label = "Recruit", action = { game_keys = "4" } },
+  { key = 6, icon = "tabler:spy", icon_color = "#FFD54F", label = "Agents", action = { game_keys = "5" } },
+  { key = 7, icon = "tabler:arrow-right", icon_color = "#FFD54F", label = "Next", action = { game_keys = "shift+." } },
+  { key = 8, icon = "tabler:device-floppy", icon_color = "#FFD54F", label = "Quick save", action = { game_keys = "ctrl+s" } },
+  { key = 9, icon = "tabler:upload", icon_color = "#FFD54F", label = "Quick load", action = { game_keys = "ctrl+l" } },
+]

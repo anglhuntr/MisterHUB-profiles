@@ -1,0 +1,35 @@
+# Slack. Stays on the hub during a huddle, and the huddle keys reach Slack from any app.
+# Source: Slack Help Center, "Slack keyboard shortcuts" (Windows).
+[[profiles]]
+name = "Slack"
+icon = "tabler:hash"
+base = "Base"
+apps = ["slack"]
+stay_in_calls = true
+
+[profiles.keypad]
+key_color = "#1D1020"
+text_color = "#F3E5F5"
+
+[profiles.lighting]
+color = "#E01E5A"
+effect = "static"
+
+[[profiles.pages]]
+name = "Slack"
+keys = [
+  { key = 0, icon = "tabler:arrow-right-circle", icon_color = "#CE93D8", label = "Jump to", action = { keys = "ctrl+k" } },
+  { key = 1, icon = "tabler:pencil", icon_color = "#CE93D8", label = "New", action = { keys = "ctrl+n" } },
+  { key = 2, icon = "tabler:search", icon_color = "#CE93D8", label = "Search", action = { keys = "ctrl+g" } },
+  { key = 3, icon = "tabler:mail", icon_color = "#CE93D8", label = "Unreads", action = { keys = "ctrl+shift+a" } },
+  { key = 4, icon = "tabler:messages", icon_color = "#CE93D8", label = "Threads", action = { keys = "ctrl+shift+t" } },
+  { key = 5, icon = "tabler:at", icon_color = "#4DD0E1", label = "Activity", action = { keys = "ctrl+shift+m" } },
+  { key = 6, icon = "tabler:mood-smile", icon_color = "#4DD0E1", label = "Status", action = { keys = "ctrl+shift+y" } },
+  { key = 7, icon = "tabler:checks", icon_color = "#4DD0E1", label = "All read", action = { keys = "shift+esc" } },
+  { key = 8, icon = "tabler:headset", icon_color = "#81C784", label = "Huddle", action = { app_keys = { app = "slack", keys = "ctrl+shift+h" } } },
+  { key = 9, icon = "tabler:microphone-off", icon_color = "#81C784", label = "Huddle mute", action = { app_keys = { app = "slack", keys = "ctrl+shift+space" } } },
+]
+
+[profiles.dial]
+label = "Unread"
+turn = { clockwise = { keys = "alt+shift+down" }, anticlockwise = { keys = "alt+shift+up" } }

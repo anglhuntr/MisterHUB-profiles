@@ -1,0 +1,26 @@
+# The Witcher 3: Wild Hunt. Source: gosunoob.com and Witcher 3 Wiki (Fextralife).
+# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+[[profiles]]
+name = "The Witcher 3"
+icon = "tabler:sword"
+base = "Base"
+apps = ["witcher3"]
+
+[profiles.keypad]
+key_color = "#120E0A"
+text_color = "#EFEBE9"
+
+[profiles.lighting]
+color = "#B71C1C"
+effect = "static"
+
+[[profiles.pages]]
+name = "The Witcher 3"
+keys = [
+  { key = 0, icon = "tabler:map", icon_color = "#EF9A9A", label = "Map", action = { game_keys = "m" } },
+  { key = 1, icon = "tabler:backpack", icon_color = "#EF9A9A", label = "Inventory", action = { game_keys = "i" } },
+  { key = 2, icon = "tabler:notebook", icon_color = "#EF9A9A", label = "Journal", action = { game_keys = "j" } },
+  { key = 3, icon = "tabler:horse", icon_color = "#EF9A9A", label = "Call horse", action = { game_keys = "x" } },
+  { key = 4, icon = "tabler:device-floppy", icon_color = "#EF9A9A", label = "Quick save", action = { game_keys = "f5" } },
+  { key = 5, icon = "tabler:menu-2", icon_color = "#FFD54F", label = "Menu", action = { game_keys = "backspace" } },
+]

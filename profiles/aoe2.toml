@@ -1,0 +1,32 @@
+# Age of Empires II: Definitive Edition. Source: ageofempires.com and diamondlobby.com hotkey guide.
+# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+[[profiles]]
+name = "Age of Empires II"
+icon = "tabler:building-castle"
+base = "Base"
+apps = ["AoE2DE_s", "AoE2DE"]
+
+[profiles.keypad]
+key_color = "#1A120A"
+text_color = "#FFF3E0"
+
+[profiles.lighting]
+color = "#A1887F"
+effect = "static"
+
+[[profiles.pages]]
+name = "Age of Empires II"
+keys = [
+  { key = 0, icon = "tabler:home", icon_color = "#FFCC80", label = "Town Centre", action = { game_keys = "h" } },
+  { key = 1, icon = "tabler:user", icon_color = "#FFCC80", label = "Idle villager", action = { game_keys = "." } },
+  { key = 2, icon = "tabler:swords", icon_color = "#FFCC80", label = "Idle army", action = { game_keys = "," } },
+  { key = 3, icon = "tabler:building-community", icon_color = "#FFCC80", label = "All TCs", action = { game_keys = "ctrl+shift+h" } },
+  { key = 4, icon = "tabler:shield", icon_color = "#FFCC80", label = "Barracks", action = { game_keys = "ctrl+b" } },
+  { key = 5, icon = "tabler:target", icon_color = "#90CAF9", label = "Range", action = { game_keys = "ctrl+a" } },
+  { key = 6, icon = "tabler:horse", icon_color = "#90CAF9", label = "Stable", action = { game_keys = "ctrl+l" } },
+  { key = 7, icon = "tabler:flare", icon_color = "#90CAF9", label = "Flare", action = { game_keys = "alt+f" } },
+  { key = 8, icon = "tabler:bell", icon_color = "#90CAF9", label = "Last alert", action = { game_keys = "home" } },
+  { key = 9, icon = "tabler:affiliate", icon_color = "#90CAF9", label = "Tech tree", action = { game_keys = "f5" } },
+  { key = 10, icon = "tabler:flag", icon_color = "#EF9A9A", label = "Objectives", action = { game_keys = "f6" } },
+  { key = 11, icon = "tabler:player-pause", icon_color = "#EF9A9A", label = "Pause", action = { game_keys = "f3" } },
+]

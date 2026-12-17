@@ -1,0 +1,37 @@
+# Stellaris. Source: defkey.com Stellaris shortcuts (2020).
+# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+# The F keys have moved between versions; check them in the game.
+[[profiles]]
+name = "Stellaris"
+icon = "tabler:planet"
+base = "Base"
+apps = ["stellaris"]
+
+[profiles.keypad]
+key_color = "#0A0E1A"
+text_color = "#E3F2FD"
+
+[profiles.lighting]
+color = "#26A69A"
+effect = "static"
+
+[[profiles.pages]]
+name = "Stellaris"
+keys = [
+  { key = 0, icon = "tabler:player-pause", icon_color = "#80CBC4", label = "Pause", action = { game_keys = "space" } },
+  { key = 1, icon = "tabler:address-book", icon_color = "#80CBC4", label = "Contacts", action = { game_keys = "f1" } },
+  { key = 2, icon = "tabler:list-details", icon_color = "#80CBC4", label = "Situations", action = { game_keys = "f2" } },
+  { key = 3, icon = "tabler:coin", icon_color = "#80CBC4", label = "Market", action = { game_keys = "f3" } },
+  { key = 4, icon = "tabler:planet", icon_color = "#80CBC4", label = "Planets", action = { game_keys = "f4" } },
+  { key = 5, icon = "tabler:arrows-maximize", icon_color = "#FFD54F", label = "Expansion", action = { game_keys = "f5" } },
+  { key = 6, icon = "tabler:file-text", icon_color = "#FFD54F", label = "Policies", action = { game_keys = "f6" } },
+  { key = 7, icon = "tabler:gavel", icon_color = "#FFD54F", label = "Edicts", action = { game_keys = "f7" } },
+  { key = 8, icon = "tabler:rocket", icon_color = "#FFD54F", label = "Fleets", action = { game_keys = "f10" } },
+  { key = 9, icon = "tabler:list", icon_color = "#FFD54F", label = "Outliner", action = { game_keys = "o" } },
+  { key = 10, icon = "tabler:galaxy", icon_color = "#90CAF9", label = "Galaxy", action = { game_keys = "m" } },
+  { key = 11, icon = "tabler:camera", icon_color = "#90CAF9", label = "Screenshot", action = { game_keys = "f11" } },
+]
+
+[profiles.dial]
+label = "Speed"
+turn = { clockwise = { game_keys = "plus" }, anticlockwise = { game_keys = "-" } }

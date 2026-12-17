@@ -1,0 +1,29 @@
+# OBS Studio, through its WebSocket server (OBS 28 or later: Tools › WebSocket Server Settings ›
+# Enable WebSocket server, and the password in MisterHUB's Settings › Connections).
+# Source: the obs-websocket 5 protocol (github.com/obsproject/obs-websocket). Mic/Aux and
+# Desktop Audio are OBS's own names for the sources it makes at first.
+[[profiles]]
+name = "OBS Studio"
+icon = "tabler:broadcast"
+base = "Base"
+apps = ["obs64"]
+
+[profiles.keypad]
+key_color = "#121218"
+text_color = "#ECEFF1"
+
+[profiles.lighting]
+color = "#7E57C2"
+effect = "static"
+
+[[profiles.pages]]
+name = "OBS"
+keys = [
+  { key = 0, icon = "tabler:player-record", icon_color = "#EF9A9A", label = "Record", action = { obs = "record" }, looks = [{ when = "obs_recording", label = "Recording", color = "#B71C1C", text_color = "#FFFFFF", icon_color = "#FFFFFF" }] },
+  { key = 1, icon = "tabler:broadcast", icon_color = "#CE93D8", label = "Stream", action = { obs = "stream" }, looks = [{ when = "obs_streaming", label = "Live", color = "#6A1B9A", text_color = "#FFFFFF", icon_color = "#FFFFFF" }] },
+  { key = 2, icon = "tabler:player-pause", icon_color = "#EF9A9A", label = "Pause", action = { obs = "pause" } },
+  { key = 3, icon = "tabler:history", icon_color = "#90CAF9", label = "Save replay", action = { obs = "replay" } },
+  { key = 4, icon = "tabler:video", icon_color = "#90CAF9", label = "Virtual cam", action = { obs = "virtualcam" } },
+  { key = 5, icon = "tabler:microphone-off", icon_color = "#FFCC80", label = "Mic", action = { obs = { mute = "Mic/Aux" } } },
+  { key = 6, icon = "tabler:volume-3", icon_color = "#FFCC80", label = "Desktop", action = { obs = { mute = "Desktop Audio" } } },
+]

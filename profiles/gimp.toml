@@ -1,0 +1,34 @@
+# GIMP 3. Source: docs.gimp.org/3.0, tool shortcut reference. GIMP 2.10 differs for some tools
+# (Fuzzy Select). GIMP's program name carries its version; the 3.x name is not checked.
+[[profiles]]
+name = "GIMP"
+icon = "tabler:brush"
+base = "Base"
+apps = ["gimp-3", "gimp-3.0", "gimp-2.10", "gimp"]
+
+[profiles.keypad]
+key_color = "#1A1712"
+text_color = "#EFEBE9"
+
+[profiles.lighting]
+color = "#B4A582"
+effect = "static"
+
+[[profiles.pages]]
+name = "Tools"
+keys = [
+  { key = 0, icon = "tabler:arrows-move", icon_color = "#D7CCC8", label = "Move", action = { keys = "m" } },
+  { key = 1, icon = "tabler:marquee-2", icon_color = "#D7CCC8", label = "Rectangle", action = { keys = "r" } },
+  { key = 2, icon = "tabler:lasso", icon_color = "#D7CCC8", label = "Free select", action = { keys = "f" } },
+  { key = 3, icon = "tabler:wand", icon_color = "#D7CCC8", label = "Fuzzy", action = { keys = "u" } },
+  { key = 4, icon = "tabler:crop", icon_color = "#D7CCC8", label = "Crop", action = { keys = "shift+c" } },
+  { key = 5, icon = "tabler:brush", icon_color = "#FFCC80", label = "Paint", action = { keys = "p" } },
+  { key = 6, icon = "tabler:eraser", icon_color = "#FFCC80", label = "Eraser", action = { keys = "shift+e" } },
+  { key = 7, icon = "tabler:color-picker", icon_color = "#FFCC80", label = "Picker", action = { keys = "o" } },
+  { key = 8, icon = "tabler:typography", icon_color = "#FFCC80", label = "Text", action = { keys = "t" } },
+  { key = 9, icon = "tabler:arrows-exchange", icon_color = "#FFCC80", label = "Swap", action = { keys = "x" } },
+]
+
+[profiles.knobs.right]
+label = "Undo"
+turn = { clockwise = { keys = "ctrl+y" }, anticlockwise = { keys = "ctrl+z" } }

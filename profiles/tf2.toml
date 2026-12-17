@@ -1,0 +1,35 @@
+# Team Fortress 2. Source: Official TF2 Wiki, List of default keys.
+# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+[[profiles]]
+name = "Team Fortress 2"
+icon = "tabler:flame"
+base = "Base"
+apps = ["tf_win64", "tf"]
+
+[profiles.keypad]
+key_color = "#1A100A"
+text_color = "#FBE9E7"
+
+[profiles.lighting]
+color = "#CF6A32"
+effect = "static"
+
+[[profiles.pages]]
+name = "Team Fortress 2"
+keys = [
+  { key = 0, icon = "tabler:message", icon_color = "#FFAB91", label = "Voice 1", action = { game_keys = "z" } },
+  { key = 1, icon = "tabler:message-2", icon_color = "#FFAB91", label = "Voice 2", action = { game_keys = "x" } },
+  { key = 2, icon = "tabler:message-dots", icon_color = "#FFAB91", label = "Voice 3", action = { game_keys = "c" } },
+  { key = 3, icon = "tabler:first-aid-kit", icon_color = "#FFAB91", label = "Medic!", action = { game_keys = "e" } },
+  { key = 4, icon = "tabler:mood-happy", icon_color = "#FFAB91", label = "Taunt", action = { game_keys = "g" } },
+  { key = 5, icon = "tabler:eye", icon_color = "#90CAF9", label = "Inspect", action = { game_keys = "f" } },
+  { key = 6, icon = "tabler:user", icon_color = "#90CAF9", label = "Class", action = { game_keys = "," } },
+  { key = 7, icon = "tabler:users", icon_color = "#90CAF9", label = "Team", action = { game_keys = "." } },
+  { key = 8, icon = "tabler:list-numbers", icon_color = "#90CAF9", label = "Scoreboard", action = { game_keys = "tab" } },
+  { key = 9, icon = "tabler:messages", icon_color = "#90CAF9", label = "Chat", action = { game_keys = "y" } },
+  { key = 10, icon = "tabler:message-circle", icon_color = "#FFD54F", label = "Team chat", action = { game_keys = "u" } },
+  { key = 11, icon = "tabler:backpack", icon_color = "#FFD54F", label = "Loadout", action = { game_keys = "m" } },
+  { key = 12, icon = "tabler:packages", icon_color = "#FFD54F", label = "Backpack", action = { game_keys = "n" } },
+  { key = 13, icon = "tabler:file-text", icon_color = "#FFD54F", label = "Contracts", action = { game_keys = "f2" } },
+  { key = 14, icon = "tabler:camera", icon_color = "#FFD54F", label = "Screenshot", action = { game_keys = "f5" } },
+]

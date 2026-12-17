@@ -1,0 +1,32 @@
+# MapleStory. Source: defkey.com MapleStory shortcuts (Basic key preset).
+# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+# Nexon runs kernel anti-cheat, so this has menu keys only, one per press.
+[[profiles]]
+name = "MapleStory"
+icon = "tabler:leaf"
+base = "Base"
+apps = ["MapleStory"]
+
+[profiles.keypad]
+key_color = "#1A100A"
+text_color = "#FFF3E0"
+
+[profiles.lighting]
+color = "#FF8F00"
+effect = "static"
+
+[[profiles.pages]]
+name = "MapleStory"
+keys = [
+  { key = 0, icon = "tabler:backpack", icon_color = "#FFCC80", label = "Inventory", action = { game_keys = "i" } },
+  { key = 1, icon = "tabler:shield", icon_color = "#FFCC80", label = "Equipment", action = { game_keys = "u" } },
+  { key = 2, icon = "tabler:sparkles", icon_color = "#FFCC80", label = "Skills", action = { game_keys = "k" } },
+  { key = 3, icon = "tabler:chart-bar", icon_color = "#FFCC80", label = "Stats", action = { game_keys = "c" } },
+  { key = 4, icon = "tabler:list-check", icon_color = "#FFCC80", label = "Quests", action = { game_keys = "j" } },
+  { key = 5, icon = "tabler:world", icon_color = "#A5D6A7", label = "World map", action = { game_keys = "n" } },
+  { key = 6, icon = "tabler:map", icon_color = "#A5D6A7", label = "Minimap", action = { game_keys = "m" } },
+  { key = 7, icon = "tabler:users", icon_color = "#A5D6A7", label = "Party", action = { game_keys = "p" } },
+  { key = 8, icon = "tabler:users-group", icon_color = "#A5D6A7", label = "Guild", action = { game_keys = "g" } },
+  { key = 9, icon = "tabler:shopping-cart", icon_color = "#A5D6A7", label = "Cash Shop", action = { game_keys = "`" } },
+  { key = 10, icon = "tabler:camera", icon_color = "#90CAF9", label = "Screenshot", action = { game_keys = "scrolllock" } },
+]

@@ -1,0 +1,32 @@
+# Satisfactory. Source: Official Satisfactory Wiki, Controls.
+# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+[[profiles]]
+name = "Satisfactory"
+icon = "tabler:building-factory"
+base = "Base"
+apps = ["FactoryGameSteam-Win64-Shipping", "FactoryGameEGS-Win64-Shipping"]
+
+[profiles.keypad]
+key_color = "#1A120A"
+text_color = "#FFF3E0"
+
+[profiles.lighting]
+color = "#FA9549"
+effect = "static"
+
+[[profiles.pages]]
+name = "Satisfactory"
+keys = [
+  { key = 0, icon = "tabler:hammer", icon_color = "#FFCC80", label = "Build", action = { game_keys = "q" } },
+  { key = 1, icon = "tabler:trash", icon_color = "#FFCC80", label = "Dismantle", action = { game_keys = "f" } },
+  { key = 2, icon = "tabler:backpack", icon_color = "#FFCC80", label = "Inventory", action = { game_keys = "tab" } },
+  { key = 3, icon = "tabler:book", icon_color = "#FFCC80", label = "Codex", action = { game_keys = "o" } },
+  { key = 4, icon = "tabler:map", icon_color = "#FFCC80", label = "Map", action = { game_keys = "m" } },
+  { key = 5, icon = "tabler:search", icon_color = "#90CAF9", label = "Search", action = { game_keys = "n" } },
+  { key = 6, icon = "tabler:radar", icon_color = "#90CAF9", label = "Scanner", action = { game_keys = "v" } },
+  { key = 7, icon = "tabler:brush", icon_color = "#90CAF9", label = "Customizer", action = { game_keys = "x" } },
+  { key = 8, icon = "tabler:bulb", icon_color = "#90CAF9", label = "Flashlight", action = { game_keys = "b" } },
+  { key = 9, icon = "tabler:mood-happy", icon_color = "#90CAF9", label = "Emotes", action = { game_keys = "t" } },
+  { key = 10, icon = "tabler:message", icon_color = "#A5D6A7", label = "Chat", action = { game_keys = "enter" } },
+  { key = 11, icon = "tabler:camera", icon_color = "#A5D6A7", label = "Photo mode", action = { game_keys = "p" } },
+]

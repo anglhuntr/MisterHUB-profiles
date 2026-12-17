@@ -1,0 +1,30 @@
+# Farming Simulator 25. Source: Farming Simulator Wiki, FS25 manual transcription.
+# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+[[profiles]]
+name = "Farming Simulator 25"
+icon = "tabler:tractor"
+base = "Base"
+apps = ["FarmingSimulator2025Game"]
+
+[profiles.keypad]
+key_color = "#0F1A0C"
+text_color = "#F1F8E9"
+
+[profiles.lighting]
+color = "#43A047"
+effect = "static"
+
+[[profiles.pages]]
+name = "Farming Simulator 25"
+keys = [
+  { key = 0, icon = "tabler:switch-horizontal", icon_color = "#A5D6A7", label = "Switch vehicle", action = { game_keys = "tab" } },
+  { key = 1, icon = "tabler:door", icon_color = "#A5D6A7", label = "Enter / exit", action = { game_keys = "e" } },
+  { key = 2, icon = "tabler:link", icon_color = "#A5D6A7", label = "Attach", action = { game_keys = "q" } },
+  { key = 3, icon = "tabler:arrows-vertical", icon_color = "#A5D6A7", label = "Lift / lower", action = { game_keys = "v" } },
+  { key = 4, icon = "tabler:robot", icon_color = "#A5D6A7", label = "AI worker", action = { game_keys = "h" } },
+  { key = 5, icon = "tabler:map", icon_color = "#FFD54F", label = "Map", action = { game_keys = "9" } },
+  { key = 6, icon = "tabler:shopping-cart", icon_color = "#FFD54F", label = "Shop", action = { game_keys = "p" } },
+  { key = 7, icon = "tabler:camera", icon_color = "#FFD54F", label = "Camera", action = { game_keys = "c" } },
+  { key = 8, icon = "tabler:gauge", icon_color = "#FFD54F", label = "Cruise", action = { game_keys = "3" } },
+  { key = 9, icon = "tabler:menu-2", icon_color = "#FFD54F", label = "Menu", action = { game_keys = "esc" } },
+]

@@ -1,0 +1,33 @@
+# Genshin Impact. Source: magicgameworld.com Genshin Impact controls.
+# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+# HoYoverse forbids macros, so this has menu keys only, one per press.
+# The game runs as administrator; Windows only lets keys reach it from a program that does too.
+[[profiles]]
+name = "Genshin Impact"
+icon = "tabler:wind"
+base = "Base"
+apps = ["GenshinImpact", "YuanShen"]
+
+[profiles.keypad]
+key_color = "#0E1626"
+text_color = "#E3F2FD"
+
+[profiles.lighting]
+color = "#4FC3F7"
+effect = "static"
+
+[[profiles.pages]]
+name = "Genshin Impact"
+keys = [
+  { key = 0, icon = "tabler:menu-2", icon_color = "#81D4FA", label = "Menu", action = { game_keys = "esc" } },
+  { key = 1, icon = "tabler:map", icon_color = "#81D4FA", label = "Map", action = { game_keys = "m" } },
+  { key = 2, icon = "tabler:backpack", icon_color = "#81D4FA", label = "Inventory", action = { game_keys = "b" } },
+  { key = 3, icon = "tabler:users", icon_color = "#81D4FA", label = "Characters", action = { game_keys = "c" } },
+  { key = 4, icon = "tabler:list-check", icon_color = "#81D4FA", label = "Quests", action = { game_keys = "j" } },
+  { key = 5, icon = "tabler:star", icon_color = "#FFD54F", label = "Wish", action = { game_keys = "f3" } },
+  { key = 6, icon = "tabler:book", icon_color = "#FFD54F", label = "Handbook", action = { game_keys = "f1" } },
+  { key = 7, icon = "tabler:users-group", icon_color = "#FFD54F", label = "Co-op", action = { game_keys = "f2" } },
+  { key = 8, icon = "tabler:ticket", icon_color = "#FFD54F", label = "Battle Pass", action = { game_keys = "f4" } },
+  { key = 9, icon = "tabler:calendar-event", icon_color = "#FFD54F", label = "Events", action = { game_keys = "f5" } },
+  { key = 10, icon = "tabler:message", icon_color = "#CE93D8", label = "Chat", action = { game_keys = "enter" } },
+]

@@ -1,0 +1,33 @@
+# Terraria. Source: Official Terraria Wiki, Controls.
+# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+[[profiles]]
+name = "Terraria"
+icon = "tabler:trees"
+base = "Base"
+apps = ["Terraria"]
+
+[profiles.keypad]
+key_color = "#0C1420"
+text_color = "#E3F2FD"
+
+[profiles.lighting]
+color = "#43A047"
+effect = "static"
+
+[[profiles.pages]]
+name = "Terraria"
+keys = [
+  { key = 0, icon = "tabler:backpack", icon_color = "#A5D6A7", label = "Inventory", action = { game_keys = "esc" } },
+  { key = 1, icon = "tabler:map", icon_color = "#A5D6A7", label = "Map", action = { game_keys = "m" } },
+  { key = 2, icon = "tabler:heart", icon_color = "#A5D6A7", label = "Heal", action = { game_keys = "h" } },
+  { key = 3, icon = "tabler:droplet", icon_color = "#A5D6A7", label = "Mana", action = { game_keys = "j" } },
+  { key = 4, icon = "tabler:bolt", icon_color = "#A5D6A7", label = "Buff", action = { game_keys = "b" } },
+  { key = 5, icon = "tabler:link", icon_color = "#EF9A9A", label = "Grapple", action = { game_keys = "e" } },
+  { key = 6, icon = "tabler:horse", icon_color = "#EF9A9A", label = "Mount", action = { game_keys = "r" } },
+  { key = 7, icon = "tabler:sparkles", icon_color = "#EF9A9A", label = "Powers", action = { game_keys = "c" } },
+  { key = 8, icon = "tabler:circle-number-1", icon_color = "#EF9A9A", label = "Loadout 1", action = { game_keys = "f1" } },
+  { key = 9, icon = "tabler:circle-number-2", icon_color = "#EF9A9A", label = "Loadout 2", action = { game_keys = "f2" } },
+  { key = 10, icon = "tabler:circle-number-3", icon_color = "#90CAF9", label = "Loadout 3", action = { game_keys = "f3" } },
+  { key = 11, icon = "tabler:camera", icon_color = "#90CAF9", label = "Camera", action = { game_keys = "f4" } },
+  { key = 12, icon = "tabler:message", icon_color = "#90CAF9", label = "Chat", action = { game_keys = "enter" } },
+]

@@ -1,0 +1,33 @@
+# Cities: Skylines II. Source: shacknews.com Cities: Skylines 2 controls.
+# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+[[profiles]]
+name = "Cities: Skylines II"
+icon = "tabler:building-skyscraper"
+base = "Base"
+apps = ["Cities2"]
+
+[profiles.keypad]
+key_color = "#0A1220"
+text_color = "#E3F2FD"
+
+[profiles.lighting]
+color = "#29B6F6"
+effect = "static"
+
+[[profiles.pages]]
+name = "Cities: Skylines II"
+keys = [
+  { key = 0, icon = "tabler:player-pause", icon_color = "#81D4FA", label = "Pause", action = { game_keys = "space" } },
+  { key = 1, icon = "tabler:player-play", icon_color = "#81D4FA", label = "Speed 1", action = { game_keys = "1" } },
+  { key = 2, icon = "tabler:player-track-next", icon_color = "#81D4FA", label = "Speed 2", action = { game_keys = "2" } },
+  { key = 3, icon = "tabler:chevrons-right", icon_color = "#81D4FA", label = "Speed 3", action = { game_keys = "3" } },
+  { key = 4, icon = "tabler:bulldozer", icon_color = "#81D4FA", label = "Bulldoze", action = { game_keys = "b" } },
+  { key = 5, icon = "tabler:trending-up", icon_color = "#FFD54F", label = "Progression", action = { game_keys = "p" } },
+  { key = 6, icon = "tabler:coin", icon_color = "#FFD54F", label = "Economy", action = { game_keys = "z" } },
+  { key = 7, icon = "tabler:info-circle", icon_color = "#FFD54F", label = "City info", action = { game_keys = "c" } },
+  { key = 8, icon = "tabler:chart-bar", icon_color = "#FFD54F", label = "Statistics", action = { game_keys = "v" } },
+  { key = 9, icon = "tabler:bus", icon_color = "#FFD54F", label = "Transport", action = { game_keys = "x" } },
+  { key = 10, icon = "tabler:camera", icon_color = "#A5D6A7", label = "Photo mode", action = { game_keys = "." } },
+  { key = 11, icon = "tabler:device-floppy", icon_color = "#A5D6A7", label = "Quick save", action = { game_keys = "f5" } },
+  { key = 12, icon = "tabler:upload", icon_color = "#A5D6A7", label = "Quick load", action = { game_keys = "f9" } },
+]

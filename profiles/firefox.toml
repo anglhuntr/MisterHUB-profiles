@@ -1,0 +1,55 @@
+# Firefox. Private window is Ctrl+Shift+P and Ctrl+M mutes the tab, unlike Chrome.
+# Source: Mozilla's "Keyboard shortcuts" article (read through a copy; Mozilla's site blocks
+# automatic reading), cross-checked for Ctrl+Shift+P and Ctrl+Shift+T.
+[[profiles]]
+name = "Firefox"
+icon = "tabler:world"
+base = "Base"
+apps = ["firefox"]
+
+[profiles.keypad]
+key_color = "#1E1410"
+text_color = "#FFF3E0"
+
+[profiles.lighting]
+color = "#FF7043"
+effect = "static"
+
+[[profiles.pages]]
+name = "Browse"
+keys = [
+  { key = 0, icon = "tabler:arrow-left", icon_color = "#FF9E40", label = "Back", action = { keys = "alt+left" } },
+  { key = 1, icon = "tabler:arrow-right", icon_color = "#FF9E40", label = "Forward", action = { keys = "alt+right" } },
+  { key = 2, icon = "tabler:reload", icon_color = "#FF9E40", label = "Reload", action = { keys = "ctrl+r" } },
+  { key = 3, icon = "tabler:square-plus", icon_color = "#FF9E40", label = "New tab", action = { keys = "ctrl+t" } },
+  { key = 4, icon = "tabler:square-x", icon_color = "#FF9E40", label = "Close tab", action = { keys = "ctrl+w" } },
+  { key = 5, icon = "tabler:restore", icon_color = "#CE93D8", label = "Reopen", action = { keys = "ctrl+shift+t" } },
+  { key = 6, icon = "tabler:spy", icon_color = "#CE93D8", label = "Private", action = { keys = "ctrl+shift+p" } },
+  { key = 7, icon = "tabler:bookmark", icon_color = "#CE93D8", label = "Bookmark", action = { keys = "ctrl+d" } },
+  { key = 8, icon = "tabler:download", icon_color = "#CE93D8", label = "Downloads", action = { keys = "ctrl+j" } },
+  { key = 9, icon = "tabler:dots", icon_color = "#CE93D8", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Tools"
+keys = [
+  { key = 0, icon = "tabler:search", icon_color = "#FF9E40", label = "Find", action = { keys = "ctrl+f" } },
+  { key = 1, icon = "tabler:history", icon_color = "#FF9E40", label = "History", action = { keys = "ctrl+h" } },
+  { key = 2, icon = "tabler:maximize", icon_color = "#FF9E40", label = "Full screen", action = { keys = "f11" } },
+  { key = 3, icon = "tabler:zoom-reset", icon_color = "#FF9E40", label = "Zoom 100%", action = { keys = "ctrl+0" } },
+  { key = 4, icon = "tabler:app-window", icon_color = "#FF9E40", label = "New window", action = { keys = "ctrl+n" } },
+  { key = 5, icon = "tabler:volume-off", icon_color = "#CE93D8", label = "Mute tab", action = { keys = "ctrl+m" } },
+  { key = 6, icon = "tabler:printer", icon_color = "#CE93D8", label = "Print", action = { keys = "ctrl+p" } },
+  { key = 7, icon = "tabler:code", icon_color = "#CE93D8", label = "Dev tools", action = { keys = "f12" } },
+  { key = 8, icon = "tabler:link", icon_color = "#CE93D8", label = "Address", action = { keys = "ctrl+l" } },
+  { key = 9, icon = "tabler:arrow-back-up", icon_color = "#CE93D8", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Tabs"
+turn = { clockwise = { keys = "ctrl+tab" }, anticlockwise = { keys = "ctrl+shift+tab" } }
+
+[profiles.knobs.right]
+label = "Zoom"
+turn = { clockwise = { keys = "ctrl+=" }, anticlockwise = { keys = "ctrl+-" } }
+press = { keys = "ctrl+0" }

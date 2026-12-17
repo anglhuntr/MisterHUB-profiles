@@ -1,0 +1,32 @@
+# Sid Meier's Civilization VI. Source: keyboardista.pages.dev Civilization VI shortcuts.
+# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+[[profiles]]
+name = "Civilization VI"
+icon = "tabler:building-monument"
+base = "Base"
+apps = ["CivilizationVI", "CivilizationVI_DX12"]
+
+[profiles.keypad]
+key_color = "#0A1220"
+text_color = "#E3F2FD"
+
+[profiles.lighting]
+color = "#1565C0"
+effect = "static"
+
+[[profiles.pages]]
+name = "Civilization VI"
+keys = [
+  { key = 0, icon = "tabler:player-skip-forward", icon_color = "#90CAF9", label = "End turn", action = { game_keys = "enter" } },
+  { key = 1, icon = "tabler:flask", icon_color = "#90CAF9", label = "Tech tree", action = { game_keys = "t" } },
+  { key = 2, icon = "tabler:building-bank", icon_color = "#90CAF9", label = "Civics", action = { game_keys = "c" } },
+  { key = 3, icon = "tabler:crown", icon_color = "#90CAF9", label = "Government", action = { game_keys = "f7" } },
+  { key = 4, icon = "tabler:coin", icon_color = "#90CAF9", label = "Trade", action = { game_keys = "f4" } },
+  { key = 5, icon = "tabler:star", icon_color = "#FFD54F", label = "Great People", action = { game_keys = "o" } },
+  { key = 6, icon = "tabler:sparkles", icon_color = "#FFD54F", label = "Religion", action = { game_keys = "l" } },
+  { key = 7, icon = "tabler:building-community", icon_color = "#FFD54F", label = "City-States", action = { game_keys = "f2" } },
+  { key = 8, icon = "tabler:book", icon_color = "#FFD54F", label = "Civilopedia", action = { game_keys = "f9" } },
+  { key = 9, icon = "tabler:map", icon_color = "#FFD54F", label = "Strategy view", action = { game_keys = "=" } },
+  { key = 10, icon = "tabler:device-floppy", icon_color = "#A5D6A7", label = "Quick save", action = { game_keys = "f5" } },
+  { key = 11, icon = "tabler:upload", icon_color = "#A5D6A7", label = "Quick load", action = { game_keys = "f6" } },
+]

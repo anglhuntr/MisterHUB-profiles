@@ -1,0 +1,28 @@
+# 7 Days to Die. Source: 7 Days to Die Wiki, Controls.
+# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+[[profiles]]
+name = "7 Days to Die"
+icon = "tabler:skull"
+base = "Base"
+apps = ["7DaysToDie"]
+
+[profiles.keypad]
+key_color = "#1A0C0A"
+text_color = "#FBE9E7"
+
+[profiles.lighting]
+color = "#C62828"
+effect = "static"
+
+[[profiles.pages]]
+name = "7 Days to Die"
+keys = [
+  { key = 0, icon = "tabler:hammer", icon_color = "#EF9A9A", label = "Crafting", action = { game_keys = "tab" } },
+  { key = 1, icon = "tabler:map", icon_color = "#EF9A9A", label = "Map", action = { game_keys = "m" } },
+  { key = 2, icon = "tabler:list-check", icon_color = "#EF9A9A", label = "Quests", action = { game_keys = "o" } },
+  { key = 3, icon = "tabler:star", icon_color = "#EF9A9A", label = "Skills", action = { game_keys = "n" } },
+  { key = 4, icon = "tabler:user", icon_color = "#EF9A9A", label = "Character", action = { game_keys = "b" } },
+  { key = 5, icon = "tabler:bulb", icon_color = "#FFD54F", label = "Flashlight", action = { game_keys = "f" } },
+  { key = 6, icon = "tabler:hand-finger", icon_color = "#FFD54F", label = "Interact", action = { game_keys = "e" } },
+  { key = 7, icon = "tabler:reload", icon_color = "#FFD54F", label = "Reload", action = { game_keys = "r" } },
+]

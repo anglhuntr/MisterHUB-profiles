@@ -1,0 +1,31 @@
+# Zoom Workplace. Stays on the hub for the whole meeting, and its keys reach Zoom from any app.
+# Source: Zoom's "Hot keys and keyboard shortcuts" article (Windows).
+[[profiles]]
+name = "Zoom"
+icon = "tabler:video"
+base = "Base"
+apps = ["zoom"]
+stay_in_calls = true
+
+[profiles.keypad]
+key_color = "#0B1A2E"
+text_color = "#E3F2FD"
+
+[profiles.lighting]
+color = "#2D8CFF"
+effect = "static"
+
+[[profiles.pages]]
+name = "Meeting"
+keys = [
+  { key = 0, icon = "tabler:microphone-off", icon_color = "#64B5F6", label = "Mute", action = { app_keys = { app = "zoom", keys = "alt+a" } } },
+  { key = 1, icon = "tabler:video-off", icon_color = "#64B5F6", label = "Camera", action = { app_keys = { app = "zoom", keys = "alt+v" } } },
+  { key = 2, icon = "tabler:hand-stop", icon_color = "#FFD54F", label = "Hand", action = { app_keys = { app = "zoom", keys = "alt+y" } } },
+  { key = 3, icon = "tabler:screen-share", icon_color = "#64B5F6", label = "Share", action = { app_keys = { app = "zoom", keys = "alt+s" } } },
+  { key = 4, icon = "tabler:door-exit", label = "Leave", color = "#C62828", text_color = "#FFFFFF", action = { app_keys = { app = "zoom", keys = "alt+q" } } },
+  { key = 5, icon = "tabler:player-pause", icon_color = "#64B5F6", label = "Pause share", action = { app_keys = { app = "zoom", keys = "alt+t" } } },
+  { key = 6, icon = "tabler:users", icon_color = "#64B5F6", label = "People", action = { app_keys = { app = "zoom", keys = "alt+u" } } },
+  { key = 7, icon = "tabler:message", icon_color = "#64B5F6", label = "Chat", action = { app_keys = { app = "zoom", keys = "alt+h" } } },
+  { key = 8, icon = "tabler:layout-grid", icon_color = "#64B5F6", label = "Gallery", action = { app_keys = { app = "zoom", keys = "alt+f2" } } },
+  { key = 9, icon = "tabler:player-record", icon_color = "#E57373", label = "Record", action = { app_keys = { app = "zoom", keys = "alt+r" } } },
+]

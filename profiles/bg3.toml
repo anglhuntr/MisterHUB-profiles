@@ -1,0 +1,35 @@
+# Baldur's Gate 3. Source: bg3.wiki, Controls.
+# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+[[profiles]]
+name = "Baldur's Gate 3"
+icon = "tabler:dice-5"
+base = "Base"
+apps = ["bg3", "bg3_dx11"]
+
+[profiles.keypad]
+key_color = "#140E1A"
+text_color = "#F3E5F5"
+
+[profiles.lighting]
+color = "#9C27B0"
+effect = "static"
+
+[[profiles.pages]]
+name = "Baldur's Gate 3"
+keys = [
+  { key = 0, icon = "tabler:backpack", icon_color = "#CE93D8", label = "Inventory", action = { game_keys = "i" } },
+  { key = 1, icon = "tabler:user", icon_color = "#CE93D8", label = "Character", action = { game_keys = "n" } },
+  { key = 2, icon = "tabler:book", icon_color = "#CE93D8", label = "Spellbook", action = { game_keys = "k" } },
+  { key = 3, icon = "tabler:notebook", icon_color = "#CE93D8", label = "Journal", action = { game_keys = "j" } },
+  { key = 4, icon = "tabler:map", icon_color = "#CE93D8", label = "Map", action = { game_keys = "m" } },
+  { key = 5, icon = "tabler:flask", icon_color = "#FFD54F", label = "Alchemy", action = { game_keys = "h" } },
+  { key = 6, icon = "tabler:bolt", icon_color = "#FFD54F", label = "Reactions", action = { game_keys = "l" } },
+  { key = 7, icon = "tabler:eye-off", icon_color = "#FFD54F", label = "Hide", action = { game_keys = "c" } },
+  { key = 8, icon = "tabler:users-group", icon_color = "#FFD54F", label = "Group", action = { game_keys = "g" } },
+  { key = 9, icon = "tabler:player-skip-forward", icon_color = "#FFD54F", label = "End turn", action = { game_keys = "space" } },
+  { key = 10, icon = "tabler:hourglass", icon_color = "#81D4FA", label = "Turn-based", action = { game_keys = "shift+space" } },
+  { key = 11, icon = "tabler:camera", icon_color = "#81D4FA", label = "Tactical cam", action = { game_keys = "o" } },
+  { key = 12, icon = "tabler:device-floppy", icon_color = "#81D4FA", label = "Quick save", action = { game_keys = "f5" } },
+  { key = 13, icon = "tabler:upload", icon_color = "#81D4FA", label = "Quick load", action = { game_keys = "f8" } },
+  { key = 14, icon = "tabler:layout-off", icon_color = "#81D4FA", label = "Hide UI", action = { game_keys = "f10" } },
+]

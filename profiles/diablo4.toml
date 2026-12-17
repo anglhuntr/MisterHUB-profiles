@@ -1,0 +1,33 @@
+# Diablo IV. Source: segmentnext.com Diablo 4 keybinds.
+# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+[[profiles]]
+name = "Diablo IV"
+icon = "tabler:flame"
+base = "Base"
+apps = ["Diablo IV"]
+
+[profiles.keypad]
+key_color = "#1A0A0A"
+text_color = "#FBE9E7"
+
+[profiles.lighting]
+color = "#C62828"
+effect = "static"
+
+[[profiles.pages]]
+name = "Diablo IV"
+keys = [
+  { key = 0, icon = "tabler:map", icon_color = "#EF9A9A", label = "Map", action = { game_keys = "tab" } },
+  { key = 1, icon = "tabler:user", icon_color = "#EF9A9A", label = "Character", action = { game_keys = "c" } },
+  { key = 2, icon = "tabler:sparkles", icon_color = "#EF9A9A", label = "Abilities", action = { game_keys = "a" } },
+  { key = 3, icon = "tabler:affiliate", icon_color = "#EF9A9A", label = "Skill tree", action = { game_keys = "shift+s" } },
+  { key = 4, icon = "tabler:shield", icon_color = "#EF9A9A", label = "Class", action = { game_keys = "shift+c" } },
+  { key = 5, icon = "tabler:photo", icon_color = "#FFD54F", label = "Collections", action = { game_keys = "y" } },
+  { key = 6, icon = "tabler:notebook", icon_color = "#FFD54F", label = "Journal", action = { game_keys = "j" } },
+  { key = 7, icon = "tabler:users-group", icon_color = "#FFD54F", label = "Clan", action = { game_keys = "n" } },
+  { key = 8, icon = "tabler:users", icon_color = "#FFD54F", label = "Social", action = { game_keys = "o" } },
+  { key = 9, icon = "tabler:shopping-cart", icon_color = "#FFD54F", label = "Shop", action = { game_keys = "p" } },
+  { key = 10, icon = "tabler:door", icon_color = "#B0BEC5", label = "Portal", action = { game_keys = "t" } },
+  { key = 11, icon = "tabler:flask", icon_color = "#B0BEC5", label = "Potion", action = { game_keys = "q" } },
+  { key = 12, icon = "tabler:gauge", icon_color = "#B0BEC5", label = "FPS", action = { game_keys = "ctrl+r" } },
+]

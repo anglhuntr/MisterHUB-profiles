@@ -1,0 +1,30 @@
+# Honkai: Star Rail. Source: magicgameworld.com Honkai: Star Rail controls.
+# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+# HoYoverse forbids macros, so this has menu keys only, one per press.
+# The game runs as administrator; Windows only lets keys reach it from a program that does too.
+[[profiles]]
+name = "Honkai: Star Rail"
+icon = "tabler:rocket"
+base = "Base"
+apps = ["StarRail"]
+
+[profiles.keypad]
+key_color = "#0E1022"
+text_color = "#EDE7F6"
+
+[profiles.lighting]
+color = "#9575CD"
+effect = "static"
+
+[[profiles.pages]]
+name = "Honkai: Star Rail"
+keys = [
+  { key = 0, icon = "tabler:menu-2", icon_color = "#B39DDB", label = "Menu", action = { game_keys = "esc" } },
+  { key = 1, icon = "tabler:map", icon_color = "#B39DDB", label = "Map", action = { game_keys = "m" } },
+  { key = 2, icon = "tabler:backpack", icon_color = "#B39DDB", label = "Inventory", action = { game_keys = "b" } },
+  { key = 3, icon = "tabler:users", icon_color = "#B39DDB", label = "Characters", action = { game_keys = "c" } },
+  { key = 4, icon = "tabler:list-check", icon_color = "#B39DDB", label = "Missions", action = { game_keys = "j" } },
+  { key = 5, icon = "tabler:apps", icon_color = "#FFD54F", label = "Shortcuts", action = { game_keys = "tab" } },
+  { key = 6, icon = "tabler:robot", icon_color = "#FFD54F", label = "Auto battle", action = { game_keys = "v" } },
+  { key = 7, icon = "tabler:help", icon_color = "#FFD54F", label = "Tutorial", action = { game_keys = "g" } },
+]

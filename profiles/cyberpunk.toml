@@ -1,0 +1,27 @@
+# Cyberpunk 2077. Source: Cyberpunk 2077 Wiki (Fextralife), Controls.
+# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+[[profiles]]
+name = "Cyberpunk 2077"
+icon = "tabler:cpu"
+base = "Base"
+apps = ["Cyberpunk2077"]
+
+[profiles.keypad]
+key_color = "#14140A"
+text_color = "#FFFDE7"
+
+[profiles.lighting]
+color = "#FCEE0A"
+effect = "static"
+
+[[profiles.pages]]
+name = "Cyberpunk 2077"
+keys = [
+  { key = 0, icon = "tabler:device-mobile", icon_color = "#FFF176", label = "Phone", action = { game_keys = "t" } },
+  { key = 1, icon = "tabler:car", icon_color = "#FFF176", label = "Vehicle", action = { game_keys = "v" } },
+  { key = 2, icon = "tabler:sword", icon_color = "#FFF176", label = "Weapon", action = { game_keys = "b" } },
+  { key = 3, icon = "tabler:map", icon_color = "#FFF176", label = "Map", action = { game_keys = "m" } },
+  { key = 4, icon = "tabler:notebook", icon_color = "#FFF176", label = "Journal", action = { game_keys = "j" } },
+  { key = 5, icon = "tabler:bell", icon_color = "#4DD0E1", label = "Notices", action = { game_keys = "z" } },
+  { key = 6, icon = "tabler:camera", icon_color = "#4DD0E1", label = "Photo mode", action = { game_keys = "n" } },
+]

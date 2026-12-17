@@ -1,0 +1,31 @@
+# ARK: Survival Ascended. Source: ARK Wiki, Controls (written for Survival Evolved).
+# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+# These keys come from ARK: Survival Evolved; Ascended is expected to share them.
+[[profiles]]
+name = "ARK"
+icon = "tabler:bone"
+base = "Base"
+apps = ["ArkAscended"]
+
+[profiles.keypad]
+key_color = "#0C1418"
+text_color = "#E0F7FA"
+
+[profiles.lighting]
+color = "#26A69A"
+effect = "static"
+
+[[profiles.pages]]
+name = "ARK"
+keys = [
+  { key = 0, icon = "tabler:backpack", icon_color = "#80CBC4", label = "Inventory", action = { game_keys = "i" } },
+  { key = 1, icon = "tabler:hammer", icon_color = "#80CBC4", label = "Craft", action = { game_keys = "v" } },
+  { key = 2, icon = "tabler:map", icon_color = "#80CBC4", label = "Map", action = { game_keys = "m" } },
+  { key = 3, icon = "tabler:map-pin", icon_color = "#80CBC4", label = "Marker", action = { game_keys = "p" } },
+  { key = 4, icon = "tabler:walk", icon_color = "#80CBC4", label = "Follow one", action = { game_keys = "t" } },
+  { key = 5, icon = "tabler:hand-stop", icon_color = "#FFD54F", label = "Stop one", action = { game_keys = "y" } },
+  { key = 6, icon = "tabler:users", icon_color = "#FFD54F", label = "Follow all", action = { game_keys = "j" } },
+  { key = 7, icon = "tabler:ban", icon_color = "#FFD54F", label = "Stop all", action = { game_keys = "u" } },
+  { key = 8, icon = "tabler:message", icon_color = "#FFD54F", label = "Chat", action = { game_keys = "enter" } },
+  { key = 9, icon = "tabler:messages", icon_color = "#FFD54F", label = "Tribe chat", action = { game_keys = "/" } },
+]

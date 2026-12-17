@@ -1,0 +1,33 @@
+# Wuthering Waves. Source: magicgameworld.com Wuthering Waves controls.
+# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+# The game's program has Unreal Engine's default name, so this matches its window title instead.
+[[profiles]]
+name = "Wuthering Waves"
+icon = "tabler:wave-sine"
+base = "Base"
+apps = ["client-win64-shipping: Wuthering Waves"]
+
+[profiles.keypad]
+key_color = "#0C1418"
+text_color = "#E0F7FA"
+
+[profiles.lighting]
+color = "#26C6DA"
+effect = "static"
+
+[[profiles.pages]]
+name = "Wuthering Waves"
+keys = [
+  { key = 0, icon = "tabler:menu-2", icon_color = "#80DEEA", label = "Menu", action = { game_keys = "esc" } },
+  { key = 1, icon = "tabler:map", icon_color = "#80DEEA", label = "Map", action = { game_keys = "m" } },
+  { key = 2, icon = "tabler:backpack", icon_color = "#80DEEA", label = "Backpack", action = { game_keys = "b" } },
+  { key = 3, icon = "tabler:users", icon_color = "#80DEEA", label = "Resonators", action = { game_keys = "c" } },
+  { key = 4, icon = "tabler:list-check", icon_color = "#80DEEA", label = "Quests", action = { game_keys = "j" } },
+  { key = 5, icon = "tabler:users-group", icon_color = "#FFD54F", label = "Team", action = { game_keys = "l" } },
+  { key = 6, icon = "tabler:mail", icon_color = "#FFD54F", label = "Mail", action = { game_keys = "n" } },
+  { key = 7, icon = "tabler:message", icon_color = "#FFD54F", label = "Chat", action = { game_keys = "enter" } },
+  { key = 8, icon = "tabler:calendar-event", icon_color = "#FFD54F", label = "Events", action = { game_keys = "f1" } },
+  { key = 9, icon = "tabler:book", icon_color = "#FFD54F", label = "Guidebook", action = { game_keys = "f2" } },
+  { key = 10, icon = "tabler:star", icon_color = "#CE93D8", label = "Convene", action = { game_keys = "f3" } },
+  { key = 11, icon = "tabler:microphone-2", icon_color = "#CE93D8", label = "Podcast", action = { game_keys = "f4" } },
+]

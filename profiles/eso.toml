@@ -1,0 +1,31 @@
+# The Elder Scrolls Online. Source: defkey.com Elder Scrolls Online shortcuts (2020).
+# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+[[profiles]]
+name = "Elder Scrolls Online"
+icon = "tabler:mountain"
+base = "Base"
+apps = ["eso64"]
+
+[profiles.keypad]
+key_color = "#12100A"
+text_color = "#FFF8E1"
+
+[profiles.lighting]
+color = "#C9A227"
+effect = "static"
+
+[[profiles.pages]]
+name = "Elder Scrolls Online"
+keys = [
+  { key = 0, icon = "tabler:backpack", icon_color = "#FFD54F", label = "Inventory", action = { game_keys = "i" } },
+  { key = 1, icon = "tabler:user", icon_color = "#FFD54F", label = "Character", action = { game_keys = "c" } },
+  { key = 2, icon = "tabler:star", icon_color = "#FFD54F", label = "Champion", action = { game_keys = "=" } },
+  { key = 3, icon = "tabler:notebook", icon_color = "#FFD54F", label = "Journal", action = { game_keys = "j" } },
+  { key = 4, icon = "tabler:map", icon_color = "#FFD54F", label = "Map", action = { game_keys = "m" } },
+  { key = 5, icon = "tabler:users", icon_color = "#90CAF9", label = "Group", action = { game_keys = "p" } },
+  { key = 6, icon = "tabler:users-group", icon_color = "#90CAF9", label = "Guilds", action = { game_keys = "g" } },
+  { key = 7, icon = "tabler:photo", icon_color = "#90CAF9", label = "Collections", action = { game_keys = "u" } },
+  { key = 8, icon = "tabler:shopping-cart", icon_color = "#90CAF9", label = "Crown Store", action = { game_keys = "." } },
+  { key = 9, icon = "tabler:swords", icon_color = "#90CAF9", label = "Alliance War", action = { game_keys = "l" } },
+  { key = 10, icon = "tabler:bell", icon_color = "#B0BEC5", label = "Notices", action = { game_keys = "n" } },
+]

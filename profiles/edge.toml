@@ -1,0 +1,40 @@
+# Microsoft Edge: the Browsers profile, plus a page of Edge's own keys.
+# Source: Microsoft's "Keyboard shortcuts in Microsoft Edge" support article.
+[[profiles]]
+name = "Edge"
+icon = "tabler:world"
+base = "Browsers"
+apps = ["msedge"]
+
+[profiles.keypad]
+key_color = "#0B1A1E"
+text_color = "#E0F7FA"
+
+[profiles.lighting]
+color = "#26C6DA"
+effect = "static"
+
+# Pages 1 and 2 are the Browsers pages; page 2's last key leads on to Edge's page.
+[[profiles.pages]]
+name = "Browse"
+
+[[profiles.pages]]
+name = "Tools"
+keys = [
+  { key = 9, icon = "tabler:dots", icon_color = "#FFB74D", label = "Edge", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Edge"
+keys = [
+  { key = 0, icon = "tabler:speakerphone", icon_color = "#4DD0E1", label = "Read aloud", action = { keys = "ctrl+shift+u" } },
+  { key = 1, icon = "tabler:book", icon_color = "#4DD0E1", label = "Reader", action = { keys = "f9" } },
+  { key = 2, icon = "tabler:stack-2", icon_color = "#4DD0E1", label = "Collections", action = { keys = "ctrl+shift+y" } },
+  { key = 3, icon = "tabler:layout-sidebar-right", icon_color = "#4DD0E1", label = "Side search", action = { keys = "ctrl+shift+e" } },
+  { key = 4, icon = "tabler:code", icon_color = "#4DD0E1", label = "Dev tools", action = { keys = "ctrl+shift+i" } },
+  { key = 5 },
+  { key = 6 },
+  { key = 7 },
+  { key = 8 },
+  { key = 9, icon = "tabler:arrow-back-up", icon_color = "#FFB74D", label = "Back", action = { page = 1 } },
+]

@@ -1,0 +1,33 @@
+# Microsoft Excel. Source: Microsoft's "Keyboard shortcuts in Excel" article.
+[[profiles]]
+name = "Excel"
+icon = "tabler:table"
+base = "Base"
+apps = ["excel"]
+
+[profiles.keypad]
+key_color = "#0E1A12"
+text_color = "#E8F5E9"
+
+[profiles.lighting]
+color = "#21A366"
+effect = "static"
+
+[[profiles.pages]]
+name = "Cells"
+keys = [
+  { key = 0, icon = "tabler:sum", icon_color = "#81C784", label = "AutoSum", action = { keys = "alt+=" } },
+  { key = 1, icon = "tabler:math-function", icon_color = "#81C784", label = "Function", action = { keys = "shift+f3" } },
+  { key = 2, icon = "tabler:arrow-bar-to-down", icon_color = "#81C784", label = "Fill down", action = { keys = "ctrl+d" } },
+  { key = 3, icon = "tabler:bolt", icon_color = "#81C784", label = "Flash Fill", action = { keys = "ctrl+e" } },
+  { key = 4, icon = "tabler:table-plus", icon_color = "#81C784", label = "Table", action = { keys = "ctrl+t" } },
+  { key = 5, icon = "tabler:calendar", icon_color = "#FFE082", label = "Today", action = { keys = "ctrl+;" } },
+  { key = 6, icon = "tabler:clock", icon_color = "#FFE082", label = "Now", action = { keys = "ctrl+shift+;" } },
+  { key = 7, icon = "tabler:adjustments", icon_color = "#FFE082", label = "Format", action = { keys = "ctrl+1" } },
+  { key = 8, icon = "tabler:chart-bar", icon_color = "#FFE082", label = "Chart", action = { keys = "alt+f1" } },
+  { key = 9, icon = "tabler:refresh", icon_color = "#FFE082", label = "Calculate", action = { keys = "f9" } },
+]
+
+[profiles.dial]
+label = "Sheets"
+turn = { clockwise = { keys = "ctrl+pagedown" }, anticlockwise = { keys = "ctrl+pageup" } }

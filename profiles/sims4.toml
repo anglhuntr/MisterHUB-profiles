@@ -1,0 +1,34 @@
+# The Sims 4. Source: tutorialtactic.com Sims 4 shortcuts.
+# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+# Guides disagree on whether F2 is Buy and F3 is Build; check in the game.
+[[profiles]]
+name = "The Sims 4"
+icon = "tabler:home-heart"
+base = "Base"
+apps = ["TS4_x64"]
+
+[profiles.keypad]
+key_color = "#0C1A12"
+text_color = "#E8F5E9"
+
+[profiles.lighting]
+color = "#4CAF50"
+effect = "static"
+
+[[profiles.pages]]
+name = "The Sims 4"
+keys = [
+  { key = 0, icon = "tabler:player-pause", icon_color = "#A5D6A7", label = "Pause", action = { game_keys = "p" } },
+  { key = 1, icon = "tabler:player-play", icon_color = "#A5D6A7", label = "Normal", action = { game_keys = "1" } },
+  { key = 2, icon = "tabler:player-track-next", icon_color = "#A5D6A7", label = "Fast", action = { game_keys = "2" } },
+  { key = 3, icon = "tabler:chevrons-right", icon_color = "#A5D6A7", label = "Fastest", action = { game_keys = "3" } },
+  { key = 4, icon = "tabler:user", icon_color = "#A5D6A7", label = "Next Sim", action = { game_keys = "space" } },
+  { key = 5, icon = "tabler:home", icon_color = "#90CAF9", label = "Live", action = { game_keys = "f1" } },
+  { key = 6, icon = "tabler:shopping-cart", icon_color = "#90CAF9", label = "Buy", action = { game_keys = "f2" } },
+  { key = 7, icon = "tabler:hammer", icon_color = "#90CAF9", label = "Build", action = { game_keys = "f3" } },
+  { key = 8, icon = "tabler:photo", icon_color = "#90CAF9", label = "Gallery", action = { game_keys = "f4" } },
+  { key = 9, icon = "tabler:eye", icon_color = "#90CAF9", label = "First person", action = { game_keys = "shift+tab" } },
+  { key = 10, icon = "tabler:camera", icon_color = "#FFD54F", label = "Screenshot", action = { game_keys = "c" } },
+  { key = 11, icon = "tabler:video", icon_color = "#FFD54F", label = "Record", action = { game_keys = "v" } },
+  { key = 12, icon = "tabler:terminal", icon_color = "#FFD54F", label = "Cheats", action = { game_keys = "ctrl+shift+c" } },
+]

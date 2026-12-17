@@ -1,0 +1,31 @@
+# World of Warcraft. Source: Warcraft Wiki and Engadget's shortcut list.
+# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+# Blizzard's input rules allow one key press per action; every key here is one press.
+[[profiles]]
+name = "World of Warcraft"
+icon = "tabler:shield"
+base = "Base"
+apps = ["Wow", "WowClassic"]
+
+[profiles.keypad]
+key_color = "#0B1220"
+text_color = "#E3F2FD"
+
+[profiles.lighting]
+color = "#F8B700"
+effect = "static"
+
+[[profiles.pages]]
+name = "World of Warcraft"
+keys = [
+  { key = 0, icon = "tabler:user", icon_color = "#FFD54F", label = "Character", action = { game_keys = "c" } },
+  { key = 1, icon = "tabler:book", icon_color = "#FFD54F", label = "Spellbook", action = { game_keys = "p" } },
+  { key = 2, icon = "tabler:affiliate", icon_color = "#FFD54F", label = "Talents", action = { game_keys = "n" } },
+  { key = 3, icon = "tabler:map", icon_color = "#FFD54F", label = "Map", action = { game_keys = "m" } },
+  { key = 4, icon = "tabler:backpack", icon_color = "#FFD54F", label = "Bags", action = { game_keys = "b" } },
+  { key = 5, icon = "tabler:packages", icon_color = "#90CAF9", label = "All bags", action = { game_keys = "shift+b" } },
+  { key = 6, icon = "tabler:list-check", icon_color = "#90CAF9", label = "Quests", action = { game_keys = "l" } },
+  { key = 7, icon = "tabler:users", icon_color = "#90CAF9", label = "Social", action = { game_keys = "o" } },
+  { key = 8, icon = "tabler:award", icon_color = "#90CAF9", label = "Reputation", action = { game_keys = "u" } },
+  { key = 9, icon = "tabler:swords", icon_color = "#90CAF9", label = "PvP", action = { game_keys = "shift+n" } },
+]

@@ -1,0 +1,30 @@
+# Minecraft: Bedrock Edition. Source: Minecraft Wiki, Controls.
+# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+[[profiles]]
+name = "Minecraft Bedrock"
+icon = "tabler:pick"
+base = "Base"
+apps = ["Minecraft.Windows"]
+
+[profiles.keypad]
+key_color = "#0F1A0C"
+text_color = "#E8F5E9"
+
+[profiles.lighting]
+color = "#5B8C32"
+effect = "static"
+
+[[profiles.pages]]
+name = "Minecraft Bedrock"
+keys = [
+  { key = 0, icon = "tabler:backpack", icon_color = "#9CCC65", label = "Inventory", action = { game_keys = "e" } },
+  { key = 1, icon = "tabler:arrow-down", icon_color = "#9CCC65", label = "Drop", action = { game_keys = "q" } },
+  { key = 2, icon = "tabler:switch-horizontal", icon_color = "#9CCC65", label = "Offhand", action = { game_keys = "f" } },
+  { key = 3, icon = "tabler:message", icon_color = "#9CCC65", label = "Chat", action = { game_keys = "t" } },
+  { key = 4, icon = "tabler:terminal", icon_color = "#9CCC65", label = "Command", action = { game_keys = "/" } },
+  { key = 5, icon = "tabler:users", icon_color = "#FFD54F", label = "Friends", action = { game_keys = "f4" } },
+  { key = 6, icon = "tabler:camera-rotate", icon_color = "#FFD54F", label = "Perspective", action = { game_keys = "f5" } },
+  { key = 7, icon = "tabler:eye-off", icon_color = "#FFD54F", label = "Hide HUD", action = { game_keys = "f1" } },
+  { key = 8, icon = "tabler:camera", icon_color = "#FFD54F", label = "Screenshot", action = { game_keys = "f2" } },
+  { key = 9, icon = "tabler:maximize", icon_color = "#FFD54F", label = "Fullscreen", action = { game_keys = "f11" } },
+]

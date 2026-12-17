@@ -1,0 +1,46 @@
+# JetBrains IDEs: IntelliJ IDEA, PyCharm, Android Studio, WebStorm, Rider, CLion, GoLand and
+# PhpStorm, which share the default Windows keymap. Source: jetbrains.com, IntelliJ IDEA
+# "Default keymap" for Windows. That the other IDEs use the same one is not checked.
+[[profiles]]
+name = "JetBrains"
+icon = "tabler:code"
+base = "Base"
+apps = ["idea64", "pycharm64", "studio64", "webstorm64", "rider64", "clion64", "goland64", "phpstorm64"]
+
+[profiles.keypad]
+key_color = "#1A1020"
+text_color = "#FCE4EC"
+
+[profiles.lighting]
+color = "#FE2857"
+effect = "static"
+
+[[profiles.pages]]
+name = "Code"
+keys = [
+  { key = 0, icon = "tabler:search", icon_color = "#F48FB1", label = "Everywhere", action = { macro = [{ keys = "shift" }, { wait = 40 }, { keys = "shift" }] } },
+  { key = 1, icon = "tabler:command", icon_color = "#F48FB1", label = "Actions", action = { keys = "ctrl+shift+a" } },
+  { key = 2, icon = "tabler:bulb", icon_color = "#F48FB1", label = "Fix", action = { keys = "alt+enter" } },
+  { key = 3, icon = "tabler:align-left", icon_color = "#F48FB1", label = "Reformat", action = { keys = "ctrl+alt+l" } },
+  { key = 4, icon = "tabler:clock", icon_color = "#F48FB1", label = "Recent", action = { keys = "ctrl+e" } },
+  { key = 5, icon = "tabler:arrow-guide", icon_color = "#FFB74D", label = "Declaration", action = { keys = "ctrl+b" } },
+  { key = 6, icon = "tabler:forms", icon_color = "#FFB74D", label = "Rename", action = { keys = "shift+f6" } },
+  { key = 7, icon = "tabler:file-search", icon_color = "#FFB74D", label = "Find in files", action = { keys = "ctrl+shift+f" } },
+  { key = 8, icon = "tabler:git-commit", icon_color = "#FFB74D", label = "Commit", action = { keys = "ctrl+k" } },
+  { key = 9, icon = "tabler:dots", icon_color = "#FFB74D", label = "Run", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Run"
+keys = [
+  { key = 0, icon = "tabler:player-play", icon_color = "#81C784", label = "Run", action = { keys = "shift+f10" } },
+  { key = 1, icon = "tabler:bug", icon_color = "#81C784", label = "Debug", action = { keys = "shift+f9" } },
+  { key = 2, icon = "tabler:circle-dot", icon_color = "#E57373", label = "Breakpoint", action = { keys = "ctrl+f8" } },
+  { key = 3, icon = "tabler:hammer", icon_color = "#F48FB1", label = "Build", action = { keys = "ctrl+f9" } },
+  { key = 4, icon = "tabler:git-pull-request", icon_color = "#F48FB1", label = "Update", action = { keys = "ctrl+t" } },
+  { key = 5 },
+  { key = 6 },
+  { key = 7 },
+  { key = 8 },
+  { key = 9, icon = "tabler:arrow-back-up", icon_color = "#FFB74D", label = "Back", action = { page = 1 } },
+]

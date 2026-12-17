@@ -1,0 +1,32 @@
+# Hearts of Iron IV. Source: defkey.com Hearts of Iron IV shortcuts.
+# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+[[profiles]]
+name = "Hearts of Iron IV"
+icon = "tabler:building-fortress"
+base = "Base"
+apps = ["hoi4"]
+
+[profiles.keypad]
+key_color = "#12140C"
+text_color = "#F1F8E9"
+
+[profiles.lighting]
+color = "#7C8B4A"
+effect = "static"
+
+[[profiles.pages]]
+name = "Hearts of Iron IV"
+keys = [
+  { key = 0, icon = "tabler:building-bank", icon_color = "#C5E1A5", label = "Government", action = { game_keys = "q" } },
+  { key = 1, icon = "tabler:flask", icon_color = "#C5E1A5", label = "Research", action = { game_keys = "w" } },
+  { key = 2, icon = "tabler:users", icon_color = "#C5E1A5", label = "Diplomacy", action = { game_keys = "e" } },
+  { key = 3, icon = "tabler:coin", icon_color = "#C5E1A5", label = "Trade", action = { game_keys = "r" } },
+  { key = 4, icon = "tabler:hammer", icon_color = "#C5E1A5", label = "Construction", action = { game_keys = "t" } },
+  { key = 5, icon = "tabler:building-factory", icon_color = "#FFD54F", label = "Production", action = { game_keys = "y" } },
+  { key = 6, icon = "tabler:user-plus", icon_color = "#FFD54F", label = "Recruitment", action = { game_keys = "u" } },
+  { key = 7, icon = "tabler:truck", icon_color = "#FFD54F", label = "Logistics", action = { game_keys = "i" } },
+  { key = 8, icon = "tabler:player-pause", icon_color = "#FFD54F", label = "Pause", action = { game_keys = "space" } },
+  { key = 9, icon = "tabler:map", icon_color = "#FFD54F", label = "Map mode", action = { game_keys = "f1" } },
+  { key = 10, icon = "tabler:packages", icon_color = "#90CAF9", label = "Supply", action = { game_keys = "f4" } },
+  { key = 11, icon = "tabler:search", icon_color = "#90CAF9", label = "Search", action = { game_keys = "f" } },
+]

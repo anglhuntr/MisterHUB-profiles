@@ -1,0 +1,35 @@
+# Krita: painting, with the dial rotating the canvas. Source: docs.krita.org, Navigation and
+# Edit menu pages.
+[[profiles]]
+name = "Krita"
+icon = "tabler:palette"
+base = "Base"
+apps = ["krita"]
+
+[profiles.keypad]
+key_color = "#14121F"
+text_color = "#EDE7F6"
+
+[profiles.lighting]
+color = "#3BABFF"
+effect = "static"
+
+[[profiles.pages]]
+name = "Paint"
+keys = [
+  { key = 0, icon = "tabler:eraser", icon_color = "#90CAF9", label = "Eraser", action = { keys = "e" } },
+  { key = 1, icon = "tabler:flip-vertical", icon_color = "#90CAF9", label = "Mirror", action = { keys = "m" } },
+  { key = 2, icon = "tabler:rotate", icon_color = "#90CAF9", label = "Reset turn", action = { keys = "5" } },
+  { key = 3, icon = "tabler:search", icon_color = "#90CAF9", label = "Actions", action = { keys = "ctrl+enter" } },
+  { key = 4, icon = "tabler:arrow-back-up", icon_color = "#FFCC80", label = "Undo", action = { keys = "ctrl+z" } },
+  { key = 5, icon = "tabler:arrow-forward-up", icon_color = "#FFCC80", label = "Redo", action = { keys = "ctrl+shift+z" } },
+]
+
+[profiles.dial]
+label = "Rotate"
+turn = { clockwise = { keys = "ctrl+]" }, anticlockwise = { keys = "ctrl+[" } }
+press = { keys = "5" }
+
+[profiles.knobs.right]
+label = "Zoom"
+turn = { clockwise = { keys = "plus" }, anticlockwise = { keys = "-" } }

@@ -1,0 +1,49 @@
+# Visual Studio Code, and Cursor, which ships the same keys.
+# Source: code.visualstudio.com/docs/reference/default-keybindings.
+[[profiles]]
+name = "Code"
+icon = "tabler:code"
+base = "Base"
+apps = ["code", "cursor"]
+
+[profiles.keypad]
+key_color = "#101820"
+text_color = "#E1F5FE"
+
+[profiles.lighting]
+color = "#29B6F6"
+effect = "static"
+
+[[profiles.pages]]
+name = "Edit"
+keys = [
+  { key = 0, icon = "tabler:command", icon_color = "#4FC3F7", label = "Commands", action = { keys = "ctrl+shift+p" } },
+  { key = 1, icon = "tabler:file-search", icon_color = "#4FC3F7", label = "Open file", action = { keys = "ctrl+p" } },
+  { key = 2, icon = "tabler:terminal-2", icon_color = "#4FC3F7", label = "Terminal", action = { keys = "ctrl+`" } },
+  { key = 3, icon = "tabler:layout-sidebar", icon_color = "#4FC3F7", label = "Sidebar", action = { keys = "ctrl+b" } },
+  { key = 4, icon = "tabler:message-code", icon_color = "#4FC3F7", label = "Comment", action = { keys = "ctrl+/" } },
+  { key = 5, icon = "tabler:align-left", icon_color = "#AED581", label = "Format", action = { keys = "shift+alt+f" } },
+  { key = 6, icon = "tabler:search", icon_color = "#AED581", label = "Search all", action = { keys = "ctrl+shift+f" } },
+  { key = 7, icon = "tabler:forms", icon_color = "#AED581", label = "Rename", action = { keys = "f2" } },
+  { key = 8, icon = "tabler:arrow-guide", icon_color = "#AED581", label = "Definition", action = { keys = "f12" } },
+  { key = 9, icon = "tabler:dots", icon_color = "#AED581", label = "Debug", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Debug"
+keys = [
+  { key = 0, icon = "tabler:player-play", icon_color = "#81C784", label = "Debug", action = { keys = "f5" } },
+  { key = 1, icon = "tabler:circle-dot", icon_color = "#E57373", label = "Breakpoint", action = { keys = "f9" } },
+  { key = 2, icon = "tabler:arrow-forward", icon_color = "#4FC3F7", label = "Step over", action = { keys = "f10" } },
+  { key = 3, icon = "tabler:arrow-down-right", icon_color = "#4FC3F7", label = "Step into", action = { keys = "f11" } },
+  { key = 4, icon = "tabler:player-stop", icon_color = "#E57373", label = "Stop", action = { keys = "shift+f5" } },
+  { key = 5, icon = "tabler:layout-columns", icon_color = "#AED581", label = "Split", action = { keys = "ctrl+\\" } },
+  { key = 6, icon = "tabler:square-x", icon_color = "#AED581", label = "Close", action = { keys = "ctrl+f4" } },
+  { key = 7, icon = "tabler:device-floppy", icon_color = "#AED581", label = "Save all", action = { macro = [{ keys = "ctrl+k" }, { keys = "s" }] } },
+  { key = 8, icon = "tabler:focus-centered", icon_color = "#AED581", label = "Zen", action = { macro = [{ keys = "ctrl+k" }, { keys = "z" }] } },
+  { key = 9, icon = "tabler:arrow-back-up", icon_color = "#AED581", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Editors"
+turn = { clockwise = { keys = "ctrl+pagedown" }, anticlockwise = { keys = "ctrl+pageup" } }

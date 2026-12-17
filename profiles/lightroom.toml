@@ -1,0 +1,35 @@
+# Adobe Lightroom Classic: culling with the keys, the dial moves through photos.
+# Source: Adobe Help, "Keyboard shortcuts for Lightroom Classic".
+[[profiles]]
+name = "Lightroom Classic"
+icon = "tabler:photo"
+base = "Base"
+apps = ["lightroom"]
+
+[profiles.keypad]
+key_color = "#0B1820"
+text_color = "#E0F7FA"
+
+[profiles.lighting]
+color = "#31A8FF"
+effect = "static"
+
+[[profiles.pages]]
+name = "Cull"
+keys = [
+  { key = 0, icon = "tabler:flag", icon_color = "#81C784", label = "Pick", action = { keys = "p" } },
+  { key = 1, icon = "tabler:flag-off", icon_color = "#E57373", label = "Reject", action = { keys = "x" } },
+  { key = 2, icon = "tabler:flag-question", icon_color = "#B0BEC5", label = "Unflag", action = { keys = "u" } },
+  { key = 3, icon = "tabler:layout-grid", icon_color = "#4FC3F7", label = "Grid", action = { keys = "g" } },
+  { key = 4, icon = "tabler:photo", icon_color = "#4FC3F7", label = "Loupe", action = { keys = "e" } },
+  { key = 5, icon = "tabler:wand", icon_color = "#FFD54F", label = "Auto tone", action = { keys = "ctrl+u" } },
+  { key = 6, icon = "tabler:copy", icon_color = "#FFD54F", label = "Copy look", action = { keys = "ctrl+shift+c" } },
+  { key = 7, icon = "tabler:clipboard", icon_color = "#FFD54F", label = "Paste look", action = { keys = "ctrl+shift+v" } },
+  { key = 8, icon = "tabler:adjustments-horizontal", icon_color = "#FFD54F", label = "Develop", action = { keys = "ctrl+alt+2" } },
+  { key = 9, icon = "tabler:file-export", icon_color = "#FFD54F", label = "Export", action = { keys = "ctrl+shift+e" } },
+]
+
+[profiles.dial]
+label = "Photos"
+turn = { clockwise = { keys = "right" }, anticlockwise = { keys = "left" } }
+press = { keys = "l" }

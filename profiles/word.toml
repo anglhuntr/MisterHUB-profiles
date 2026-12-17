@@ -1,0 +1,37 @@
+# Microsoft Word. Source: Microsoft's "Keyboard shortcuts in Word" article.
+[[profiles]]
+name = "Word"
+icon = "tabler:file-text"
+base = "Base"
+apps = ["winword"]
+
+[profiles.keypad]
+key_color = "#0D1626"
+text_color = "#E3F2FD"
+
+[profiles.lighting]
+color = "#2B7CD3"
+effect = "static"
+
+[[profiles.pages]]
+name = "Write"
+keys = [
+  { key = 0, icon = "tabler:bold", icon_color = "#90CAF9", label = "Bold", action = { keys = "ctrl+b" } },
+  { key = 1, icon = "tabler:italic", icon_color = "#90CAF9", label = "Italic", action = { keys = "ctrl+i" } },
+  { key = 2, icon = "tabler:underline", icon_color = "#90CAF9", label = "Underline", action = { keys = "ctrl+u" } },
+  { key = 3, icon = "tabler:h-1", icon_color = "#90CAF9", label = "Heading 1", action = { keys = "ctrl+alt+1" } },
+  { key = 4, icon = "tabler:h-2", icon_color = "#90CAF9", label = "Heading 2", action = { keys = "ctrl+alt+2" } },
+  { key = 5, icon = "tabler:device-floppy", icon_color = "#FFCC80", label = "Save", action = { keys = "ctrl+s" } },
+  { key = 6, icon = "tabler:link", icon_color = "#FFCC80", label = "Link", action = { keys = "ctrl+k" } },
+  { key = 7, icon = "tabler:message-plus", icon_color = "#FFCC80", label = "Comment", action = { keys = "ctrl+alt+m" } },
+  { key = 8, icon = "tabler:git-compare", icon_color = "#FFCC80", label = "Track", action = { keys = "ctrl+shift+e" } },
+  { key = 9, icon = "tabler:pilcrow", icon_color = "#FFCC80", label = "Marks", action = { keys = "ctrl+shift+8" } },
+]
+
+[profiles.dial]
+label = "Undo"
+turn = { clockwise = { keys = "ctrl+y" }, anticlockwise = { keys = "ctrl+z" } }
+
+[profiles.knobs.right]
+label = "Font size"
+turn = { clockwise = { keys = "ctrl+shift+>" }, anticlockwise = { keys = "ctrl+shift+<" } }

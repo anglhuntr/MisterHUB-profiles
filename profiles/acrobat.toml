@@ -1,0 +1,36 @@
+# Adobe Acrobat and Acrobat Reader. Source: Adobe Help, Acrobat keyboard shortcuts. The
+# single-letter tool keys (Highlight, Comment) need "Use single-key accelerators" on in
+# Acrobat's preferences.
+[[profiles]]
+name = "Acrobat"
+icon = "tabler:file-type-pdf"
+base = "Base"
+apps = ["acrobat", "acrord32"]
+
+[profiles.keypad]
+key_color = "#220D0D"
+text_color = "#FFEBEE"
+
+[profiles.lighting]
+color = "#E53935"
+effect = "static"
+
+[[profiles.pages]]
+name = "Read"
+keys = [
+  { key = 0, icon = "tabler:search", icon_color = "#EF9A9A", label = "Find", action = { keys = "ctrl+f" } },
+  { key = 1, icon = "tabler:arrow-down", icon_color = "#EF9A9A", label = "Next find", action = { keys = "f3" } },
+  { key = 2, icon = "tabler:file-arrow-right", icon_color = "#EF9A9A", label = "Go to page", action = { keys = "ctrl+shift+n" } },
+  { key = 3, icon = "tabler:arrow-bar-to-up", icon_color = "#EF9A9A", label = "First", action = { keys = "home" } },
+  { key = 4, icon = "tabler:arrow-bar-to-down", icon_color = "#EF9A9A", label = "Last", action = { keys = "end" } },
+  { key = 5, icon = "tabler:highlight", icon_color = "#FFE082", label = "Highlight", action = { keys = "u" } },
+  { key = 6, icon = "tabler:message-plus", icon_color = "#FFE082", label = "Comment", action = { keys = "s" } },
+]
+
+[profiles.dial]
+label = "Pages"
+turn = { clockwise = { keys = "ctrl+pagedown" }, anticlockwise = { keys = "ctrl+pageup" } }
+
+[profiles.knobs.right]
+label = "Zoom"
+turn = { clockwise = { keys = "ctrl+=" }, anticlockwise = { keys = "ctrl+-" } }

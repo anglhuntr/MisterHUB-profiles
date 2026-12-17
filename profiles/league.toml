@@ -1,0 +1,35 @@
+# League of Legends. Source: League of Legends Wiki, Controls and Hotkeys.
+# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+# Riot bans botting and scripting, so every key here is one key press.
+[[profiles]]
+name = "League of Legends"
+icon = "tabler:sword"
+base = "Base"
+apps = ["League of Legends"]
+
+[profiles.keypad]
+key_color = "#0A1220"
+text_color = "#E3F2FD"
+
+[profiles.lighting]
+color = "#C89B3C"
+effect = "static"
+
+[[profiles.pages]]
+name = "League of Legends"
+keys = [
+  { key = 0, icon = "tabler:shopping-cart", icon_color = "#FFD54F", label = "Shop", action = { game_keys = "p" } },
+  { key = 1, icon = "tabler:list-numbers", icon_color = "#FFD54F", label = "Scoreboard", action = { game_keys = "o" } },
+  { key = 2, icon = "tabler:home", icon_color = "#FFD54F", label = "Recall", action = { game_keys = "b" } },
+  { key = 3, icon = "tabler:eye", icon_color = "#FFD54F", label = "Trinket", action = { game_keys = "4" } },
+  { key = 4, icon = "tabler:lock", icon_color = "#FFD54F", label = "Camera lock", action = { game_keys = "y" } },
+  { key = 5, icon = "tabler:user", icon_color = "#90CAF9", label = "Select self", action = { game_keys = "f1" } },
+  { key = 6, icon = "tabler:chart-bar", icon_color = "#90CAF9", label = "Stats", action = { game_keys = "c" } },
+  { key = 7, icon = "tabler:gauge", icon_color = "#90CAF9", label = "FPS", action = { game_keys = "ctrl+f" } },
+  { key = 8, icon = "tabler:mood-happy", icon_color = "#90CAF9", label = "Joke", action = { game_keys = "ctrl+1" } },
+  { key = 9, icon = "tabler:mood-angry", icon_color = "#90CAF9", label = "Taunt", action = { game_keys = "ctrl+2" } },
+  { key = 10, icon = "tabler:music", icon_color = "#CE93D8", label = "Dance", action = { game_keys = "ctrl+3" } },
+  { key = 11, icon = "tabler:mood-crazy-happy", icon_color = "#CE93D8", label = "Laugh", action = { game_keys = "ctrl+4" } },
+  { key = 12, icon = "tabler:award", icon_color = "#CE93D8", label = "Mastery", action = { game_keys = "ctrl+6" } },
+  { key = 13, icon = "tabler:camera", icon_color = "#CE93D8", label = "Screenshot", action = { game_keys = "f12" } },
+]

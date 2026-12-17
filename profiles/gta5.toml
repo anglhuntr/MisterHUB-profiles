@@ -1,0 +1,31 @@
+# Grand Theft Auto V. Source: bisecthosting.com GTA V controls guide.
+# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+[[profiles]]
+name = "GTA V"
+icon = "tabler:car"
+base = "Base"
+apps = ["GTA5_Enhanced", "GTA5"]
+
+[profiles.keypad]
+key_color = "#101418"
+text_color = "#F1F8E9"
+
+[profiles.lighting]
+color = "#2E7D32"
+effect = "static"
+
+[[profiles.pages]]
+name = "GTA V"
+keys = [
+  { key = 0, icon = "tabler:menu-2", icon_color = "#A5D6A7", label = "Interaction", action = { game_keys = "m" } },
+  { key = 1, icon = "tabler:device-mobile", icon_color = "#A5D6A7", label = "Phone", action = { game_keys = "up" } },
+  { key = 2, icon = "tabler:bolt", icon_color = "#A5D6A7", label = "Ability", action = { game_keys = "capslock" } },
+  { key = 3, icon = "tabler:camera-rotate", icon_color = "#A5D6A7", label = "Camera", action = { game_keys = "v" } },
+  { key = 4, icon = "tabler:bulb", icon_color = "#A5D6A7", label = "Headlights", action = { game_keys = "h" } },
+  { key = 5, icon = "tabler:message", icon_color = "#FFD54F", label = "Chat", action = { game_keys = "t" } },
+  { key = 6, icon = "tabler:messages", icon_color = "#FFD54F", label = "Team chat", action = { game_keys = "y" } },
+  { key = 7, icon = "tabler:player-record", icon_color = "#FFD54F", label = "Record", action = { game_keys = "f1" } },
+  { key = 8, icon = "tabler:history", icon_color = "#FFD54F", label = "Replay", action = { game_keys = "f2" } },
+  { key = 9, icon = "tabler:player-stop", icon_color = "#FFD54F", label = "Stop record", action = { game_keys = "f3" } },
+  { key = 10, icon = "tabler:player-pause", icon_color = "#90CAF9", label = "Pause", action = { game_keys = "p" } },
+]

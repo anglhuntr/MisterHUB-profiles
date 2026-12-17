@@ -1,0 +1,32 @@
+# The Elder Scrolls V: Skyrim Special Edition. Source: magicgameworld.com Skyrim controls.
+# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+[[profiles]]
+name = "Skyrim"
+icon = "tabler:mountain"
+base = "Base"
+apps = ["SkyrimSE"]
+
+[profiles.keypad]
+key_color = "#10141A"
+text_color = "#ECEFF1"
+
+[profiles.lighting]
+color = "#90A4AE"
+effect = "static"
+
+[[profiles.pages]]
+name = "Skyrim"
+keys = [
+  { key = 0, icon = "tabler:notebook", icon_color = "#B0BEC5", label = "Journal", action = { game_keys = "j" } },
+  { key = 1, icon = "tabler:map", icon_color = "#B0BEC5", label = "Map", action = { game_keys = "m" } },
+  { key = 2, icon = "tabler:backpack", icon_color = "#B0BEC5", label = "Inventory", action = { game_keys = "i" } },
+  { key = 3, icon = "tabler:sparkles", icon_color = "#B0BEC5", label = "Magic", action = { game_keys = "p" } },
+  { key = 4, icon = "tabler:star", icon_color = "#B0BEC5", label = "Skills", action = { game_keys = "/" } },
+  { key = 5, icon = "tabler:heart", icon_color = "#FFD54F", label = "Favorites", action = { game_keys = "q" } },
+  { key = 6, icon = "tabler:hourglass", icon_color = "#FFD54F", label = "Wait", action = { game_keys = "t" } },
+  { key = 7, icon = "tabler:sword", icon_color = "#FFD54F", label = "Weapon", action = { game_keys = "r" } },
+  { key = 8, icon = "tabler:speakerphone", icon_color = "#FFD54F", label = "Shout", action = { game_keys = "z" } },
+  { key = 9, icon = "tabler:walk", icon_color = "#FFD54F", label = "Auto-move", action = { game_keys = "c" } },
+  { key = 10, icon = "tabler:device-floppy", icon_color = "#81D4FA", label = "Quick save", action = { game_keys = "f5" } },
+  { key = 11, icon = "tabler:upload", icon_color = "#81D4FA", label = "Quick load", action = { game_keys = "f9" } },
+]

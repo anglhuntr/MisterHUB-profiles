@@ -1,0 +1,32 @@
+# Guild Wars 2. Source: defkey.com Guild Wars 2 shortcuts.
+# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+[[profiles]]
+name = "Guild Wars 2"
+icon = "tabler:shield"
+base = "Base"
+apps = ["Gw2-64"]
+
+[profiles.keypad]
+key_color = "#1A0A0A"
+text_color = "#FBE9E7"
+
+[profiles.lighting]
+color = "#D32F2F"
+effect = "static"
+
+[[profiles.pages]]
+name = "Guild Wars 2"
+keys = [
+  { key = 0, icon = "tabler:user", icon_color = "#EF9A9A", label = "Hero", action = { game_keys = "h" } },
+  { key = 1, icon = "tabler:backpack", icon_color = "#EF9A9A", label = "Inventory", action = { game_keys = "i" } },
+  { key = 2, icon = "tabler:map", icon_color = "#EF9A9A", label = "Map", action = { game_keys = "m" } },
+  { key = 3, icon = "tabler:users-group", icon_color = "#EF9A9A", label = "Guild", action = { game_keys = "g" } },
+  { key = 4, icon = "tabler:users", icon_color = "#EF9A9A", label = "Party", action = { game_keys = "p" } },
+  { key = 5, icon = "tabler:coin", icon_color = "#FFD54F", label = "Trading", action = { game_keys = "o" } },
+  { key = 6, icon = "tabler:address-book", icon_color = "#FFD54F", label = "Contacts", action = { game_keys = "y" } },
+  { key = 7, icon = "tabler:swords", icon_color = "#FFD54F", label = "WvW", action = { game_keys = "b" } },
+  { key = 8, icon = "tabler:gift", icon_color = "#FFD54F", label = "Wizard's Vault", action = { game_keys = "shift+h" } },
+  { key = 9, icon = "tabler:horse", icon_color = "#FFD54F", label = "Mount", action = { game_keys = "x" } },
+  { key = 10, icon = "tabler:layout-off", icon_color = "#90CAF9", label = "Hide UI", action = { game_keys = "ctrl+shift+h" } },
+  { key = 11, icon = "tabler:camera", icon_color = "#90CAF9", label = "Screenshot", action = { game_keys = "printscreen" } },
+]

@@ -1,0 +1,28 @@
+# Red Dead Redemption 2. Source: mejoress.com RDR2 keyboard controls.
+# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+[[profiles]]
+name = "Red Dead Redemption 2"
+icon = "tabler:horse"
+base = "Base"
+apps = ["RDR2"]
+
+[profiles.keypad]
+key_color = "#1A0A0A"
+text_color = "#FBE9E7"
+
+[profiles.lighting]
+color = "#B71C1C"
+effect = "static"
+
+[[profiles.pages]]
+name = "Red Dead Redemption 2"
+keys = [
+  { key = 0, icon = "tabler:map", icon_color = "#EF9A9A", label = "Map", action = { game_keys = "m" } },
+  { key = 1, icon = "tabler:backpack", icon_color = "#EF9A9A", label = "Satchel", action = { game_keys = "b" } },
+  { key = 2, icon = "tabler:notebook", icon_color = "#EF9A9A", label = "Journal", action = { game_keys = "j" } },
+  { key = 3, icon = "tabler:user", icon_color = "#EF9A9A", label = "Player menu", action = { game_keys = "l" } },
+  { key = 4, icon = "tabler:speakerphone", icon_color = "#EF9A9A", label = "Whistle", action = { game_keys = "h" } },
+  { key = 5, icon = "tabler:circle-dashed", icon_color = "#FFCC80", label = "Item wheel", action = { game_keys = "f4" } },
+  { key = 6, icon = "tabler:camera", icon_color = "#FFCC80", label = "Photo mode", action = { game_keys = "f6" } },
+  { key = 7, icon = "tabler:player-pause", icon_color = "#FFCC80", label = "Pause", action = { game_keys = "p" } },
+]

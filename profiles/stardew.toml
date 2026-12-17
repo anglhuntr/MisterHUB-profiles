@@ -1,0 +1,25 @@
+# Stardew Valley. Source: Prima Games via a search summary.
+# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+[[profiles]]
+name = "Stardew Valley"
+icon = "tabler:plant"
+base = "Base"
+apps = ["Stardew Valley", "StardewModdingAPI"]
+
+[profiles.keypad]
+key_color = "#0F1A0C"
+text_color = "#F1F8E9"
+
+[profiles.lighting]
+color = "#7CB342"
+effect = "static"
+
+[[profiles.pages]]
+name = "Stardew Valley"
+keys = [
+  { key = 0, icon = "tabler:notebook", icon_color = "#AED581", label = "Journal", action = { game_keys = "f" } },
+  { key = 1, icon = "tabler:map", icon_color = "#AED581", label = "Map", action = { game_keys = "m" } },
+  { key = 2, icon = "tabler:message", icon_color = "#AED581", label = "Chat", action = { game_keys = "t" } },
+  { key = 3, icon = "tabler:mood-happy", icon_color = "#AED581", label = "Emotes", action = { game_keys = "y" } },
+  { key = 4, icon = "tabler:menu-2", icon_color = "#AED581", label = "Menu", action = { game_keys = "esc" } },
+]

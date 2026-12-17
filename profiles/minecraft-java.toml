@@ -1,0 +1,34 @@
+# Minecraft: Java Edition. Source: Minecraft Wiki, Controls.
+# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+# Java Minecraft runs as javaw, like every Java program, so this matches only windows titled Minecraft.
+[[profiles]]
+name = "Minecraft Java"
+icon = "tabler:pick"
+base = "Base"
+apps = ["javaw: Minecraft"]
+
+[profiles.keypad]
+key_color = "#0F1A0C"
+text_color = "#E8F5E9"
+
+[profiles.lighting]
+color = "#5B8C32"
+effect = "static"
+
+[[profiles.pages]]
+name = "Minecraft Java"
+keys = [
+  { key = 0, icon = "tabler:backpack", icon_color = "#9CCC65", label = "Inventory", action = { game_keys = "e" } },
+  { key = 1, icon = "tabler:arrow-down", icon_color = "#9CCC65", label = "Drop", action = { game_keys = "q" } },
+  { key = 2, icon = "tabler:arrows-down", icon_color = "#9CCC65", label = "Drop stack", action = { game_keys = "ctrl+q" } },
+  { key = 3, icon = "tabler:switch-horizontal", icon_color = "#9CCC65", label = "Offhand", action = { game_keys = "f" } },
+  { key = 4, icon = "tabler:message", icon_color = "#9CCC65", label = "Chat", action = { game_keys = "t" } },
+  { key = 5, icon = "tabler:terminal", icon_color = "#FFD54F", label = "Command", action = { game_keys = "/" } },
+  { key = 6, icon = "tabler:users", icon_color = "#FFD54F", label = "Players", action = { game_keys = "tab" } },
+  { key = 7, icon = "tabler:trophy", icon_color = "#FFD54F", label = "Advancements", action = { game_keys = "l" } },
+  { key = 8, icon = "tabler:camera-rotate", icon_color = "#FFD54F", label = "Perspective", action = { game_keys = "f5" } },
+  { key = 9, icon = "tabler:eye-off", icon_color = "#FFD54F", label = "Hide HUD", action = { game_keys = "f1" } },
+  { key = 10, icon = "tabler:chart-bar", icon_color = "#90CAF9", label = "Debug", action = { game_keys = "f3" } },
+  { key = 11, icon = "tabler:camera", icon_color = "#90CAF9", label = "Screenshot", action = { game_keys = "f2" } },
+  { key = 12, icon = "tabler:maximize", icon_color = "#90CAF9", label = "Fullscreen", action = { game_keys = "f11" } },
+]

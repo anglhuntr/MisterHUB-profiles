@@ -1,0 +1,31 @@
+# Old School RuneScape. Source: Old School RuneScape Wiki, Keyboard shortcuts.
+# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+# Jagex counts software that plays for you as botting, so this only switches tabs.
+[[profiles]]
+name = "Old School RuneScape"
+icon = "tabler:sword"
+base = "Base"
+apps = ["osclient", "RuneLite"]
+
+[profiles.keypad]
+key_color = "#16120A"
+text_color = "#FFF8E1"
+
+[profiles.lighting]
+color = "#A1887F"
+effect = "static"
+
+[[profiles.pages]]
+name = "Old School RuneScape"
+keys = [
+  { key = 0, icon = "tabler:swords", icon_color = "#FFCC80", label = "Combat", action = { game_keys = "f1" } },
+  { key = 1, icon = "tabler:chart-bar", icon_color = "#FFCC80", label = "Skills", action = { game_keys = "f2" } },
+  { key = 2, icon = "tabler:list-check", icon_color = "#FFCC80", label = "Quests", action = { game_keys = "f3" } },
+  { key = 3, icon = "tabler:shield", icon_color = "#FFCC80", label = "Equipment", action = { game_keys = "f4" } },
+  { key = 4, icon = "tabler:sparkles", icon_color = "#FFCC80", label = "Prayer", action = { game_keys = "f5" } },
+  { key = 5, icon = "tabler:book", icon_color = "#90CAF9", label = "Spellbook", action = { game_keys = "f6" } },
+  { key = 6, icon = "tabler:backpack", icon_color = "#90CAF9", label = "Inventory", action = { game_keys = "esc" } },
+  { key = 7, icon = "tabler:settings", icon_color = "#90CAF9", label = "Settings", action = { game_keys = "f10" } },
+  { key = 8, icon = "tabler:mood-happy", icon_color = "#90CAF9", label = "Emotes", action = { game_keys = "f11" } },
+  { key = 9, icon = "tabler:map", icon_color = "#90CAF9", label = "World map", action = { game_keys = "ctrl+m" } },
+]

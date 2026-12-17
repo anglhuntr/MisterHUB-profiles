@@ -1,0 +1,27 @@
+# Blender. Sources: Blender manual (Menu Search) and the 2.81 Default Keymap page; Blender's
+# current manual blocks automatic reading, so only these keys are in.
+[[profiles]]
+name = "Blender"
+icon = "tabler:box"
+base = "Base"
+apps = ["blender"]
+
+[profiles.keypad]
+key_color = "#1C140C"
+text_color = "#FFF3E0"
+
+[profiles.lighting]
+color = "#F5792A"
+effect = "static"
+
+[[profiles.pages]]
+name = "Blender"
+keys = [
+  { key = 0, icon = "tabler:search", icon_color = "#FFB74D", label = "Search", action = { keys = "f3" } },
+  { key = 1, icon = "tabler:camera", icon_color = "#FFB74D", label = "Render", action = { keys = "f12" } },
+  { key = 2, icon = "tabler:app-window", icon_color = "#FFB74D", label = "Render view", action = { keys = "f11" } },
+]
+
+[profiles.dial]
+label = "Undo"
+turn = { clockwise = { keys = "ctrl+shift+z" }, anticlockwise = { keys = "ctrl+z" } }

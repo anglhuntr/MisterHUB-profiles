@@ -1,0 +1,35 @@
+# Microsoft PowerPoint, set up for presenting: the dial moves through the slides.
+# Sources: Microsoft's articles on keyboard shortcuts for delivering and for making
+# PowerPoint presentations.
+[[profiles]]
+name = "PowerPoint"
+icon = "tabler:presentation"
+base = "Base"
+apps = ["powerpnt"]
+
+[profiles.keypad]
+key_color = "#221210"
+text_color = "#FBE9E7"
+
+[profiles.lighting]
+color = "#D35230"
+effect = "static"
+
+[[profiles.pages]]
+name = "Present"
+keys = [
+  { key = 0, icon = "tabler:player-play", icon_color = "#FF8A65", label = "From start", action = { keys = "f5" } },
+  { key = 1, icon = "tabler:player-skip-forward", icon_color = "#FF8A65", label = "From here", action = { keys = "shift+f5" } },
+  { key = 2, icon = "tabler:device-desktop-analytics", icon_color = "#FF8A65", label = "Presenter", action = { keys = "alt+f5" } },
+  { key = 3, icon = "tabler-filled:square", icon_color = "#FF8A65", label = "Black", action = { keys = "b" } },
+  { key = 4, icon = "tabler:square", icon_color = "#FF8A65", label = "White", action = { keys = "w" } },
+  { key = 5, icon = "tabler:pointer", icon_color = "#FFD54F", label = "Laser", action = { keys = "ctrl+l" } },
+  { key = 6, icon = "tabler:pencil", icon_color = "#FFD54F", label = "Pen", action = { keys = "ctrl+p" } },
+  { key = 7, icon = "tabler:eraser", icon_color = "#FFD54F", label = "Erase ink", action = { keys = "e" } },
+  { key = 8, icon = "tabler:square-plus", icon_color = "#FFD54F", label = "New slide", action = { keys = "ctrl+m" } },
+  { key = 9, icon = "tabler:player-stop", label = "End show", color = "#BF360C", text_color = "#FFFFFF", action = { keys = "esc" } },
+]
+
+[profiles.dial]
+label = "Slides"
+turn = { clockwise = { keys = "n" }, anticlockwise = { keys = "p" } }

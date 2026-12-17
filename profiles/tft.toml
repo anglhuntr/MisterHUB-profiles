@@ -1,0 +1,29 @@
+# Teamfight Tactics. Source: tentonhammer.com TFT shortcuts (old).
+# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+[[profiles]]
+name = "Teamfight Tactics"
+icon = "tabler:chess"
+base = "Base"
+apps = ["TFTClient", "TFTClient-Win64-Shipping"]
+
+[profiles.keypad]
+key_color = "#0A1220"
+text_color = "#E3F2FD"
+
+[profiles.lighting]
+color = "#C89B3C"
+effect = "static"
+
+[[profiles.pages]]
+name = "Teamfight Tactics"
+keys = [
+  { key = 0, icon = "tabler:refresh", icon_color = "#FFD54F", label = "Reroll", action = { game_keys = "d" } },
+  { key = 1, icon = "tabler:arrow-big-up-lines", icon_color = "#FFD54F", label = "Buy XP", action = { game_keys = "f" } },
+  { key = 2, icon = "tabler:coin", icon_color = "#FFD54F", label = "Sell", action = { game_keys = "e" } },
+  { key = 3, icon = "tabler:arrows-move", icon_color = "#FFD54F", label = "Move", action = { game_keys = "w" } },
+  { key = 4, icon = "tabler:home", icon_color = "#FFD54F", label = "Home board", action = { game_keys = "space" } },
+  { key = 5, icon = "tabler:mood-happy", icon_color = "#90CAF9", label = "Emote 1", action = { game_keys = "ctrl+1" } },
+  { key = 6, icon = "tabler:mood-angry", icon_color = "#90CAF9", label = "Emote 2", action = { game_keys = "ctrl+2" } },
+  { key = 7, icon = "tabler:music", icon_color = "#90CAF9", label = "Emote 3", action = { game_keys = "ctrl+3" } },
+  { key = 8, icon = "tabler:mood-crazy-happy", icon_color = "#90CAF9", label = "Emote 4", action = { game_keys = "ctrl+4" } },
+]

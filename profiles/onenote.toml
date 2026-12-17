@@ -1,0 +1,33 @@
+# OneNote. Source: Microsoft's "Keyboard shortcuts in OneNote" article.
+[[profiles]]
+name = "OneNote"
+icon = "tabler:notebook"
+base = "Base"
+apps = ["onenote"]
+
+[profiles.keypad]
+key_color = "#1A1024"
+text_color = "#F3E5F5"
+
+[profiles.lighting]
+color = "#9B4FD8"
+effect = "static"
+
+[[profiles.pages]]
+name = "Notes"
+keys = [
+  { key = 0, icon = "tabler:file-plus", icon_color = "#CE93D8", label = "New page", action = { keys = "ctrl+n" } },
+  { key = 1, icon = "tabler:square-check", icon_color = "#CE93D8", label = "To do", action = { keys = "ctrl+1" } },
+  { key = 2, icon = "tabler:star", icon_color = "#CE93D8", label = "Important", action = { keys = "ctrl+2" } },
+  { key = 3, icon = "tabler:highlight", icon_color = "#CE93D8", label = "Highlight", action = { keys = "ctrl+alt+h" } },
+  { key = 4, icon = "tabler:h-1", icon_color = "#CE93D8", label = "Heading", action = { keys = "ctrl+alt+1" } },
+  { key = 5, icon = "tabler:list", icon_color = "#FFE082", label = "Bullets", action = { keys = "ctrl+." } },
+  { key = 6, icon = "tabler:list-numbers", icon_color = "#FFE082", label = "Numbers", action = { keys = "ctrl+/" } },
+  { key = 7, icon = "tabler:calendar", icon_color = "#FFE082", label = "Date", action = { keys = "alt+shift+d" } },
+  { key = 8, icon = "tabler:link", icon_color = "#FFE082", label = "Link", action = { keys = "ctrl+k" } },
+  { key = 9, icon = "tabler:search", icon_color = "#FFE082", label = "Search", action = { keys = "ctrl+e" } },
+]
+
+[profiles.dial]
+label = "Pages"
+turn = { clockwise = { keys = "ctrl+pagedown" }, anticlockwise = { keys = "ctrl+pageup" } }

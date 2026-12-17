@@ -1,0 +1,37 @@
+# Windows Terminal. Source: Microsoft Learn, Windows Terminal actions (default keys).
+[[profiles]]
+name = "Terminal"
+icon = "tabler:terminal-2"
+base = "Base"
+apps = ["windowsterminal"]
+
+[profiles.keypad]
+key_color = "#0C0C0C"
+text_color = "#CCCCCC"
+
+[profiles.lighting]
+color = "#3A96DD"
+effect = "static"
+
+[[profiles.pages]]
+name = "Terminal"
+keys = [
+  { key = 0, icon = "tabler:square-plus", icon_color = "#61D6D6", label = "New tab", action = { keys = "ctrl+shift+t" } },
+  { key = 1, icon = "tabler:app-window", icon_color = "#61D6D6", label = "New window", action = { keys = "ctrl+shift+n" } },
+  { key = 2, icon = "tabler:chevron-down", icon_color = "#61D6D6", label = "Profiles", action = { keys = "ctrl+shift+space" } },
+  { key = 3, icon = "tabler:search", icon_color = "#61D6D6", label = "Find", action = { keys = "ctrl+shift+f" } },
+  { key = 4, icon = "tabler:settings", icon_color = "#61D6D6", label = "Settings", action = { keys = "ctrl+," } },
+  { key = 5, icon = "tabler:layout-columns", icon_color = "#B4009E", label = "Split", action = { keys = "alt+shift+d" } },
+  { key = 6, icon = "tabler:layout-rows", icon_color = "#B4009E", label = "Split down", action = { keys = "alt+shift+-" } },
+  { key = 7, icon = "tabler:layout-sidebar-right", icon_color = "#B4009E", label = "Split right", action = { keys = "alt+shift+plus" } },
+  { key = 8, icon = "tabler:square-x", icon_color = "#B4009E", label = "Close pane", action = { keys = "ctrl+shift+w" } },
+  { key = 9, icon = "tabler:maximize", icon_color = "#B4009E", label = "Full screen", action = { keys = "f11" } },
+]
+
+[profiles.dial]
+label = "Tabs"
+turn = { clockwise = { keys = "ctrl+tab" }, anticlockwise = { keys = "ctrl+shift+tab" } }
+
+[profiles.knobs.right]
+label = "Font size"
+turn = { clockwise = { keys = "ctrl+plus" }, anticlockwise = { keys = "ctrl+-" } }

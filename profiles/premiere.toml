@@ -1,0 +1,38 @@
+# Adobe Premiere Pro: editing on the timeline, the dial steps frame by frame.
+# Source: Adobe Help, "Default keyboard shortcuts in Premiere Pro".
+[[profiles]]
+name = "Premiere Pro"
+icon = "tabler:movie"
+base = "Base"
+apps = ["adobe premiere pro"]
+
+[profiles.keypad]
+key_color = "#120F24"
+text_color = "#EDE7F6"
+
+[profiles.lighting]
+color = "#9999FF"
+effect = "static"
+
+[[profiles.pages]]
+name = "Edit"
+keys = [
+  { key = 0, icon = "tabler:player-play", icon_color = "#B39DDB", label = "Play", action = { keys = "space" } },
+  { key = 1, icon = "tabler:brackets-contain-start", icon_color = "#B39DDB", label = "Mark in", action = { keys = "i" } },
+  { key = 2, icon = "tabler:brackets-contain-end", icon_color = "#B39DDB", label = "Mark out", action = { keys = "o" } },
+  { key = 3, icon = "tabler:cut", icon_color = "#B39DDB", label = "Add edit", action = { keys = "ctrl+k" } },
+  { key = 4, icon = "tabler:scissors", icon_color = "#B39DDB", label = "Cut all", action = { keys = "ctrl+shift+k" } },
+  { key = 5, icon = "tabler:row-remove", icon_color = "#FFB74D", label = "Ripple delete", action = { keys = "shift+delete" } },
+  { key = 6, icon = "tabler:arrow-bar-to-right", icon_color = "#FFB74D", label = "Extend", action = { keys = "e" } },
+  { key = 7, icon = "tabler:loader", icon_color = "#FFB74D", label = "Render", action = { keys = "enter" } },
+  { key = 8, icon = "tabler:device-floppy", icon_color = "#FFB74D", label = "Save", action = { keys = "ctrl+s" } },
+  { key = 9, icon = "tabler:file-export", icon_color = "#FFB74D", label = "Export", action = { keys = "ctrl+m" } },
+]
+
+[profiles.dial]
+label = "Frames"
+turn = { clockwise = { keys = "right" }, anticlockwise = { keys = "left" } }
+
+[profiles.knobs.right]
+label = "Zoom"
+turn = { clockwise = { keys = "=" }, anticlockwise = { keys = "-" } }

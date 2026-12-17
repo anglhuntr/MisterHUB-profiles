@@ -1,0 +1,39 @@
+# BeamNG.drive. Source: BeamNG documentation, default keyboard bindings.
+# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+[[profiles]]
+name = "BeamNG.drive"
+icon = "tabler:car-crash"
+base = "Base"
+apps = ["BeamNG.drive.x64"]
+
+[profiles.keypad]
+key_color = "#10141A"
+text_color = "#ECEFF1"
+
+[profiles.lighting]
+color = "#FF6D00"
+effect = "static"
+
+[[profiles.pages]]
+name = "BeamNG.drive"
+keys = [
+  { key = 0, icon = "tabler:rotate-clockwise", icon_color = "#FFAB91", label = "Recover", action = { game_keys = "insert" } },
+  { key = 1, icon = "tabler:refresh", icon_color = "#FFAB91", label = "Reset", action = { game_keys = "r" } },
+  { key = 2, icon = "tabler:key", icon_color = "#FFAB91", label = "Ignition", action = { game_keys = "v" } },
+  { key = 3, icon = "tabler:bulb", icon_color = "#FFAB91", label = "Headlights", action = { game_keys = "n" } },
+  { key = 4, icon = "tabler:alert-triangle", icon_color = "#FFAB91", label = "Hazards", action = { game_keys = "/" } },
+  { key = 5, icon = "tabler:parking", icon_color = "#90CAF9", label = "Handbrake", action = { game_keys = "p" } },
+  { key = 6, icon = "tabler:speakerphone", icon_color = "#90CAF9", label = "Horn", action = { game_keys = "h" } },
+  { key = 7, icon = "tabler:camera-rotate", icon_color = "#90CAF9", label = "Camera", action = { game_keys = "c" } },
+  { key = 8, icon = "tabler:circle-dashed", icon_color = "#90CAF9", label = "Radial", action = { game_keys = "e" } },
+  { key = 9, icon = "tabler:car", icon_color = "#90CAF9", label = "Vehicles", action = { game_keys = "ctrl+e" } },
+  { key = 10, icon = "tabler:map", icon_color = "#FFD54F", label = "Map", action = { game_keys = "m" } },
+  { key = 11, icon = "tabler:player-pause", icon_color = "#FFD54F", label = "Pause", action = { game_keys = "j" } },
+  { key = 12, icon = "tabler:camera", icon_color = "#FFD54F", label = "Photo mode", action = { game_keys = "ctrl+alt+p" } },
+  { key = 13, icon = "tabler:screenshot", icon_color = "#FFD54F", label = "Screenshot", action = { game_keys = "ctrl+p" } },
+  { key = 14, icon = "tabler:layout-off", icon_color = "#FFD54F", label = "Hide UI", action = { game_keys = "alt+u" } },
+]
+
+[profiles.dial]
+label = "Slow-mo"
+turn = { clockwise = { game_keys = "alt+up" }, anticlockwise = { game_keys = "alt+down" } }

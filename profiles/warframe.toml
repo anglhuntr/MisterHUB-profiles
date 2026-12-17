@@ -1,0 +1,32 @@
+# Warframe. Source: Warframe Wiki, Controls.
+# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+[[profiles]]
+name = "Warframe"
+icon = "tabler:sword"
+base = "Base"
+apps = ["Warframe.x64"]
+
+[profiles.keypad]
+key_color = "#0F1216"
+text_color = "#ECEFF1"
+
+[profiles.lighting]
+color = "#B0BEC5"
+effect = "static"
+
+[[profiles.pages]]
+name = "Warframe"
+keys = [
+  { key = 0, icon = "tabler:circle-number-1", icon_color = "#B0BEC5", label = "Ability 1", action = { game_keys = "1" } },
+  { key = 1, icon = "tabler:circle-number-2", icon_color = "#B0BEC5", label = "Ability 2", action = { game_keys = "2" } },
+  { key = 2, icon = "tabler:circle-number-3", icon_color = "#B0BEC5", label = "Ability 3", action = { game_keys = "3" } },
+  { key = 3, icon = "tabler:circle-number-4", icon_color = "#B0BEC5", label = "Ability 4", action = { game_keys = "4" } },
+  { key = 4, icon = "tabler:target", icon_color = "#B0BEC5", label = "Focus", action = { game_keys = "5" } },
+  { key = 5, icon = "tabler:settings", icon_color = "#81D4FA", label = "Gear", action = { game_keys = "q" } },
+  { key = 6, icon = "tabler:map", icon_color = "#81D4FA", label = "Map", action = { game_keys = "m" } },
+  { key = 7, icon = "tabler:list-check", icon_color = "#81D4FA", label = "Progress", action = { game_keys = "p" } },
+  { key = 8, icon = "tabler:map-pin", icon_color = "#81D4FA", label = "Marker", action = { game_keys = "g" } },
+  { key = 9, icon = "tabler:message", icon_color = "#81D4FA", label = "Chat", action = { game_keys = "t" } },
+  { key = 10, icon = "tabler:camera", icon_color = "#FFD54F", label = "Screenshot", action = { game_keys = "f6" } },
+  { key = 11, icon = "tabler:menu-2", icon_color = "#FFD54F", label = "Menu", action = { game_keys = "esc" } },
+]

@@ -1,0 +1,26 @@
+# Discord. Stays on the hub while you're in a voice channel, and mute and deafen reach Discord
+# from any app. Source: Discord's keyboard shortcut list (read through quotes of it; Discord's
+# site blocks automatic reading). For keys that work in games without switching windows, set
+# your own in Discord's Keybinds settings and put them on keys as game hotkeys.
+[[profiles]]
+name = "Discord"
+icon = "tabler:message-chatbot"
+base = "Base"
+apps = ["discord"]
+stay_in_calls = true
+
+[profiles.keypad]
+key_color = "#16182B"
+text_color = "#E8EAF6"
+
+[profiles.lighting]
+color = "#5865F2"
+effect = "static"
+
+[[profiles.pages]]
+name = "Voice"
+keys = [
+  { key = 0, icon = "tabler:microphone-off", icon_color = "#9FA8DA", label = "Mute", action = { app_keys = { app = "discord", keys = "ctrl+shift+m" } } },
+  { key = 1, icon = "tabler:headphones-off", icon_color = "#9FA8DA", label = "Deafen", action = { app_keys = { app = "discord", keys = "ctrl+shift+d" } } },
+  { key = 2, icon = "tabler:search", icon_color = "#9FA8DA", label = "Find", action = { keys = "ctrl+k" } },
+]

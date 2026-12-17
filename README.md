@@ -1,0 +1,44 @@
+# MisterHUB profiles
+
+Profiles for [MisterHUB](https://github.com/anglhuntr/MisterHUB), the open-source software for
+the Cooler Master MasterHUB. Browse and add them from MisterHUB's Settings: **Manage → Browse the
+gallery…**.
+
+Each profile is one file in `profiles/`. It only presses keys, controls media and shows readings
+on the hub. Before a profile is added, Settings lists anything it would do beyond that (programs it
+starts, text it types), and marks anything risky in red.
+
+**Untested** means the shortcuts come from the app's own documentation, but nobody has tried the
+profile with the app yet. If you try one, open an issue to say how it went.
+
+## Adding or changing a profile
+
+1. Make the profile in MisterHUB, then export it (**Manage → Export profiles…**), or copy its
+   `[[profiles]]` section from your config file. A file holds exactly one profile.
+2. Build it on `base = "Base"` (the ready-made base profile) or on another profile here, so the
+   bottom row, dial and knobs match the rest.
+3. Use only icons from MisterHUB's icon pack (`tabler:` names) or its built-in icons. No pictures,
+   app logos or game logos: logos are their owners' trademarks.
+4. Put where the shortcuts come from in a comment at the top, and in `source` in `index.json`.
+5. Add an entry to `index.json`, then run `powershell -File tools\update-index.ps1` to fill in its
+   SHA-256.
+6. Check it with MisterHUB's test, from a MisterHUB checkout:
+
+   ```powershell
+   $env:MISTERHUB_GALLERY = 'C:\path\to\MisterHUB-profiles\'; cargo test -p misterhubd a_gallery_folder_checks_out -- --ignored
+   ```
+
+## Games
+
+Game profiles use game hotkeys (`game_keys`): each presses one key by its place on the keyboard
+and holds it a moment, the way games read the keyboard. They never send a sequence, because many
+games' rules forbid macros. Games behind kernel anti-cheat that forbid all outside input are left
+out.
+
+Some games run as administrator (the HoYoverse games, for one). Windows only lets keys reach those
+from a program that runs as administrator too.
+
+## Licence
+
+MIT; see [LICENSE](LICENSE). App and game names are their owners' trademarks and are used only to
+say which app a profile is for.

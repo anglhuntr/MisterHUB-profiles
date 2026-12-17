@@ -1,0 +1,30 @@
+# Final Fantasy XIV Online. Source: Console Games Wiki, FFXIV Controls.
+# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+# The User Agreement bans automation software, so every key here is one key press.
+[[profiles]]
+name = "Final Fantasy XIV"
+icon = "tabler:crystal-ball"
+base = "Base"
+apps = ["ffxiv_dx11"]
+
+[profiles.keypad]
+key_color = "#0C1220"
+text_color = "#E3F2FD"
+
+[profiles.lighting]
+color = "#5C6BC0"
+effect = "static"
+
+[[profiles.pages]]
+name = "Final Fantasy XIV"
+keys = [
+  { key = 0, icon = "tabler:user", icon_color = "#9FA8DA", label = "Character", action = { game_keys = "c" } },
+  { key = 1, icon = "tabler:shield", icon_color = "#9FA8DA", label = "Armoury", action = { game_keys = "ctrl+i" } },
+  { key = 2, icon = "tabler:backpack", icon_color = "#9FA8DA", label = "Inventory", action = { game_keys = "i" } },
+  { key = 3, icon = "tabler:map", icon_color = "#9FA8DA", label = "Map", action = { game_keys = "m" } },
+  { key = 4, icon = "tabler:notebook", icon_color = "#9FA8DA", label = "Journal", action = { game_keys = "j" } },
+  { key = 5, icon = "tabler:search", icon_color = "#FFD54F", label = "Duty Finder", action = { game_keys = "u" } },
+  { key = 6, icon = "tabler:walk", icon_color = "#FFD54F", label = "Autorun", action = { game_keys = "r" } },
+  { key = 7, icon = "tabler:settings", icon_color = "#FFD54F", label = "Settings", action = { game_keys = "ctrl+k" } },
+  { key = 8, icon = "tabler:camera", icon_color = "#FFD54F", label = "Screenshot", action = { game_keys = "printscreen" } },
+]

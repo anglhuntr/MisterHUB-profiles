@@ -1,0 +1,28 @@
+# Valheim. Source: bisecthosting.com Valheim controls guide.
+# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+[[profiles]]
+name = "Valheim"
+icon = "tabler:axe"
+base = "Base"
+apps = ["valheim"]
+
+[profiles.keypad]
+key_color = "#10141A"
+text_color = "#ECEFF1"
+
+[profiles.lighting]
+color = "#FF7043"
+effect = "static"
+
+[[profiles.pages]]
+name = "Valheim"
+keys = [
+  { key = 0, icon = "tabler:backpack", icon_color = "#FFAB91", label = "Inventory", action = { game_keys = "tab" } },
+  { key = 1, icon = "tabler:map", icon_color = "#FFAB91", label = "Map", action = { game_keys = "m" } },
+  { key = 2, icon = "tabler:bolt", icon_color = "#FFAB91", label = "Power", action = { game_keys = "f" } },
+  { key = 3, icon = "tabler:sword", icon_color = "#FFAB91", label = "Weapon", action = { game_keys = "r" } },
+  { key = 4, icon = "tabler:armchair", icon_color = "#FFAB91", label = "Sit", action = { game_keys = "x" } },
+  { key = 5, icon = "tabler:walk", icon_color = "#90CAF9", label = "Auto-run", action = { game_keys = "q" } },
+  { key = 6, icon = "tabler:hand-grab", icon_color = "#90CAF9", label = "Auto-pickup", action = { game_keys = "v" } },
+  { key = 7, icon = "tabler:shoe", icon_color = "#90CAF9", label = "Walk", action = { game_keys = "c" } },
+]

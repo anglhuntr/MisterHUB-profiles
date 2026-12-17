@@ -1,0 +1,34 @@
+# Crusader Kings III. Source: defkey.com Crusader Kings III shortcuts.
+# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+[[profiles]]
+name = "Crusader Kings III"
+icon = "tabler:crown"
+base = "Base"
+apps = ["ck3"]
+
+[profiles.keypad]
+key_color = "#1A140A"
+text_color = "#FFF8E1"
+
+[profiles.lighting]
+color = "#C9A227"
+effect = "static"
+
+[[profiles.pages]]
+name = "Crusader Kings III"
+keys = [
+  { key = 0, icon = "tabler:player-pause", icon_color = "#FFD54F", label = "Pause", action = { game_keys = "space" } },
+  { key = 1, icon = "tabler:user", icon_color = "#FFD54F", label = "Character", action = { game_keys = "f1" } },
+  { key = 2, icon = "tabler:crown", icon_color = "#FFD54F", label = "Realm", action = { game_keys = "f2" } },
+  { key = 3, icon = "tabler:swords", icon_color = "#FFD54F", label = "Military", action = { game_keys = "f3" } },
+  { key = 4, icon = "tabler:users-group", icon_color = "#FFD54F", label = "Council", action = { game_keys = "f4" } },
+  { key = 5, icon = "tabler:building-castle", icon_color = "#EF9A9A", label = "Court", action = { game_keys = "f5" } },
+  { key = 6, icon = "tabler:spy", icon_color = "#EF9A9A", label = "Intrigue", action = { game_keys = "f6" } },
+  { key = 7, icon = "tabler:gavel", icon_color = "#EF9A9A", label = "Decisions", action = { game_keys = "f8" } },
+  { key = 8, icon = "tabler:book", icon_color = "#EF9A9A", label = "Encyclopedia", action = { game_keys = "f9" } },
+  { key = 9, icon = "tabler:camera", icon_color = "#EF9A9A", label = "Screenshot", action = { game_keys = "f11" } },
+]
+
+[profiles.dial]
+label = "Speed"
+turn = { clockwise = { game_keys = "x" }, anticlockwise = { game_keys = "z" } }

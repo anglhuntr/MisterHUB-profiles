@@ -1,0 +1,29 @@
+# Notion. Source: notion.com/help/keyboard-shortcuts.
+[[profiles]]
+name = "Notion"
+icon = "tabler:notes"
+base = "Base"
+apps = ["notion"]
+
+[profiles.keypad]
+key_color = "#191919"
+text_color = "#F5F5F5"
+
+[profiles.lighting]
+color = "#E0E0E0"
+effect = "static"
+
+[[profiles.pages]]
+name = "Notion"
+keys = [
+  { key = 0, icon = "tabler:file-plus", icon_color = "#E0E0E0", label = "New page", action = { keys = "ctrl+n" } },
+  { key = 1, icon = "tabler:search", icon_color = "#E0E0E0", label = "Search", action = { keys = "ctrl+p" } },
+  { key = 2, icon = "tabler:arrow-left", icon_color = "#E0E0E0", label = "Back", action = { keys = "ctrl+[" } },
+  { key = 3, icon = "tabler:arrow-right", icon_color = "#E0E0E0", label = "Forward", action = { keys = "ctrl+]" } },
+  { key = 4, icon = "tabler:link", icon_color = "#E0E0E0", label = "Copy link", action = { keys = "ctrl+l" } },
+  { key = 5, icon = "tabler:h-1", icon_color = "#FFB74D", label = "Heading 1", action = { keys = "ctrl+shift+1" } },
+  { key = 6, icon = "tabler:h-2", icon_color = "#FFB74D", label = "Heading 2", action = { keys = "ctrl+shift+2" } },
+  { key = 7, icon = "tabler:square-check", icon_color = "#FFB74D", label = "To-do", action = { keys = "ctrl+shift+4" } },
+  { key = 8, icon = "tabler:code", icon_color = "#FFB74D", label = "Code", action = { keys = "ctrl+shift+8" } },
+  { key = 9, icon = "tabler:message-plus", icon_color = "#FFB74D", label = "Comment", action = { keys = "ctrl+shift+m" } },
+]

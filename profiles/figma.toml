@@ -1,0 +1,28 @@
+# Figma (the desktop app). Source: Figma Help Center, keyboard shortcuts.
+[[profiles]]
+name = "Figma"
+icon = "tabler:vector"
+base = "Base"
+apps = ["figma"]
+
+[profiles.keypad]
+key_color = "#141414"
+text_color = "#F5F5F5"
+
+[profiles.lighting]
+color = "#A259FF"
+effect = "static"
+
+[[profiles.pages]]
+name = "Design"
+keys = [
+  { key = 0, icon = "tabler:rectangle", icon_color = "#CE93D8", label = "Rectangle", action = { keys = "r" } },
+  { key = 1, icon = "tabler:layout-distribute-horizontal", icon_color = "#CE93D8", label = "Auto layout", action = { keys = "shift+a" } },
+  { key = 2, icon = "tabler:layout-off", icon_color = "#CE93D8", label = "Remove layout", action = { keys = "alt+shift+a" } },
+  { key = 3, icon = "tabler:components", icon_color = "#CE93D8", label = "Main", action = { keys = "ctrl+alt+shift+k" } },
+  { key = 4, icon = "tabler:keyboard", icon_color = "#CE93D8", label = "Shortcuts", action = { keys = "ctrl+shift+?" } },
+]
+
+[profiles.knobs.right]
+label = "Zoom"
+turn = { clockwise = { keys = "ctrl+=" }, anticlockwise = { keys = "ctrl+-" } }

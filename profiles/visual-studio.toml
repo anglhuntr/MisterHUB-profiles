@@ -1,0 +1,45 @@
+# Visual Studio. Source: Microsoft Learn, "Default keyboard shortcuts in Visual Studio" (General
+# profile). Comment with Ctrl+/ needs Visual Studio 17.11 or later.
+[[profiles]]
+name = "Visual Studio"
+icon = "tabler:brand-visual-studio"
+base = "Base"
+apps = ["devenv"]
+
+[profiles.keypad]
+key_color = "#170F24"
+text_color = "#EDE7F6"
+
+[profiles.lighting]
+color = "#865FC5"
+effect = "static"
+
+[[profiles.pages]]
+name = "Code"
+keys = [
+  { key = 0, icon = "tabler:search", icon_color = "#B39DDB", label = "Go to all", action = { keys = "ctrl+t" } },
+  { key = 1, icon = "tabler:file-search", icon_color = "#B39DDB", label = "Find in files", action = { keys = "ctrl+shift+f" } },
+  { key = 2, icon = "tabler:arrow-guide", icon_color = "#B39DDB", label = "Definition", action = { keys = "f12" } },
+  { key = 3, icon = "tabler:forms", icon_color = "#B39DDB", label = "Rename", action = { macro = [{ keys = "ctrl+r" }, { keys = "ctrl+r" }] } },
+  { key = 4, icon = "tabler:message-code", icon_color = "#B39DDB", label = "Comment", action = { keys = "ctrl+/" } },
+  { key = 5, icon = "tabler:align-left", icon_color = "#80CBC4", label = "Format", action = { macro = [{ keys = "ctrl+k" }, { keys = "ctrl+d" }] } },
+  { key = 6, icon = "tabler:hammer", icon_color = "#80CBC4", label = "Build", action = { keys = "ctrl+shift+b" } },
+  { key = 7, icon = "tabler:sitemap", icon_color = "#80CBC4", label = "Solution", action = { keys = "ctrl+alt+l" } },
+  { key = 8, icon = "tabler:player-play", icon_color = "#80CBC4", label = "Run", action = { keys = "ctrl+f5" } },
+  { key = 9, icon = "tabler:dots", icon_color = "#80CBC4", label = "Debug", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Debug"
+keys = [
+  { key = 0, icon = "tabler:bug", icon_color = "#81C784", label = "Debug", action = { keys = "f5" } },
+  { key = 1, icon = "tabler:circle-dot", icon_color = "#E57373", label = "Breakpoint", action = { keys = "f9" } },
+  { key = 2, icon = "tabler:arrow-forward", icon_color = "#B39DDB", label = "Step over", action = { keys = "f10" } },
+  { key = 3, icon = "tabler:arrow-down-right", icon_color = "#B39DDB", label = "Step into", action = { keys = "f11" } },
+  { key = 4, icon = "tabler:player-stop", icon_color = "#E57373", label = "Stop", action = { keys = "shift+f5" } },
+  { key = 5 },
+  { key = 6 },
+  { key = 7 },
+  { key = 8 },
+  { key = 9, icon = "tabler:arrow-back-up", icon_color = "#80CBC4", label = "Back", action = { page = 1 } },
+]

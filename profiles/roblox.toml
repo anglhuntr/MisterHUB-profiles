@@ -1,0 +1,29 @@
+# Roblox. Source: techdows.com Roblox controls guide.
+# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+[[profiles]]
+name = "Roblox"
+icon = "tabler:cube"
+base = "Base"
+apps = ["RobloxPlayerBeta"]
+
+[profiles.keypad]
+key_color = "#14161C"
+text_color = "#ECEFF1"
+
+[profiles.lighting]
+color = "#E2231A"
+effect = "static"
+
+[[profiles.pages]]
+name = "Roblox"
+keys = [
+  { key = 0, icon = "tabler:menu-2", icon_color = "#EF9A9A", label = "Menu", action = { game_keys = "esc" } },
+  { key = 1, icon = "tabler:message", icon_color = "#EF9A9A", label = "Chat", action = { game_keys = "/" } },
+  { key = 2, icon = "tabler:users", icon_color = "#EF9A9A", label = "Players", action = { game_keys = "tab" } },
+  { key = 3, icon = "tabler:backpack", icon_color = "#EF9A9A", label = "Backpack", action = { game_keys = "`" } },
+  { key = 4, icon = "tabler:arrow-down", icon_color = "#EF9A9A", label = "Drop tool", action = { game_keys = "backspace" } },
+  { key = 5, icon = "tabler:terminal", icon_color = "#90CAF9", label = "Dev console", action = { game_keys = "f9" } },
+  { key = 6, icon = "tabler:maximize", icon_color = "#90CAF9", label = "Fullscreen", action = { game_keys = "f11" } },
+  { key = 7, icon = "tabler:video", icon_color = "#90CAF9", label = "Record", action = { game_keys = "f12" } },
+  { key = 8, icon = "tabler:camera", icon_color = "#90CAF9", label = "Screenshot", action = { game_keys = "printscreen" } },
+]

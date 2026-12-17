@@ -1,0 +1,34 @@
+# RimWorld. Source: RimWorld Wiki, Controls.
+# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+[[profiles]]
+name = "RimWorld"
+icon = "tabler:planet"
+base = "Base"
+apps = ["RimWorldWin64"]
+
+[profiles.keypad]
+key_color = "#14100C"
+text_color = "#FFF3E0"
+
+[profiles.lighting]
+color = "#8D6E63"
+effect = "static"
+
+[[profiles.pages]]
+name = "RimWorld"
+keys = [
+  { key = 0, icon = "tabler:player-pause", icon_color = "#BCAAA4", label = "Pause", action = { game_keys = "space" } },
+  { key = 1, icon = "tabler:player-play", icon_color = "#BCAAA4", label = "Normal", action = { game_keys = "1" } },
+  { key = 2, icon = "tabler:player-track-next", icon_color = "#BCAAA4", label = "Fast", action = { game_keys = "2" } },
+  { key = 3, icon = "tabler:chevrons-right", icon_color = "#BCAAA4", label = "Superfast", action = { game_keys = "3" } },
+  { key = 4, icon = "tabler:hammer", icon_color = "#BCAAA4", label = "Architect", action = { game_keys = "tab" } },
+  { key = 5, icon = "tabler:briefcase", icon_color = "#90CAF9", label = "Work", action = { game_keys = "f1" } },
+  { key = 6, icon = "tabler:calendar", icon_color = "#90CAF9", label = "Schedule", action = { game_keys = "f2" } },
+  { key = 7, icon = "tabler:user-check", icon_color = "#90CAF9", label = "Assign", action = { game_keys = "f3" } },
+  { key = 8, icon = "tabler:paw", icon_color = "#90CAF9", label = "Animals", action = { game_keys = "f4" } },
+  { key = 9, icon = "tabler:flask", icon_color = "#90CAF9", label = "Research", action = { game_keys = "f6" } },
+  { key = 10, icon = "tabler:list-check", icon_color = "#A5D6A7", label = "Quests", action = { game_keys = "f7" } },
+  { key = 11, icon = "tabler:world", icon_color = "#A5D6A7", label = "World", action = { game_keys = "f8" } },
+  { key = 12, icon = "tabler:history", icon_color = "#A5D6A7", label = "History", action = { game_keys = "f9" } },
+  { key = 13, icon = "tabler:camera", icon_color = "#A5D6A7", label = "Screenshot", action = { game_keys = "f10" } },
+]

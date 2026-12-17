@@ -1,0 +1,33 @@
+# Microsoft Teams (the new Teams). Stays on the hub for the whole call, and its call keys reach
+# Teams from any app. Source: Microsoft's "Keyboard shortcuts for Microsoft Teams" article.
+# Teams shows no mute state to other programs, so the mute key can't show whether you're muted;
+# the Mic key below it (from Base) mutes the microphone itself and turns red while it's off.
+[[profiles]]
+name = "Teams"
+icon = "tabler:users-group"
+base = "Base"
+apps = ["ms-teams", "teams"]
+stay_in_calls = true
+
+[profiles.keypad]
+key_color = "#14142B"
+text_color = "#E8EAF6"
+
+[profiles.lighting]
+color = "#7B83EB"
+effect = "static"
+
+[[profiles.pages]]
+name = "Call"
+keys = [
+  { key = 0, icon = "tabler:microphone-off", icon_color = "#9FA8DA", label = "Mute", action = { app_keys = { app = "ms-teams", keys = "ctrl+shift+m" } } },
+  { key = 1, icon = "tabler:video-off", icon_color = "#9FA8DA", label = "Camera", action = { app_keys = { app = "ms-teams", keys = "ctrl+shift+o" } } },
+  { key = 2, icon = "tabler:hand-stop", icon_color = "#FFD54F", label = "Hand", action = { app_keys = { app = "ms-teams", keys = "ctrl+shift+k" } } },
+  { key = 3, icon = "tabler:screen-share", icon_color = "#9FA8DA", label = "Share", action = { app_keys = { app = "ms-teams", keys = "ctrl+shift+e" } } },
+  { key = 4, icon = "tabler:phone-off", label = "Leave", color = "#C62828", text_color = "#FFFFFF", action = { app_keys = { app = "ms-teams", keys = "ctrl+shift+h" } } },
+  { key = 5, icon = "tabler:video", icon_color = "#81C784", label = "Answer video", action = { app_keys = { app = "ms-teams", keys = "ctrl+shift+a" } } },
+  { key = 6, icon = "tabler:phone", icon_color = "#81C784", label = "Answer", action = { app_keys = { app = "ms-teams", keys = "ctrl+shift+s" } } },
+  { key = 7, icon = "tabler:phone-x", icon_color = "#E57373", label = "Decline", action = { app_keys = { app = "ms-teams", keys = "ctrl+shift+d" } } },
+  { key = 8, icon = "tabler:door-enter", icon_color = "#9FA8DA", label = "Admit", action = { app_keys = { app = "ms-teams", keys = "ctrl+shift+y" } } },
+  { key = 9, icon = "tabler:calendar", icon_color = "#9FA8DA", label = "Calendar", action = { app_keys = { app = "ms-teams", keys = "ctrl+3" } } },
+]
