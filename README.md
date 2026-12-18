@@ -40,6 +40,11 @@ out.
 Some games run as administrator (the HoYoverse games, for one). Windows only lets keys reach those
 from a program that runs as administrator too.
 
+## Security
+
+If a profile could hurt someone who adds it, please report it privately, as
+[SECURITY.md](SECURITY.md) explains, not in an issue.
+
 ## Licence
 
 MIT; see [LICENSE](LICENSE). App and game names are their owners' trademarks and are used only to
