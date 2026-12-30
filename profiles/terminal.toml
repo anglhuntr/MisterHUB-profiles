@@ -21,11 +21,11 @@ keys = [
   { key = 2, icon = "tabler-filled:chevron-down", icon_color = "#61D6D6", label = "Profiles", action = { keys = "ctrl+shift+space" } },
   { key = 3, icon = "search", icon_color = "#61D6D6", label = "Find", action = { keys = "ctrl+shift+f" } },
   { key = 4, icon = "settings", icon_color = "#61D6D6", label = "Settings", action = { keys = "ctrl+," } },
-  { key = 5, icon = "tabler-filled:layout-columns", icon_color = "#B4009E", label = "Split", action = { keys = "alt+shift+d" } },
-  { key = 6, icon = "tabler-filled:layout-rows", icon_color = "#B4009E", label = "Split down", action = { keys = "alt+shift+-" } },
-  { key = 7, icon = "tabler-filled:layout-sidebar-right", icon_color = "#B4009E", label = "Split right", action = { keys = "alt+shift+plus" } },
-  { key = 8, icon = "tabler-filled:square-x", icon_color = "#B4009E", label = "Close pane", action = { keys = "ctrl+shift+w" } },
-  { key = 9, icon = "fullscreen", icon_color = "#B4009E", label = "Full screen", action = { keys = "f11" } },
+  { key = 5, icon = "tabler-filled:layout-columns", icon_color = "#E07AD2", label = "Split", action = { keys = "alt+shift+d" } },
+  { key = 6, icon = "tabler-filled:layout-rows", icon_color = "#E07AD2", label = "Split down", action = { keys = "alt+shift+-" } },
+  { key = 7, icon = "tabler-filled:layout-sidebar-right", icon_color = "#E07AD2", label = "Split right", action = { keys = "alt+shift+plus" } },
+  { key = 8, icon = "tabler-filled:square-x", icon_color = "#E07AD2", label = "Close pane", action = { keys = "ctrl+shift+w" } },
+  { key = 9, icon = "fullscreen", icon_color = "#E07AD2", label = "Full screen", action = { keys = "f11" } },
 ]
 
 [profiles.dial]
