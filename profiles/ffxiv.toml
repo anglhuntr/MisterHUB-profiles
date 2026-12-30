@@ -18,13 +18,13 @@ effect = "static"
 [[profiles.pages]]
 name = "Final Fantasy XIV"
 keys = [
-  { key = 0, icon = "tabler:user", icon_color = "#9FA8DA", label = "Character", action = { game_keys = "c" } },
-  { key = 1, icon = "tabler:shield", icon_color = "#9FA8DA", label = "Armoury", action = { game_keys = "ctrl+i" } },
+  { key = 0, icon = "tabler-filled:user", icon_color = "#9FA8DA", label = "Character", action = { game_keys = "c" } },
+  { key = 1, icon = "tabler-filled:shield", icon_color = "#9FA8DA", label = "Armoury", action = { game_keys = "ctrl+i" } },
   { key = 2, icon = "tabler:backpack", icon_color = "#9FA8DA", label = "Inventory", action = { game_keys = "i" } },
-  { key = 3, icon = "tabler:map", icon_color = "#9FA8DA", label = "Map", action = { game_keys = "m" } },
+  { key = 3, icon = "tabler-filled:map", icon_color = "#9FA8DA", label = "Map", action = { game_keys = "m" } },
   { key = 4, icon = "tabler:notebook", icon_color = "#9FA8DA", label = "Journal", action = { game_keys = "j" } },
-  { key = 5, icon = "tabler:search", icon_color = "#FFD54F", label = "Duty Finder", action = { game_keys = "u" } },
+  { key = 5, icon = "search", icon_color = "#FFD54F", label = "Duty Finder", action = { game_keys = "u" } },
   { key = 6, icon = "tabler:walk", icon_color = "#FFD54F", label = "Autorun", action = { game_keys = "r" } },
-  { key = 7, icon = "tabler:settings", icon_color = "#FFD54F", label = "Settings", action = { game_keys = "ctrl+k" } },
-  { key = 8, icon = "tabler:camera", icon_color = "#FFD54F", label = "Screenshot", action = { game_keys = "printscreen" } },
+  { key = 7, icon = "settings", icon_color = "#FFD54F", label = "Settings", action = { game_keys = "ctrl+k" } },
+  { key = 8, icon = "tabler-filled:camera", icon_color = "#FFD54F", label = "Screenshot", action = { game_keys = "printscreen" } },
 ]

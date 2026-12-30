@@ -2,7 +2,7 @@
 # current manual blocks automatic reading, so only these keys are in.
 [[profiles]]
 name = "Blender"
-icon = "tabler:box"
+icon = "tabler-filled:box"
 base = "Base"
 apps = ["blender"]
 
@@ -17,9 +17,9 @@ effect = "static"
 [[profiles.pages]]
 name = "Blender"
 keys = [
-  { key = 0, icon = "tabler:search", icon_color = "#FFB74D", label = "Search", action = { keys = "f3" } },
-  { key = 1, icon = "tabler:camera", icon_color = "#FFB74D", label = "Render", action = { keys = "f12" } },
-  { key = 2, icon = "tabler:app-window", icon_color = "#FFB74D", label = "Render view", action = { keys = "f11" } },
+  { key = 0, icon = "search", icon_color = "#FFB74D", label = "Search", action = { keys = "f3" } },
+  { key = 1, icon = "tabler-filled:camera", icon_color = "#FFB74D", label = "Render", action = { keys = "f12" } },
+  { key = 2, icon = "tabler-filled:app-window", icon_color = "#FFB74D", label = "Render view", action = { keys = "f11" } },
 ]
 
 [profiles.dial]

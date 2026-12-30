@@ -3,7 +3,7 @@
 # Blizzard's input rules allow one key press per action; every key here is one press.
 [[profiles]]
 name = "World of Warcraft"
-icon = "tabler:shield"
+icon = "tabler-filled:shield"
 base = "Base"
 apps = ["Wow", "WowClassic"]
 
@@ -18,14 +18,14 @@ effect = "static"
 [[profiles.pages]]
 name = "World of Warcraft"
 keys = [
-  { key = 0, icon = "tabler:user", icon_color = "#FFD54F", label = "Character", action = { game_keys = "c" } },
-  { key = 1, icon = "tabler:book", icon_color = "#FFD54F", label = "Spellbook", action = { game_keys = "p" } },
-  { key = 2, icon = "tabler:affiliate", icon_color = "#FFD54F", label = "Talents", action = { game_keys = "n" } },
-  { key = 3, icon = "tabler:map", icon_color = "#FFD54F", label = "Map", action = { game_keys = "m" } },
+  { key = 0, icon = "tabler-filled:user", icon_color = "#FFD54F", label = "Character", action = { game_keys = "c" } },
+  { key = 1, icon = "tabler-filled:book", icon_color = "#FFD54F", label = "Spellbook", action = { game_keys = "p" } },
+  { key = 2, icon = "tabler-filled:affiliate", icon_color = "#FFD54F", label = "Talents", action = { game_keys = "n" } },
+  { key = 3, icon = "tabler-filled:map", icon_color = "#FFD54F", label = "Map", action = { game_keys = "m" } },
   { key = 4, icon = "tabler:backpack", icon_color = "#FFD54F", label = "Bags", action = { game_keys = "b" } },
   { key = 5, icon = "tabler:packages", icon_color = "#90CAF9", label = "All bags", action = { game_keys = "shift+b" } },
-  { key = 6, icon = "tabler:list-check", icon_color = "#90CAF9", label = "Quests", action = { game_keys = "l" } },
-  { key = 7, icon = "tabler:users", icon_color = "#90CAF9", label = "Social", action = { game_keys = "o" } },
-  { key = 8, icon = "tabler:award", icon_color = "#90CAF9", label = "Reputation", action = { game_keys = "u" } },
+  { key = 6, icon = "tabler-filled:list-check", icon_color = "#90CAF9", label = "Quests", action = { game_keys = "l" } },
+  { key = 7, icon = "people", icon_color = "#90CAF9", label = "Social", action = { game_keys = "o" } },
+  { key = 8, icon = "tabler-filled:award", icon_color = "#90CAF9", label = "Reputation", action = { game_keys = "u" } },
   { key = 9, icon = "tabler:swords", icon_color = "#90CAF9", label = "PvP", action = { game_keys = "shift+n" } },
 ]

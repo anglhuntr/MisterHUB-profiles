@@ -16,15 +16,15 @@ effect = "static"
 [[profiles.pages]]
 name = "Edit"
 keys = [
-  { key = 0, icon = "tabler:player-record", label = "Record", color = "#B71C1C", text_color = "#FFFFFF", action = { keys = "r" } },
-  { key = 1, icon = "tabler:player-play", icon_color = "#90CAF9", label = "Play", action = { keys = "space" } },
-  { key = 2, icon = "tabler:player-pause", icon_color = "#90CAF9", label = "Pause", action = { keys = "p" } },
-  { key = 3, icon = "tabler:cut", icon_color = "#90CAF9", label = "Split", action = { keys = "ctrl+i" } },
-  { key = 4, icon = "tabler:trash", icon_color = "#90CAF9", label = "Delete", action = { keys = "ctrl+k" } },
-  { key = 5, icon = "tabler:volume-off", icon_color = "#FFCC80", label = "Silence", action = { keys = "ctrl+l" } },
+  { key = 0, icon = "tabler-filled:player-record", label = "Record", color = "#B71C1C", text_color = "#FFFFFF", action = { keys = "r" } },
+  { key = 1, icon = "play", icon_color = "#90CAF9", label = "Play", action = { keys = "space" } },
+  { key = 2, icon = "pause", icon_color = "#90CAF9", label = "Pause", action = { keys = "p" } },
+  { key = 3, icon = "cut", icon_color = "#90CAF9", label = "Split", action = { keys = "ctrl+i" } },
+  { key = 4, icon = "delete", icon_color = "#90CAF9", label = "Delete", action = { keys = "ctrl+k" } },
+  { key = 5, icon = "mute", icon_color = "#FFCC80", label = "Silence", action = { keys = "ctrl+l" } },
   { key = 6, icon = "tabler:crop", icon_color = "#FFCC80", label = "Trim", action = { keys = "ctrl+t" } },
-  { key = 7, icon = "tabler:copy", icon_color = "#FFCC80", label = "Duplicate", action = { keys = "ctrl+d" } },
-  { key = 8, icon = "tabler:tag", icon_color = "#FFCC80", label = "Label", action = { keys = "ctrl+b" } },
+  { key = 7, icon = "copy", icon_color = "#FFCC80", label = "Duplicate", action = { keys = "ctrl+d" } },
+  { key = 8, icon = "tabler-filled:tag", icon_color = "#FFCC80", label = "Label", action = { keys = "ctrl+b" } },
   { key = 9, icon = "tabler:file-export", icon_color = "#FFCC80", label = "Export", action = { keys = "ctrl+shift+e" } },
 ]
 

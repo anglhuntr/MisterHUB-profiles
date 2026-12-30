@@ -19,15 +19,15 @@ effect = "static"
 [[profiles.pages]]
 name = "Genshin Impact"
 keys = [
-  { key = 0, icon = "tabler:menu-2", icon_color = "#81D4FA", label = "Menu", action = { game_keys = "esc" } },
-  { key = 1, icon = "tabler:map", icon_color = "#81D4FA", label = "Map", action = { game_keys = "m" } },
+  { key = 0, icon = "tabler-filled:menu-2", icon_color = "#81D4FA", label = "Menu", action = { game_keys = "esc" } },
+  { key = 1, icon = "tabler-filled:map", icon_color = "#81D4FA", label = "Map", action = { game_keys = "m" } },
   { key = 2, icon = "tabler:backpack", icon_color = "#81D4FA", label = "Inventory", action = { game_keys = "b" } },
-  { key = 3, icon = "tabler:users", icon_color = "#81D4FA", label = "Characters", action = { game_keys = "c" } },
-  { key = 4, icon = "tabler:list-check", icon_color = "#81D4FA", label = "Quests", action = { game_keys = "j" } },
-  { key = 5, icon = "tabler:star", icon_color = "#FFD54F", label = "Wish", action = { game_keys = "f3" } },
-  { key = 6, icon = "tabler:book", icon_color = "#FFD54F", label = "Handbook", action = { game_keys = "f1" } },
+  { key = 3, icon = "people", icon_color = "#81D4FA", label = "Characters", action = { game_keys = "c" } },
+  { key = 4, icon = "tabler-filled:list-check", icon_color = "#81D4FA", label = "Quests", action = { game_keys = "j" } },
+  { key = 5, icon = "tabler-filled:star", icon_color = "#FFD54F", label = "Wish", action = { game_keys = "f3" } },
+  { key = 6, icon = "tabler-filled:book", icon_color = "#FFD54F", label = "Handbook", action = { game_keys = "f1" } },
   { key = 7, icon = "tabler:users-group", icon_color = "#FFD54F", label = "Co-op", action = { game_keys = "f2" } },
-  { key = 8, icon = "tabler:ticket", icon_color = "#FFD54F", label = "Battle Pass", action = { game_keys = "f4" } },
-  { key = 9, icon = "tabler:calendar-event", icon_color = "#FFD54F", label = "Events", action = { game_keys = "f5" } },
-  { key = 10, icon = "tabler:message", icon_color = "#CE93D8", label = "Chat", action = { game_keys = "enter" } },
+  { key = 8, icon = "tabler-filled:ticket", icon_color = "#FFD54F", label = "Battle Pass", action = { game_keys = "f4" } },
+  { key = 9, icon = "tabler-filled:calendar-event", icon_color = "#FFD54F", label = "Events", action = { game_keys = "f5" } },
+  { key = 10, icon = "tabler-filled:message", icon_color = "#CE93D8", label = "Chat", action = { game_keys = "enter" } },
 ]

@@ -17,16 +17,16 @@ effect = "static"
 [[profiles.pages]]
 name = "Civilization VI"
 keys = [
-  { key = 0, icon = "tabler:player-skip-forward", icon_color = "#90CAF9", label = "End turn", action = { game_keys = "enter" } },
-  { key = 1, icon = "tabler:flask", icon_color = "#90CAF9", label = "Tech tree", action = { game_keys = "t" } },
+  { key = 0, icon = "tabler-filled:player-skip-forward", icon_color = "#90CAF9", label = "End turn", action = { game_keys = "enter" } },
+  { key = 1, icon = "tabler-filled:flask", icon_color = "#90CAF9", label = "Tech tree", action = { game_keys = "t" } },
   { key = 2, icon = "tabler:building-bank", icon_color = "#90CAF9", label = "Civics", action = { game_keys = "c" } },
-  { key = 3, icon = "tabler:crown", icon_color = "#90CAF9", label = "Government", action = { game_keys = "f7" } },
-  { key = 4, icon = "tabler:coin", icon_color = "#90CAF9", label = "Trade", action = { game_keys = "f4" } },
-  { key = 5, icon = "tabler:star", icon_color = "#FFD54F", label = "Great People", action = { game_keys = "o" } },
-  { key = 6, icon = "tabler:sparkles", icon_color = "#FFD54F", label = "Religion", action = { game_keys = "l" } },
+  { key = 3, icon = "tabler-filled:crown", icon_color = "#90CAF9", label = "Government", action = { game_keys = "f7" } },
+  { key = 4, icon = "tabler-filled:coin", icon_color = "#90CAF9", label = "Trade", action = { game_keys = "f4" } },
+  { key = 5, icon = "tabler-filled:star", icon_color = "#FFD54F", label = "Great People", action = { game_keys = "o" } },
+  { key = 6, icon = "tabler-filled:sparkles", icon_color = "#FFD54F", label = "Religion", action = { game_keys = "l" } },
   { key = 7, icon = "tabler:building-community", icon_color = "#FFD54F", label = "City-States", action = { game_keys = "f2" } },
-  { key = 8, icon = "tabler:book", icon_color = "#FFD54F", label = "Civilopedia", action = { game_keys = "f9" } },
-  { key = 9, icon = "tabler:map", icon_color = "#FFD54F", label = "Strategy view", action = { game_keys = "=" } },
-  { key = 10, icon = "tabler:device-floppy", icon_color = "#A5D6A7", label = "Quick save", action = { game_keys = "f5" } },
-  { key = 11, icon = "tabler:upload", icon_color = "#A5D6A7", label = "Quick load", action = { game_keys = "f6" } },
+  { key = 8, icon = "tabler-filled:book", icon_color = "#FFD54F", label = "Civilopedia", action = { game_keys = "f9" } },
+  { key = 9, icon = "tabler-filled:map", icon_color = "#FFD54F", label = "Strategy view", action = { game_keys = "=" } },
+  { key = 10, icon = "save", icon_color = "#A5D6A7", label = "Quick save", action = { game_keys = "f5" } },
+  { key = 11, icon = "upload", icon_color = "#A5D6A7", label = "Quick load", action = { game_keys = "f6" } },
 ]

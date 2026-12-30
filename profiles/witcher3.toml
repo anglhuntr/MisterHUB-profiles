@@ -17,10 +17,10 @@ effect = "static"
 [[profiles.pages]]
 name = "The Witcher 3"
 keys = [
-  { key = 0, icon = "tabler:map", icon_color = "#EF9A9A", label = "Map", action = { game_keys = "m" } },
+  { key = 0, icon = "tabler-filled:map", icon_color = "#EF9A9A", label = "Map", action = { game_keys = "m" } },
   { key = 1, icon = "tabler:backpack", icon_color = "#EF9A9A", label = "Inventory", action = { game_keys = "i" } },
   { key = 2, icon = "tabler:notebook", icon_color = "#EF9A9A", label = "Journal", action = { game_keys = "j" } },
   { key = 3, icon = "tabler:horse", icon_color = "#EF9A9A", label = "Call horse", action = { game_keys = "x" } },
-  { key = 4, icon = "tabler:device-floppy", icon_color = "#EF9A9A", label = "Quick save", action = { game_keys = "f5" } },
-  { key = 5, icon = "tabler:menu-2", icon_color = "#FFD54F", label = "Menu", action = { game_keys = "backspace" } },
+  { key = 4, icon = "save", icon_color = "#EF9A9A", label = "Quick save", action = { game_keys = "f5" } },
+  { key = 5, icon = "tabler-filled:menu-2", icon_color = "#FFD54F", label = "Menu", action = { game_keys = "backspace" } },
 ]

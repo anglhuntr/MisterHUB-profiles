@@ -18,8 +18,8 @@ effect = "static"
 name = "Stardew Valley"
 keys = [
   { key = 0, icon = "tabler:notebook", icon_color = "#AED581", label = "Journal", action = { game_keys = "f" } },
-  { key = 1, icon = "tabler:map", icon_color = "#AED581", label = "Map", action = { game_keys = "m" } },
-  { key = 2, icon = "tabler:message", icon_color = "#AED581", label = "Chat", action = { game_keys = "t" } },
-  { key = 3, icon = "tabler:mood-happy", icon_color = "#AED581", label = "Emotes", action = { game_keys = "y" } },
-  { key = 4, icon = "tabler:menu-2", icon_color = "#AED581", label = "Menu", action = { game_keys = "esc" } },
+  { key = 1, icon = "tabler-filled:map", icon_color = "#AED581", label = "Map", action = { game_keys = "m" } },
+  { key = 2, icon = "tabler-filled:message", icon_color = "#AED581", label = "Chat", action = { game_keys = "t" } },
+  { key = 3, icon = "tabler-filled:mood-happy", icon_color = "#AED581", label = "Emotes", action = { game_keys = "y" } },
+  { key = 4, icon = "tabler-filled:menu-2", icon_color = "#AED581", label = "Menu", action = { game_keys = "esc" } },
 ]

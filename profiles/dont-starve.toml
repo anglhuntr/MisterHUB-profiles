@@ -2,7 +2,7 @@
 # Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
 [[profiles]]
 name = "Don't Starve Together"
-icon = "tabler:flame"
+icon = "tabler-filled:flame"
 base = "Base"
 apps = ["dontstarve_steam_x64"]
 
@@ -17,10 +17,10 @@ effect = "static"
 [[profiles.pages]]
 name = "Don't Starve Together"
 keys = [
-  { key = 0, icon = "tabler:map", icon_color = "#BCAAA4", label = "Map", action = { game_keys = "tab" } },
+  { key = 0, icon = "tabler-filled:map", icon_color = "#BCAAA4", label = "Map", action = { game_keys = "tab" } },
   { key = 1, icon = "tabler:sword", icon_color = "#BCAAA4", label = "Attack", action = { game_keys = "f" } },
   { key = 2, icon = "tabler:hand-finger", icon_color = "#BCAAA4", label = "Action", action = { game_keys = "space" } },
-  { key = 3, icon = "tabler:player-pause", icon_color = "#BCAAA4", label = "Pause", action = { game_keys = "esc" } },
+  { key = 3, icon = "pause", icon_color = "#BCAAA4", label = "Pause", action = { game_keys = "esc" } },
 ]
 
 [profiles.dial]

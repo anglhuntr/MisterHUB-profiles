@@ -4,7 +4,7 @@
 # Snip, Settings, Task Manager and Run show their own icons from Windows.
 [[profiles]]
 name = "Windows"
-icon = "tabler:folder"
+icon = "tabler-filled:folder"
 base = "Base"
 apps = ["explorer"]
 
@@ -27,7 +27,7 @@ action = { keys = "ctrl+shift+n" }
 
 [[profiles.pages.keys]]
 key = 1
-icon = "tabler:pencil"
+icon = "tabler-filled:pencil"
 icon_color = "#4CC2FF"
 label = "Rename"
 action = { keys = "f2" }
@@ -48,21 +48,21 @@ action = { keys = "ctrl+v" }
 
 [[profiles.pages.keys]]
 key = 4
-icon = "tabler:trash"
+icon = "delete"
 icon_color = "#FF8A80"
 label = "Delete"
 action = { keys = "delete" }
 
 [[profiles.pages.keys]]
 key = 5
-icon = "tabler:arrow-left"
+icon = "back"
 icon_color = "#4CC2FF"
 label = "Back"
 action = { keys = "alt+left" }
 
 [[profiles.pages.keys]]
 key = 6
-icon = "tabler:arrow-up"
+icon = "up"
 icon_color = "#4CC2FF"
 label = "Up"
 action = { keys = "alt+up" }
@@ -76,14 +76,14 @@ action = { keys = "ctrl+e" }
 
 [[profiles.pages.keys]]
 key = 8
-icon = "tabler:layout-sidebar-right"
+icon = "tabler-filled:layout-sidebar-right"
 icon_color = "#4CC2FF"
 label = "Preview"
 action = { keys = "alt+p" }
 
 [[profiles.pages.keys]]
 key = 9
-icon = "tabler:dots"
+icon = "tabler-filled:dots"
 icon_color = "#4CC2FF"
 label = "Tools"
 action = { page = "next" }
@@ -115,14 +115,14 @@ action = { keys = "win+shift+s" }
 
 [[profiles.pages.keys]]
 key = 3
-icon = "tabler:clipboard-list"
+icon = "tabler-filled:clipboard-list"
 icon_color = "#4CC2FF"
 label = "Clipboard"
 action = { keys = "win+v" }
 
 [[profiles.pages.keys]]
 key = 4
-icon = "tabler:mood-smile"
+icon = "tabler-filled:mood-smile"
 icon_color = "#4CC2FF"
 label = "Emoji"
 action = { keys = "win+." }
@@ -145,7 +145,7 @@ action = { keys = "ctrl+shift+esc" }
 
 [[profiles.pages.keys]]
 key = 7
-icon = "tabler:terminal-2"
+icon = "terminal"
 icon_color = "#4CC2FF"
 label = "Run"
 app_icon = "Run"
@@ -160,7 +160,7 @@ action = { keys = "win+l" }
 
 [[profiles.pages.keys]]
 key = 9
-icon = "tabler:arrow-back-up"
+icon = "undo"
 icon_color = "#4CC2FF"
 label = "Files"
 action = { page = 1 }

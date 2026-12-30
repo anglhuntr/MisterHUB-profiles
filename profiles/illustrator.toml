@@ -16,16 +16,16 @@ effect = "static"
 [[profiles.pages]]
 name = "Draw"
 keys = [
-  { key = 0, icon = "tabler:pointer", icon_color = "#FFB74D", label = "Select", action = { keys = "v" } },
+  { key = 0, icon = "tabler-filled:pointer", icon_color = "#FFB74D", label = "Select", action = { keys = "v" } },
   { key = 1, icon = "tabler:pointer-plus", icon_color = "#FFB74D", label = "Direct", action = { keys = "a" } },
   { key = 2, icon = "tabler:vector-bezier", icon_color = "#FFB74D", label = "Pen", action = { keys = "p" } },
   { key = 3, icon = "tabler:typography", icon_color = "#FFB74D", label = "Type", action = { keys = "t" } },
-  { key = 4, icon = "tabler:rectangle", icon_color = "#FFB74D", label = "Rectangle", action = { keys = "m" } },
-  { key = 5, icon = "tabler:artboard", icon_color = "#90CAF9", label = "Artboard", action = { keys = "shift+o" } },
-  { key = 6, icon = "tabler:box-multiple", icon_color = "#90CAF9", label = "Group", action = { keys = "ctrl+g" } },
-  { key = 7, icon = "tabler:lock", icon_color = "#90CAF9", label = "Lock", action = { keys = "ctrl+2" } },
-  { key = 8, icon = "tabler:eye-off", icon_color = "#90CAF9", label = "Hide", action = { keys = "ctrl+3" } },
-  { key = 9, icon = "tabler:clipboard", icon_color = "#90CAF9", label = "In place", action = { keys = "shift+ctrl+v" } },
+  { key = 4, icon = "tabler-filled:rectangle", icon_color = "#FFB74D", label = "Rectangle", action = { keys = "m" } },
+  { key = 5, icon = "tabler-filled:artboard", icon_color = "#90CAF9", label = "Artboard", action = { keys = "shift+o" } },
+  { key = 6, icon = "tabler-filled:box-multiple", icon_color = "#90CAF9", label = "Group", action = { keys = "ctrl+g" } },
+  { key = 7, icon = "tabler-filled:lock", icon_color = "#90CAF9", label = "Lock", action = { keys = "ctrl+2" } },
+  { key = 8, icon = "eye-off", icon_color = "#90CAF9", label = "Hide", action = { keys = "ctrl+3" } },
+  { key = 9, icon = "tabler-filled:clipboard", icon_color = "#90CAF9", label = "In place", action = { keys = "shift+ctrl+v" } },
 ]
 
 [profiles.dial]

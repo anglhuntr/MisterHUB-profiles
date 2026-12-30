@@ -3,7 +3,7 @@
 # American Truck Simulator is expected to share Euro Truck Simulator 2's keys.
 [[profiles]]
 name = "Truck Simulator"
-icon = "tabler:truck"
+icon = "tabler-filled:truck"
 base = "Base"
 apps = ["eurotrucks2", "amtrucks"]
 
@@ -18,16 +18,16 @@ effect = "static"
 [[profiles.pages]]
 name = "Truck Simulator"
 keys = [
-  { key = 0, icon = "tabler:engine", icon_color = "#90CAF9", label = "Engine", action = { game_keys = "e" } },
-  { key = 1, icon = "tabler:parking", icon_color = "#90CAF9", label = "Handbrake", action = { game_keys = "space" } },
-  { key = 2, icon = "tabler:bulb", icon_color = "#90CAF9", label = "Lights", action = { game_keys = "l" } },
-  { key = 3, icon = "tabler:droplet", icon_color = "#90CAF9", label = "Wipers", action = { game_keys = "p" } },
-  { key = 4, icon = "tabler:gauge", icon_color = "#90CAF9", label = "Cruise", action = { game_keys = "c" } },
-  { key = 5, icon = "tabler:arrow-big-left", icon_color = "#FFD54F", label = "Left signal", action = { game_keys = "[" } },
-  { key = 6, icon = "tabler:arrow-big-right", icon_color = "#FFD54F", label = "Right signal", action = { game_keys = "]" } },
-  { key = 7, icon = "tabler:dashboard", icon_color = "#FFD54F", label = "Dashboard", action = { game_keys = "i" } },
-  { key = 8, icon = "tabler:link", icon_color = "#FFD54F", label = "Trailer", action = { game_keys = "t" } },
-  { key = 9, icon = "tabler:steering-wheel", icon_color = "#FFD54F", label = "Cab camera", action = { game_keys = "1" } },
-  { key = 10, icon = "tabler:camera", icon_color = "#A5D6A7", label = "Chase camera", action = { game_keys = "2" } },
-  { key = 11, icon = "tabler:screenshot", icon_color = "#A5D6A7", label = "Screenshot", action = { game_keys = "f10" } },
+  { key = 0, icon = "tabler-filled:engine", icon_color = "#90CAF9", label = "Engine", action = { game_keys = "e" } },
+  { key = 1, icon = "tabler-filled:parking", icon_color = "#90CAF9", label = "Handbrake", action = { game_keys = "space" } },
+  { key = 2, icon = "tabler-filled:bulb", icon_color = "#90CAF9", label = "Lights", action = { game_keys = "l" } },
+  { key = 3, icon = "tabler-filled:droplet", icon_color = "#90CAF9", label = "Wipers", action = { game_keys = "p" } },
+  { key = 4, icon = "tabler-filled:gauge", icon_color = "#90CAF9", label = "Cruise", action = { game_keys = "c" } },
+  { key = 5, icon = "tabler-filled:arrow-big-left", icon_color = "#FFD54F", label = "Left signal", action = { game_keys = "[" } },
+  { key = 6, icon = "tabler-filled:arrow-big-right", icon_color = "#FFD54F", label = "Right signal", action = { game_keys = "]" } },
+  { key = 7, icon = "tabler-filled:dashboard", icon_color = "#FFD54F", label = "Dashboard", action = { game_keys = "i" } },
+  { key = 8, icon = "tabler-filled:link", icon_color = "#FFD54F", label = "Trailer", action = { game_keys = "t" } },
+  { key = 9, icon = "tabler-filled:steering-wheel", icon_color = "#FFD54F", label = "Cab camera", action = { game_keys = "1" } },
+  { key = 10, icon = "tabler-filled:camera", icon_color = "#A5D6A7", label = "Chase camera", action = { game_keys = "2" } },
+  { key = 11, icon = "screenshot", icon_color = "#A5D6A7", label = "Screenshot", action = { game_keys = "f10" } },
 ]

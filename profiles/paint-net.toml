@@ -1,7 +1,7 @@
 # Paint.NET. Source: paint.net/doc/latest/KeyboardMouseCommands.html.
 [[profiles]]
 name = "Paint.NET"
-icon = "tabler:paint"
+icon = "tabler-filled:paint"
 base = "Base"
 apps = ["paintdotnet"]
 
@@ -25,7 +25,7 @@ keys = [
   { key = 6, icon = "tabler:square-off", icon_color = "#FFCC80", label = "Deselect", action = { keys = "ctrl+d" } },
   { key = 7, icon = "tabler:crop", icon_color = "#FFCC80", label = "Crop", action = { keys = "ctrl+shift+x" } },
   { key = 8, icon = "tabler:resize", icon_color = "#FFCC80", label = "Resize", action = { keys = "ctrl+r" } },
-  { key = 9, icon = "tabler:square-plus", icon_color = "#FFCC80", label = "New layer", action = { keys = "ctrl+shift+n" } },
+  { key = 9, icon = "tabler-filled:square-plus", icon_color = "#FFCC80", label = "New layer", action = { keys = "ctrl+shift+n" } },
 ]
 
 [profiles.dial]

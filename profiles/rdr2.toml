@@ -17,12 +17,12 @@ effect = "static"
 [[profiles.pages]]
 name = "Red Dead Redemption 2"
 keys = [
-  { key = 0, icon = "tabler:map", icon_color = "#EF9A9A", label = "Map", action = { game_keys = "m" } },
+  { key = 0, icon = "tabler-filled:map", icon_color = "#EF9A9A", label = "Map", action = { game_keys = "m" } },
   { key = 1, icon = "tabler:backpack", icon_color = "#EF9A9A", label = "Satchel", action = { game_keys = "b" } },
   { key = 2, icon = "tabler:notebook", icon_color = "#EF9A9A", label = "Journal", action = { game_keys = "j" } },
-  { key = 3, icon = "tabler:user", icon_color = "#EF9A9A", label = "Player menu", action = { game_keys = "l" } },
+  { key = 3, icon = "tabler-filled:user", icon_color = "#EF9A9A", label = "Player menu", action = { game_keys = "l" } },
   { key = 4, icon = "tabler:speakerphone", icon_color = "#EF9A9A", label = "Whistle", action = { game_keys = "h" } },
   { key = 5, icon = "tabler:circle-dashed", icon_color = "#FFCC80", label = "Item wheel", action = { game_keys = "f4" } },
-  { key = 6, icon = "tabler:camera", icon_color = "#FFCC80", label = "Photo mode", action = { game_keys = "f6" } },
-  { key = 7, icon = "tabler:player-pause", icon_color = "#FFCC80", label = "Pause", action = { game_keys = "p" } },
+  { key = 6, icon = "tabler-filled:camera", icon_color = "#FFCC80", label = "Photo mode", action = { game_keys = "f6" } },
+  { key = 7, icon = "pause", icon_color = "#FFCC80", label = "Pause", action = { game_keys = "p" } },
 ]

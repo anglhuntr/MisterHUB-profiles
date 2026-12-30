@@ -3,7 +3,7 @@
 # PowerPoint presentations.
 [[profiles]]
 name = "PowerPoint"
-icon = "tabler:presentation"
+icon = "tabler-filled:presentation"
 base = "Base"
 apps = ["powerpnt"]
 
@@ -18,16 +18,16 @@ effect = "static"
 [[profiles.pages]]
 name = "Present"
 keys = [
-  { key = 0, icon = "tabler:player-play", icon_color = "#FF8A65", label = "From start", action = { keys = "f5" } },
-  { key = 1, icon = "tabler:player-skip-forward", icon_color = "#FF8A65", label = "From here", action = { keys = "shift+f5" } },
+  { key = 0, icon = "play", icon_color = "#FF8A65", label = "From start", action = { keys = "f5" } },
+  { key = 1, icon = "tabler-filled:player-skip-forward", icon_color = "#FF8A65", label = "From here", action = { keys = "shift+f5" } },
   { key = 2, icon = "tabler:device-desktop-analytics", icon_color = "#FF8A65", label = "Presenter", action = { keys = "alt+f5" } },
   { key = 3, icon = "tabler-filled:square", icon_color = "#FF8A65", label = "Black", action = { keys = "b" } },
   { key = 4, icon = "tabler:square", icon_color = "#FF8A65", label = "White", action = { keys = "w" } },
-  { key = 5, icon = "tabler:pointer", icon_color = "#FFD54F", label = "Laser", action = { keys = "ctrl+l" } },
-  { key = 6, icon = "tabler:pencil", icon_color = "#FFD54F", label = "Pen", action = { keys = "ctrl+p" } },
+  { key = 5, icon = "tabler-filled:pointer", icon_color = "#FFD54F", label = "Laser", action = { keys = "ctrl+l" } },
+  { key = 6, icon = "tabler-filled:pencil", icon_color = "#FFD54F", label = "Pen", action = { keys = "ctrl+p" } },
   { key = 7, icon = "tabler:eraser", icon_color = "#FFD54F", label = "Erase ink", action = { keys = "e" } },
-  { key = 8, icon = "tabler:square-plus", icon_color = "#FFD54F", label = "New slide", action = { keys = "ctrl+m" } },
-  { key = 9, icon = "tabler:player-stop", label = "End show", color = "#BF360C", text_color = "#FFFFFF", action = { keys = "esc" } },
+  { key = 8, icon = "tabler-filled:square-plus", icon_color = "#FFD54F", label = "New slide", action = { keys = "ctrl+m" } },
+  { key = 9, icon = "stop", label = "End show", color = "#BF360C", text_color = "#FFFFFF", action = { keys = "esc" } },
 ]
 
 [profiles.dial]

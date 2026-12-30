@@ -3,7 +3,7 @@
 # Source: Microsoft's Teams shortcut article and Zoom's hot keys article.
 [[profiles]]
 name = "Video calls"
-icon = "tabler:video"
+icon = "tabler-filled:video"
 apps = ["ms-teams", "Zoom"]
 
 [profiles.keypad]

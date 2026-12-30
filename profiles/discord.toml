@@ -4,7 +4,7 @@
 # your own in Discord's Keybinds settings and put them on keys as game hotkeys.
 [[profiles]]
 name = "Discord"
-icon = "tabler:message-chatbot"
+icon = "tabler-filled:message-chatbot"
 base = "Base"
 apps = ["discord"]
 stay_in_calls = true
@@ -20,7 +20,7 @@ effect = "static"
 [[profiles.pages]]
 name = "Voice"
 keys = [
-  { key = 0, icon = "tabler:microphone-off", icon_color = "#9FA8DA", label = "Mute", action = { app_keys = { app = "discord", keys = "ctrl+shift+m" } } },
+  { key = 0, icon = "mic-off", icon_color = "#9FA8DA", label = "Mute", action = { app_keys = { app = "discord", keys = "ctrl+shift+m" } } },
   { key = 1, icon = "tabler:headphones-off", icon_color = "#9FA8DA", label = "Deafen", action = { app_keys = { app = "discord", keys = "ctrl+shift+d" } } },
-  { key = 2, icon = "tabler:search", icon_color = "#9FA8DA", label = "Find", action = { keys = "ctrl+k" } },
+  { key = 2, icon = "search", icon_color = "#9FA8DA", label = "Find", action = { keys = "ctrl+k" } },
 ]

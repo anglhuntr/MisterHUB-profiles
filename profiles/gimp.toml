@@ -20,7 +20,7 @@ keys = [
   { key = 0, icon = "tabler:arrows-move", icon_color = "#D7CCC8", label = "Move", action = { keys = "m" } },
   { key = 1, icon = "tabler:marquee-2", icon_color = "#D7CCC8", label = "Rectangle", action = { keys = "r" } },
   { key = 2, icon = "tabler:lasso", icon_color = "#D7CCC8", label = "Free select", action = { keys = "f" } },
-  { key = 3, icon = "tabler:wand", icon_color = "#D7CCC8", label = "Fuzzy", action = { keys = "u" } },
+  { key = 3, icon = "tabler-filled:wand", icon_color = "#D7CCC8", label = "Fuzzy", action = { keys = "u" } },
   { key = 4, icon = "tabler:crop", icon_color = "#D7CCC8", label = "Crop", action = { keys = "shift+c" } },
   { key = 5, icon = "tabler:brush", icon_color = "#FFCC80", label = "Paint", action = { keys = "p" } },
   { key = 6, icon = "tabler:eraser", icon_color = "#FFCC80", label = "Eraser", action = { keys = "shift+e" } },

@@ -4,7 +4,7 @@
 # Grinding Gear Games allows one action per key press, which is all these do.
 [[profiles]]
 name = "Path of Exile"
-icon = "tabler:flame"
+icon = "tabler-filled:flame"
 base = "Base"
 apps = ["PathOfExileSteam", "PathOfExile"]
 
@@ -20,14 +20,14 @@ effect = "static"
 name = "Path of Exile"
 keys = [
   { key = 0, icon = "tabler:backpack", icon_color = "#FFAB91", label = "Inventory", action = { game_keys = "i" } },
-  { key = 1, icon = "tabler:affiliate", icon_color = "#FFAB91", label = "Passives", action = { game_keys = "p" } },
-  { key = 2, icon = "tabler:user", icon_color = "#FFAB91", label = "Character", action = { game_keys = "c" } },
-  { key = 3, icon = "tabler:sparkles", icon_color = "#FFAB91", label = "Skills", action = { game_keys = "g" } },
-  { key = 4, icon = "tabler:world", icon_color = "#FFAB91", label = "Atlas", action = { game_keys = "ctrl+u" } },
-  { key = 5, icon = "tabler:map", icon_color = "#FFD54F", label = "Map overlay", action = { game_keys = "tab" } },
+  { key = 1, icon = "tabler-filled:affiliate", icon_color = "#FFAB91", label = "Passives", action = { game_keys = "p" } },
+  { key = 2, icon = "tabler-filled:user", icon_color = "#FFAB91", label = "Character", action = { game_keys = "c" } },
+  { key = 3, icon = "tabler-filled:sparkles", icon_color = "#FFAB91", label = "Skills", action = { game_keys = "g" } },
+  { key = 4, icon = "tabler-filled:world", icon_color = "#FFAB91", label = "Atlas", action = { game_keys = "ctrl+u" } },
+  { key = 5, icon = "tabler-filled:map", icon_color = "#FFD54F", label = "Map overlay", action = { game_keys = "tab" } },
   { key = 6, icon = "tabler:switch-horizontal", icon_color = "#FFD54F", label = "Swap weapon", action = { game_keys = "x" } },
-  { key = 7, icon = "tabler:users", icon_color = "#FFD54F", label = "Social", action = { game_keys = "j" } },
-  { key = 8, icon = "tabler:settings", icon_color = "#FFD54F", label = "Options", action = { game_keys = "o" } },
-  { key = 9, icon = "tabler:camera", icon_color = "#FFD54F", label = "Screenshot", action = { game_keys = "f8" } },
+  { key = 7, icon = "people", icon_color = "#FFD54F", label = "Social", action = { game_keys = "j" } },
+  { key = 8, icon = "settings", icon_color = "#FFD54F", label = "Options", action = { game_keys = "o" } },
+  { key = 9, icon = "tabler-filled:camera", icon_color = "#FFD54F", label = "Screenshot", action = { game_keys = "f8" } },
   { key = 10, icon = "tabler:chart-bar", icon_color = "#B0BEC5", label = "Stats", action = { game_keys = "f1" } },
 ]

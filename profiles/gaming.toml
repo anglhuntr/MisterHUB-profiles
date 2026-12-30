@@ -3,7 +3,7 @@
 # Source: Microsoft's Xbox Game Bar keyboard shortcuts.
 [[profiles]]
 name = "Gaming"
-icon = "tabler:device-gamepad-2"
+icon = "tabler-filled:device-gamepad-2"
 
 [profiles.keypad]
 key_color = "#1B1B22"

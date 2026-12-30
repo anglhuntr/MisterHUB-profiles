@@ -18,12 +18,12 @@ effect = "static"
 [[profiles.pages]]
 name = "Read"
 keys = [
-  { key = 0, icon = "tabler:search", icon_color = "#EF9A9A", label = "Find", action = { keys = "ctrl+f" } },
-  { key = 1, icon = "tabler:arrow-down", icon_color = "#EF9A9A", label = "Next find", action = { keys = "f3" } },
-  { key = 2, icon = "tabler:file-arrow-right", icon_color = "#EF9A9A", label = "Go to page", action = { keys = "ctrl+shift+n" } },
+  { key = 0, icon = "search", icon_color = "#EF9A9A", label = "Find", action = { keys = "ctrl+f" } },
+  { key = 1, icon = "down", icon_color = "#EF9A9A", label = "Next find", action = { keys = "f3" } },
+  { key = 2, icon = "tabler-filled:file-arrow-right", icon_color = "#EF9A9A", label = "Go to page", action = { keys = "ctrl+shift+n" } },
   { key = 3, icon = "tabler:arrow-bar-to-up", icon_color = "#EF9A9A", label = "First", action = { keys = "home" } },
   { key = 4, icon = "tabler:arrow-bar-to-down", icon_color = "#EF9A9A", label = "Last", action = { keys = "end" } },
-  { key = 5, icon = "tabler:highlight", icon_color = "#FFE082", label = "Highlight", action = { keys = "u" } },
+  { key = 5, icon = "tabler-filled:highlight", icon_color = "#FFE082", label = "Highlight", action = { keys = "u" } },
   { key = 6, icon = "tabler:message-plus", icon_color = "#FFE082", label = "Comment", action = { keys = "s" } },
 ]
 

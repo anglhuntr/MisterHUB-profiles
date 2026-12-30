@@ -2,7 +2,7 @@
 # Source: Windows' standard keyboard shortcuts.
 [[profiles]]
 name = "Desktop"
-icon = "tabler:device-desktop"
+icon = "tabler-filled:device-desktop"
 
 [profiles.keypad]
 key_color = "#1B1B22"
@@ -69,7 +69,7 @@ action = { keys = "win+e" }
 
 [[profiles.pages.keys]]
 key = 9
-icon = "tabler:dots"
+icon = "tabler-filled:dots"
 label = "More"
 action = { page = "next" }
 
@@ -111,28 +111,28 @@ name = "Windows"
 
 [[profiles.pages.keys]]
 key = 0
-icon = "tabler:layout-sidebar"
+icon = "tabler-filled:layout-sidebar"
 icon_color = "#CE93D8"
 label = "Snap left"
 action = { keys = "win+left" }
 
 [[profiles.pages.keys]]
 key = 1
-icon = "tabler:maximize"
+icon = "fullscreen"
 icon_color = "#CE93D8"
 label = "Maximize"
 action = { keys = "win+up" }
 
 [[profiles.pages.keys]]
 key = 2
-icon = "tabler:layout-sidebar-right"
+icon = "tabler-filled:layout-sidebar-right"
 icon_color = "#CE93D8"
 label = "Snap right"
 action = { keys = "win+right" }
 
 [[profiles.pages.keys]]
 key = 3
-icon = "tabler:device-desktop"
+icon = "tabler-filled:device-desktop"
 icon_color = "#CE93D8"
 label = "Other screen"
 action = { keys = "win+shift+right" }
@@ -164,7 +164,7 @@ action = { keys = "win+ctrl+right" }
 
 [[profiles.pages.keys]]
 key = 8
-icon = "tabler:x"
+icon = "tabler-filled:x"
 label = "Close desktop"
 action = { keys = "win+ctrl+f4" }
 
@@ -176,13 +176,13 @@ action = { page = 1 }
 
 [[profiles.pages.keys]]
 key = 10
-icon = "tabler:clipboard-list"
+icon = "tabler-filled:clipboard-list"
 label = "Clipboard"
 action = { keys = "win+v" }
 
 [[profiles.pages.keys]]
 key = 11
-icon = "tabler:mood-smile"
+icon = "tabler-filled:mood-smile"
 label = "Emoji"
 action = { keys = "win+." }
 

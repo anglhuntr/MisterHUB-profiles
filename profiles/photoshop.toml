@@ -42,7 +42,7 @@ action = { keys = "l" }
 
 [[profiles.pages.keys]]
 key = 3
-icon = "tabler:wand"
+icon = "tabler-filled:wand"
 icon_color = "#4FC3F7"
 label = "Quick select"
 action = { keys = "w" }
@@ -56,7 +56,7 @@ action = { keys = "c" }
 
 [[profiles.pages.keys]]
 key = 5
-icon = "tabler:transform"
+icon = "tabler-filled:transform"
 label = "Transform"
 color = "#4FC3F7"
 text_color = "#0F1A2A"
@@ -71,7 +71,7 @@ action = { keys = "ctrl+d" }
 
 [[profiles.pages.keys]]
 key = 7
-icon = "tabler:copy-plus"
+icon = "tabler-filled:copy-plus"
 icon_color = "#FFD54F"
 label = "Copy layer"
 action = { keys = "ctrl+j" }
@@ -85,7 +85,7 @@ action = { keys = "x" }
 
 [[profiles.pages.keys]]
 key = 9
-icon = "tabler:dots"
+icon = "tabler-filled:dots"
 icon_color = "#FFD54F"
 label = "More"
 action = { page = "next" }
@@ -137,14 +137,14 @@ action = { keys = "s" }
 
 [[profiles.pages.keys]]
 key = 6
-icon = "tabler:square-plus"
+icon = "tabler-filled:square-plus"
 icon_color = "#FFD54F"
 label = "New layer"
 action = { keys = "ctrl+shift+n" }
 
 [[profiles.pages.keys]]
 key = 7
-icon = "tabler:stack-2"
+icon = "tabler-filled:stack-2"
 icon_color = "#FFD54F"
 label = "Merge"
 action = { keys = "ctrl+e" }
@@ -158,7 +158,7 @@ action = { keys = "d" }
 
 [[profiles.pages.keys]]
 key = 9
-icon = "tabler:arrow-back-up"
+icon = "undo"
 icon_color = "#FFD54F"
 label = "Back"
 action = { page = 1 }

@@ -3,7 +3,7 @@
 # which is any call in Chrome, not only Meet. Source: Google Meet Help, "Keyboard shortcuts".
 [[profiles]]
 name = "Meet"
-icon = "tabler:video"
+icon = "tabler-filled:video"
 base = "Base"
 apps = ["chrome: Meet"]
 stay_in_calls = true
@@ -19,9 +19,9 @@ effect = "static"
 [[profiles.pages]]
 name = "Meeting"
 keys = [
-  { key = 0, icon = "tabler:microphone-off", icon_color = "#81C784", label = "Mute", action = { app_keys = { app = "chrome: Meet", keys = "ctrl+d" } } },
+  { key = 0, icon = "mic-off", icon_color = "#81C784", label = "Mute", action = { app_keys = { app = "chrome: Meet", keys = "ctrl+d" } } },
   { key = 1, icon = "tabler:video-off", icon_color = "#81C784", label = "Camera", action = { app_keys = { app = "chrome: Meet", keys = "ctrl+e" } } },
   { key = 2, icon = "tabler:hand-stop", icon_color = "#FFD54F", label = "Hand", action = { app_keys = { app = "chrome: Meet", keys = "ctrl+alt+h" } } },
-  { key = 3, icon = "tabler:message", icon_color = "#81C784", label = "Chat", action = { app_keys = { app = "chrome: Meet", keys = "ctrl+alt+c" } } },
-  { key = 4, icon = "tabler:users", icon_color = "#81C784", label = "People", action = { app_keys = { app = "chrome: Meet", keys = "ctrl+alt+p" } } },
+  { key = 3, icon = "tabler-filled:message", icon_color = "#81C784", label = "Chat", action = { app_keys = { app = "chrome: Meet", keys = "ctrl+alt+c" } } },
+  { key = 4, icon = "people", icon_color = "#81C784", label = "People", action = { app_keys = { app = "chrome: Meet", keys = "ctrl+alt+p" } } },
 ]

@@ -19,7 +19,7 @@ name = "Play"
 
 [[profiles.pages.keys]]
 key = 0
-icon = "tabler:map"
+icon = "tabler-filled:map"
 label = "Map"
 color = "#FFA726"
 text_color = "#1C1710"
@@ -27,7 +27,7 @@ action = { game_keys = "tab" }
 
 [[profiles.pages.keys]]
 key = 1
-icon = "tabler:flask"
+icon = "tabler-filled:flask"
 icon_color = "#FFA726"
 label = "Research"
 action = { game_keys = "t" }
@@ -48,7 +48,7 @@ action = { game_keys = "l" }
 
 [[profiles.pages.keys]]
 key = 4
-icon = "tabler:template"
+icon = "tabler-filled:template"
 icon_color = "#FFA726"
 label = "Blueprints"
 action = { game_keys = "b" }
@@ -83,7 +83,7 @@ action = { game_keys = "e" }
 
 [[profiles.pages.keys]]
 key = 9
-icon = "tabler:dots"
+icon = "tabler-filled:dots"
 icon_color = "#8BC34A"
 label = "More"
 action = { page = "next" }
@@ -93,7 +93,7 @@ name = "Build"
 
 [[profiles.pages.keys]]
 key = 0
-icon = "tabler:file-plus"
+icon = "tabler-filled:file-plus"
 icon_color = "#FFA726"
 label = "Blueprint"
 action = { game_keys = "alt+b" }
@@ -107,7 +107,7 @@ action = { game_keys = "alt+d" }
 
 [[profiles.pages.keys]]
 key = 2
-icon = "tabler:arrow-big-up-lines"
+icon = "tabler-filled:arrow-big-up-lines"
 icon_color = "#FFA726"
 label = "Upgrade"
 action = { game_keys = "alt+u" }
@@ -142,7 +142,7 @@ action = { game_keys = "alt+t" }
 
 [[profiles.pages.keys]]
 key = 7
-icon = "tabler:bolt"
+icon = "tabler-filled:bolt"
 icon_color = "#8BC34A"
 label = "Discharge"
 action = { game_keys = "alt+y" }

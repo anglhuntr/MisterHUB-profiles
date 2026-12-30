@@ -19,12 +19,12 @@ effect = "static"
 [[profiles.pages]]
 name = "Honkai: Star Rail"
 keys = [
-  { key = 0, icon = "tabler:menu-2", icon_color = "#B39DDB", label = "Menu", action = { game_keys = "esc" } },
-  { key = 1, icon = "tabler:map", icon_color = "#B39DDB", label = "Map", action = { game_keys = "m" } },
+  { key = 0, icon = "tabler-filled:menu-2", icon_color = "#B39DDB", label = "Menu", action = { game_keys = "esc" } },
+  { key = 1, icon = "tabler-filled:map", icon_color = "#B39DDB", label = "Map", action = { game_keys = "m" } },
   { key = 2, icon = "tabler:backpack", icon_color = "#B39DDB", label = "Inventory", action = { game_keys = "b" } },
-  { key = 3, icon = "tabler:users", icon_color = "#B39DDB", label = "Characters", action = { game_keys = "c" } },
-  { key = 4, icon = "tabler:list-check", icon_color = "#B39DDB", label = "Missions", action = { game_keys = "j" } },
-  { key = 5, icon = "tabler:apps", icon_color = "#FFD54F", label = "Shortcuts", action = { game_keys = "tab" } },
-  { key = 6, icon = "tabler:robot", icon_color = "#FFD54F", label = "Auto battle", action = { game_keys = "v" } },
-  { key = 7, icon = "tabler:help", icon_color = "#FFD54F", label = "Tutorial", action = { game_keys = "g" } },
+  { key = 3, icon = "people", icon_color = "#B39DDB", label = "Characters", action = { game_keys = "c" } },
+  { key = 4, icon = "tabler-filled:list-check", icon_color = "#B39DDB", label = "Missions", action = { game_keys = "j" } },
+  { key = 5, icon = "tabler-filled:apps", icon_color = "#FFD54F", label = "Shortcuts", action = { game_keys = "tab" } },
+  { key = 6, icon = "robot", icon_color = "#FFD54F", label = "Auto battle", action = { game_keys = "v" } },
+  { key = 7, icon = "tabler-filled:help", icon_color = "#FFD54F", label = "Tutorial", action = { game_keys = "g" } },
 ]
