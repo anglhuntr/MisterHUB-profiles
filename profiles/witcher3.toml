@@ -1,4 +1,5 @@
-# The Witcher 3: Wild Hunt. Source: gosunoob.com and Witcher 3 Wiki (Fextralife).
+# The Witcher 3: Wild Hunt. Sources: CD Projekt Red's PC manual, gosunoob.com and Witcher 3
+# Wiki (Fextralife).
 # Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
 [[profiles]]
 name = "The Witcher 3"
@@ -23,4 +24,8 @@ keys = [
   { key = 3, icon = "tabler:horse", icon_color = "#EF9A9A", label = "Call horse", action = { game_keys = "x" } },
   { key = 4, icon = "save", icon_color = "#EF9A9A", label = "Quick save", action = { game_keys = "f5" } },
   { key = 5, icon = "tabler-filled:menu-2", icon_color = "#FFD54F", label = "Menu", action = { game_keys = "backspace" } },
+  { key = 6, icon = "tabler-filled:user", icon_color = "#FFD54F", label = "Character", action = { game_keys = "k" } },
+  { key = 7, icon = "tabler-filled:book", icon_color = "#FFD54F", label = "Glossary", action = { game_keys = "g" } },
+  { key = 8, icon = "tabler:paw", icon_color = "#FFD54F", label = "Bestiary", action = { game_keys = "b" } },
+  { key = 9, icon = "tabler:bottle", icon_color = "#FFD54F", label = "Use slot 1", action = { game_keys = "r" } },
 ]

@@ -24,4 +24,9 @@ keys = [
   { key = 2, icon = "tabler:hand-stop", icon_color = "#FFD54F", label = "Hand", action = { app_keys = { app = "chrome: Meet", keys = "ctrl+alt+h" } } },
   { key = 3, icon = "tabler-filled:message", icon_color = "#81C784", label = "Chat", action = { app_keys = { app = "chrome: Meet", keys = "ctrl+alt+c" } } },
   { key = 4, icon = "people", icon_color = "#81C784", label = "People", action = { app_keys = { app = "chrome: Meet", keys = "ctrl+alt+p" } } },
+  { key = 5, icon = "tabler:screen-share", icon_color = "#FFD54F", label = "Present", action = { app_keys = { app = "chrome: Meet", keys = "ctrl+alt+t" } } },
+  { key = 6, icon = "tabler-filled:badge-cc", icon_color = "#FFD54F", label = "Captions", action = { app_keys = { app = "chrome: Meet", keys = "c" } } },
+  { key = 7, icon = "tabler-filled:layout-grid", icon_color = "#FFD54F", label = "More tiles", action = { app_keys = { app = "chrome: Meet", keys = "ctrl+alt+k" } } },
+  { key = 8, icon = "tabler-filled:layout-2", icon_color = "#FFD54F", label = "Fewer tiles", action = { app_keys = { app = "chrome: Meet", keys = "ctrl+alt+j" } } },
+  { key = 9, icon = "tabler-filled:picture-in-picture", icon_color = "#FFD54F", label = "My video", action = { app_keys = { app = "chrome: Meet", keys = "ctrl+alt+m" } } },
 ]

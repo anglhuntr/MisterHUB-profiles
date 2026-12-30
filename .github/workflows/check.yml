@@ -1,0 +1,59 @@
+name: Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  profiles:
+    name: Profiles
+    runs-on: windows-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Checksums are up to date
+        shell: powershell
+        run: |
+          .\tools\update-index.ps1
+          git diff --exit-code
+          if ($LASTEXITCODE) { throw 'Run "powershell -File tools\update-index.ps1" and commit index.json.' }
+
+      # The released version, as that's what people have.
+      - name: Get MisterHUB
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag=$(gh release view --repo anglhuntr/MisterHUB --json tagName --jq .tagName)
+          echo "MisterHUB $tag"
+          git clone -q --depth 1 --branch "$tag" https://github.com/anglhuntr/MisterHUB app
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+
+      - name: Icons, keys and index
+        run: node tools/check.mjs app
+
+      - uses: dtolnay/rust-toolchain@e3de266d830a87de7ef0d2a8fd0427848d6e58f1 # stable, 2026-12-17
+        with:
+          toolchain: stable
+
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
+        with:
+          workspaces: app
+
+      - name: MisterHUB reads every profile, and none is dangerous
+        shell: bash
+        working-directory: app
+        env:
+          MISTERHUB_GALLERY: ${{ github.workspace }}\
+        run: |
+          cargo test --locked -p misterhubd a_gallery_folder_checks_out -- --ignored --nocapture | tee out.txt
+          grep -q "profiles check out" out.txt

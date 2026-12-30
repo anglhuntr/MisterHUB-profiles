@@ -46,6 +46,14 @@ profile with the app yet. If you try one, open an issue to say how it went.
    $env:MISTERHUB_GALLERY = 'C:\path\to\MisterHUB-profiles\'; cargo test -p misterhubd a_gallery_folder_checks_out -- --ignored
    ```
 
+   and check its icons and keys, with Node:
+
+   ```powershell
+   node tools\check.mjs C:\path\to\MisterHUB
+   ```
+
+GitHub runs all of these on every pull request.
+
 ## Games
 
 Game profiles use game hotkeys (`game_keys`): each presses one key by its place on the keyboard

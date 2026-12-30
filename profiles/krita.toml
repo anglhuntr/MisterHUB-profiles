@@ -1,5 +1,5 @@
 # Krita: painting, with the dial rotating the canvas. Source: docs.krita.org, Navigation and
-# Edit menu pages.
+# Edit menu pages, and the shortcuts in Krita's own source (krita.action, kritamenu.action).
 [[profiles]]
 name = "Krita"
 icon = "tabler-filled:palette"
@@ -23,6 +23,10 @@ keys = [
   { key = 3, icon = "search", icon_color = "#90CAF9", label = "Actions", action = { keys = "ctrl+enter" } },
   { key = 4, icon = "undo", icon_color = "#FFCC80", label = "Undo", action = { keys = "ctrl+z" } },
   { key = 5, icon = "redo", icon_color = "#FFCC80", label = "Redo", action = { keys = "ctrl+shift+z" } },
+  { key = 6, icon = "tabler:switch-horizontal", icon_color = "#A5D6A7", label = "Swap colors", action = { keys = "x" } },
+  { key = 7, icon = "tabler-filled:square-plus", icon_color = "#A5D6A7", label = "New layer", action = { keys = "insert" } },
+  { key = 8, icon = "tabler:maximize", icon_color = "#A5D6A7", label = "Canvas only", action = { keys = "tab" } },
+  { key = 9, icon = "tabler:deselect", icon_color = "#A5D6A7", label = "Deselect", action = { keys = "ctrl+shift+a" } },
 ]
 
 [profiles.dial]

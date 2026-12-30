@@ -1,4 +1,4 @@
-# Stardew Valley. Source: Prima Games via a search summary.
+# Stardew Valley. Source: the Stardew Valley Wiki, Controls.
 # Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
 [[profiles]]
 name = "Stardew Valley"
@@ -22,4 +22,8 @@ keys = [
   { key = 2, icon = "tabler-filled:message", icon_color = "#AED581", label = "Chat", action = { game_keys = "t" } },
   { key = 3, icon = "tabler-filled:mood-happy", icon_color = "#AED581", label = "Emotes", action = { game_keys = "y" } },
   { key = 4, icon = "tabler-filled:menu-2", icon_color = "#AED581", label = "Menu", action = { game_keys = "esc" } },
+  { key = 5, icon = "tabler-filled:tool", icon_color = "#FFE082", label = "Use tool", action = { game_keys = "c" } },
+  { key = 6, icon = "tabler:hand-finger", icon_color = "#FFE082", label = "Action", action = { game_keys = "x" } },
+  { key = 7, icon = "tabler:switch-horizontal", icon_color = "#FFE082", label = "Toolbar", action = { game_keys = "tab" } },
+  { key = 8, icon = "tabler-filled:camera", icon_color = "#FFE082", label = "Screenshot", action = { game_keys = "f4" } },
 ]
