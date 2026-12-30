@@ -7,6 +7,16 @@ gallery…** or **Add → Games from the gallery…**.
 From MisterHUB 0.3.5 on, a profile you add takes the key style (soft gradient, solid, glow or
 classic) of the profile you have open, so it matches the rest of your hub.
 
+| Photoshop | Premiere Pro |
+|:---:|:---:|
+| <img src="screenshots/photoshop.png" alt="The Photoshop profile on the hub: select and transform tools on the keys, brush size, hardness and undo on the knobs"> | <img src="screenshots/premiere-pro.png" alt="The Premiere Pro profile on the hub: marking, cutting and exporting on the keys, zoom on a knob"> |
+| **Factorio** | **Minecraft Java** |
+| <img src="screenshots/factorio.png" alt="The Factorio profile on the hub: map, research, trains and blueprints on the keys, CPU load on the dial"> | <img src="screenshots/minecraft-java.png" alt="The Minecraft Java profile on the hub: inventory, chat, perspective and screenshots on the keys"> |
+
+The gallery in MisterHUB's Settings:
+
+<img src="screenshots/gallery.png" alt="The profile gallery in Settings, showing games by kind, each with what its keys do">
+
 Each profile is one file in `profiles/`. It only presses keys, controls media and shows readings
 on the hub. Before a profile is added, Settings lists anything it would do beyond that (programs it
 starts, text it types), and marks anything risky in red.
@@ -51,7 +61,7 @@ from a program that runs as administrator too.
 If a profile could hurt someone who adds it, please report it privately, as
 [SECURITY.md](SECURITY.md) explains, not in an issue.
 
-## Licence
+## License
 
 MIT; see [LICENSE](LICENSE). App and game names are their owners' trademarks and are used only to
 say which app a profile is for.
