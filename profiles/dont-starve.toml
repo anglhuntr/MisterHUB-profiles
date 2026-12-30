@@ -21,6 +21,12 @@ keys = [
   { key = 1, icon = "tabler:sword", icon_color = "#BCAAA4", label = "Attack", action = { game_keys = "f" } },
   { key = 2, icon = "tabler:hand-finger", icon_color = "#BCAAA4", label = "Action", action = { game_keys = "space" } },
   { key = 3, icon = "pause", icon_color = "#BCAAA4", label = "Pause", action = { game_keys = "esc" } },
+  { key = 4, icon = "tabler-filled:square-rounded-number-1", icon_color = "#FFCC80", label = "Slot 1", action = { game_keys = "1" } },
+  { key = 5, icon = "tabler-filled:square-rounded-number-2", icon_color = "#FFCC80", label = "Slot 2", action = { game_keys = "2" } },
+  { key = 6, icon = "tabler-filled:square-rounded-number-3", icon_color = "#FFCC80", label = "Slot 3", action = { game_keys = "3" } },
+  { key = 7, icon = "tabler-filled:square-rounded-number-4", icon_color = "#FFCC80", label = "Slot 4", action = { game_keys = "4" } },
+  { key = 8, icon = "tabler-filled:square-rounded-number-5", icon_color = "#FFCC80", label = "Slot 5", action = { game_keys = "5" } },
+  { key = 9, icon = "tabler-filled:square-rounded-number-6", icon_color = "#FFCC80", label = "Slot 6", action = { game_keys = "6" } },
 ]
 
 [profiles.dial]

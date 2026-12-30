@@ -1,5 +1,5 @@
-# Blender. Sources: Blender manual (Menu Search) and the 2.81 Default Keymap page; Blender's
-# current manual blocks automatic reading, so only these keys are in.
+# Blender. Source: the default keymap in Blender's own source (blender_default.py). A key acts
+# on the part of the window the mouse is over, as Blender's shortcuts do.
 [[profiles]]
 name = "Blender"
 icon = "tabler-filled:box"
@@ -20,6 +20,13 @@ keys = [
   { key = 0, icon = "search", icon_color = "#FFB74D", label = "Search", action = { keys = "f3" } },
   { key = 1, icon = "tabler-filled:camera", icon_color = "#FFB74D", label = "Render", action = { keys = "f12" } },
   { key = 2, icon = "tabler-filled:app-window", icon_color = "#FFB74D", label = "Render view", action = { keys = "f11" } },
+  { key = 3, icon = "save", icon_color = "#FFE082", label = "Save", action = { keys = "ctrl+s" } },
+  { key = 4, icon = "tabler-filled:square-plus", icon_color = "#FFE082", label = "Add", action = { keys = "shift+a" } },
+  { key = 5, icon = "tabler-filled:transform", icon_color = "#FFE082", label = "Edit mode", action = { keys = "tab" } },
+  { key = 6, icon = "tabler-filled:copy", icon_color = "#FFE082", label = "Duplicate", action = { keys = "shift+d" } },
+  { key = 7, icon = "tabler-filled:keyframe", icon_color = "#FFE082", label = "Keyframe", action = { keys = "i" } },
+  { key = 8, icon = "tabler:cube", icon_color = "#FFE082", label = "X-ray", action = { keys = "alt+z" } },
+  { key = 9, icon = "tabler:maximize", icon_color = "#FFE082", label = "Maximize", action = { keys = "ctrl+space" } },
 ]
 
 [profiles.dial]

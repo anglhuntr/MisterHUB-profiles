@@ -1,7 +1,8 @@
 # Discord. Stays on the hub while you're in a voice channel, and mute and deafen reach Discord
-# from any app. Source: Discord's keyboard shortcut list (read through quotes of it; Discord's
-# site blocks automatic reading). For keys that work in games without switching windows, set
-# your own in Discord's Keybinds settings and put them on keys as game hotkeys.
+# from any app. Source: Discord's keyboard shortcut list, read through quotes of it (Discord's
+# site blocks automatic reading): every key here is in both Hongkiat's and Tutorial Tactic's
+# lists. For keys that work in games without switching windows, set your own in Discord's
+# Keybinds settings and put them on keys as game hotkeys.
 [[profiles]]
 name = "Discord"
 icon = "tabler-filled:message-chatbot"
@@ -23,4 +24,11 @@ keys = [
   { key = 0, icon = "mic-off", icon_color = "#9FA8DA", label = "Mute", action = { app_keys = { app = "discord", keys = "ctrl+shift+m" } } },
   { key = 1, icon = "tabler:headphones-off", icon_color = "#9FA8DA", label = "Deafen", action = { app_keys = { app = "discord", keys = "ctrl+shift+d" } } },
   { key = 2, icon = "search", icon_color = "#9FA8DA", label = "Find", action = { keys = "ctrl+k" } },
+  { key = 3, icon = "tabler:message-2-down", icon_color = "#FFD54F", label = "Next unread", action = { keys = "alt+shift+down" } },
+  { key = 4, icon = "tabler:at", icon_color = "#FFD54F", label = "Mentions", action = { keys = "ctrl+i" } },
+  { key = 5, icon = "tabler-filled:pin", icon_color = "#FFD54F", label = "Pins", action = { keys = "ctrl+p" } },
+  { key = 6, icon = "tabler-filled:mood-happy", icon_color = "#FFD54F", label = "Emoji", action = { keys = "ctrl+e" } },
+  { key = 7, icon = "upload", icon_color = "#FFD54F", label = "Upload", action = { keys = "ctrl+shift+u" } },
+  { key = 8, icon = "people", icon_color = "#FFD54F", label = "Members", action = { keys = "ctrl+u" } },
+  { key = 9, icon = "tabler-filled:keyboard", icon_color = "#FFD54F", label = "Shortcuts", action = { keys = "ctrl+/" } },
 ]

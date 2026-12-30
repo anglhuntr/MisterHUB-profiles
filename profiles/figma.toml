@@ -21,6 +21,11 @@ keys = [
   { key = 2, icon = "tabler:layout-off", icon_color = "#CE93D8", label = "Remove layout", action = { keys = "alt+shift+a" } },
   { key = 3, icon = "tabler-filled:components", icon_color = "#CE93D8", label = "Main", action = { keys = "ctrl+alt+shift+k" } },
   { key = 4, icon = "tabler-filled:keyboard", icon_color = "#CE93D8", label = "Shortcuts", action = { keys = "ctrl+shift+?" } },
+  { key = 5, icon = "tabler:frame", icon_color = "#80DEEA", label = "Frame", action = { keys = "f" } },
+  { key = 6, icon = "tabler:typography", icon_color = "#80DEEA", label = "Text", action = { keys = "t" } },
+  { key = 7, icon = "tabler-filled:message", icon_color = "#80DEEA", label = "Comment", action = { keys = "c" } },
+  { key = 8, icon = "tabler:zoom-scan", icon_color = "#80DEEA", label = "Zoom to fit", action = { keys = "shift+1" } },
+  { key = 9, icon = "eye-off", icon_color = "#80DEEA", label = "Hide UI", action = { keys = 'ctrl+\' } },
 ]
 
 [profiles.knobs.right]
