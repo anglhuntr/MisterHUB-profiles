@@ -1,0 +1,202 @@
+{
+  "version": 1,
+  "plugins": [
+    {
+      "uuid": "com.pedrofuentes.ical",
+      "name": "iCal",
+      "author": "Pedro Fuentes",
+      "about": "Your next meeting and the time left in this one, from any calendar with an iCal address.",
+      "group": "Clock and calendar",
+      "icon": "calendar",
+      "version": "2.4.5.0",
+      "license": "MIT",
+      "page": "https://github.com/pedrofuentes/stream-deck-ical",
+      "url": "https://github.com/pedrofuentes/stream-deck-ical/releases/download/v2.4.5/com.pedrofuentes.ical.streamDeckPlugin",
+      "size": 429600,
+      "sha256": "c040a20456ba62a1ccdbcd7e69d49143b71c9427c35a04a4f16435b5644dc741",
+      "os": [
+        "windows"
+      ],
+      "node": true
+    },
+    {
+      "uuid": "fail.marc.onairclock",
+      "name": "On Air Clock",
+      "author": "Marc Herrmann",
+      "about": "A studio clock with a ring of seconds, and a countdown for going on air.",
+      "group": "Clock and calendar",
+      "icon": "clock",
+      "version": "2.0.0.0",
+      "license": "MIT",
+      "page": "https://github.com/wortkrieg/streamdeck-onairclock",
+      "url": "https://github.com/wortkrieg/streamdeck-onairclock/releases/download/v2.0.0/fail.marc.onairclock.streamDeckPlugin",
+      "size": 129316,
+      "sha256": "8790bfc8ffbef69a86e1d4cd843ebf2c3315664939fe632da895a49bb4583f01",
+      "os": [
+        "windows"
+      ],
+      "node": true
+    },
+    {
+      "uuid": "com.gallowaylabs.tomato",
+      "name": "Tomato Timer",
+      "author": "Galloway Labs",
+      "about": "A Pomodoro timer: work, short breaks and long ones. Hold the key to skip ahead.",
+      "group": "Clock and calendar",
+      "icon": "stopwatch",
+      "version": "0.6.0",
+      "license": "MIT",
+      "page": "https://github.com/gallowaylabs/streamdeck-tomato-timer",
+      "url": "https://github.com/gallowaylabs/streamdeck-tomato-timer/releases/download/v0.6.0/com.gallowaylabs.tomato.streamDeckPlugin",
+      "size": 1070315,
+      "sha256": "f919263d54082252975ddb895f2ff03819355c65079c34eceed4e1cead28e465",
+      "os": [
+        "windows"
+      ]
+    },
+    {
+      "uuid": "com.genericmale.sonos",
+      "name": "Sonos",
+      "author": "GenericMale",
+      "about": "Play, skip, volume, sources and favorites for Sonos speakers on your network.",
+      "group": "Music and sound",
+      "icon": "speaker",
+      "version": "1.0.0",
+      "license": "MIT",
+      "page": "https://github.com/GenericMale/streamdeck-sonos",
+      "url": "https://github.com/GenericMale/streamdeck-sonos/releases/download/1.0.0/com.genericmale.sonos.streamDeckPlugin",
+      "size": 307258,
+      "sha256": "fbbe64719aa8042514d70435d395146de0d158892cc9d49799a64db171dc6c1b",
+      "os": [
+        "windows"
+      ],
+      "needs": "Sonos"
+    },
+    {
+      "uuid": "fun.shiro.ytmd",
+      "name": "YouTube Music Desktop Connector",
+      "author": "XeroxDev",
+      "about": "Play, skip, volume, likes and the song’s name for the YouTube Music desktop app.",
+      "group": "Music and sound",
+      "icon": "music",
+      "version": "2.3.0.0",
+      "license": "MIT",
+      "page": "https://github.com/XeroxDev/YTMD-StreamDeck",
+      "url": "https://github.com/XeroxDev/YTMD-StreamDeck/releases/download/v2.3.0/fun.shiro.ytmd.streamDeckPlugin",
+      "size": 187371,
+      "sha256": "84f6095a2919fd28b2b2add994dd0d51e5ed68a6493fb3fa62253aafdbc26e24",
+      "os": [
+        "windows"
+      ],
+      "needs": "YTMDesktop"
+    },
+    {
+      "uuid": "dev.theca11.multiobs",
+      "name": "Multi OBS Controller",
+      "author": "the_ca11",
+      "about": "Scenes, sources, recording and more for two OBS at once, on this PC or others.",
+      "group": "Streaming",
+      "icon": "video",
+      "version": "0.8.2",
+      "license": "MIT",
+      "page": "https://github.com/theca11/multi-obs-controller",
+      "url": "https://github.com/theca11/multi-obs-controller/releases/download/v0.8.2/Multi-OBS-Controller-Plugin-v0.8.2.streamDeckPlugin",
+      "size": 306617,
+      "sha256": "2a182fe3900f77714afc7be23a91597a6607d8ac88ac56d8e55953cabfb39e74",
+      "os": [
+        "windows"
+      ],
+      "needs": "OBS Studio"
+    },
+    {
+      "uuid": "de.shells.osc",
+      "name": "Send OSC Command",
+      "author": "shells",
+      "about": "Sends OSC messages to mixers, lights and show software, and shows what they answer.",
+      "group": "Streaming",
+      "icon": "mixer",
+      "version": "3.2.1.0",
+      "license": "MIT",
+      "page": "https://github.com/shells-dw/StreamDeck-OSC",
+      "url": "https://github.com/shells-dw/StreamDeck-OSC/releases/download/v3.2.1/de.shells.osc.streamDeckPlugin",
+      "size": 153520,
+      "sha256": "8c0fb1616e57cb1f2dc1fff2a4ad5d98c63db9d45614036753166e5d8982a2a7",
+      "os": [
+        "windows"
+      ],
+      "node": true
+    },
+    {
+      "uuid": "com.moeilijk.hwinfo",
+      "name": "HWiNFO",
+      "author": "moeilijk",
+      "about": "Temperatures, fans, loads and other HWiNFO readings, with graphs.",
+      "group": "This computer",
+      "icon": "monitor",
+      "version": "4.0.0.0",
+      "license": "GPL-3.0",
+      "page": "https://github.com/moeilijk/hwinfo-streamdeck",
+      "url": "https://github.com/moeilijk/hwinfo-streamdeck/releases/download/v4.0.0/com.moeilijk.hwinfo-4.0.0.streamDeckPlugin",
+      "size": 23140756,
+      "sha256": "e90bb21ebebe20e29a6367957bed0665d67237946c0781494b3d22eba502d737",
+      "os": [
+        "windows"
+      ],
+      "needs": "HWiNFO"
+    },
+    {
+      "uuid": "com.darkdragon14.elgato-docker",
+      "name": "Docker",
+      "author": "Darkdragon14",
+      "about": "Starts, stops and watches Docker containers and Compose stacks.",
+      "group": "Developer tools",
+      "icon": "code",
+      "version": "2.2.0.1",
+      "license": "MIT",
+      "page": "https://github.com/Darkdragon14/streamdeck-docker",
+      "url": "https://github.com/Darkdragon14/streamdeck-docker/releases/download/v2.2.0.1/com.darkdragon14.elgato-docker.streamDeckPlugin",
+      "size": 226506,
+      "sha256": "39806d9040ac4404f7ed996b7746ac8247142c30be28b04a4dbe61de344f73a6",
+      "os": [
+        "windows"
+      ],
+      "node": true,
+      "needs": "Docker"
+    },
+    {
+      "uuid": "com.jetbrains.ide",
+      "name": "JetBrains IDE",
+      "author": "Jacky Liu",
+      "about": "Run, debug, step and any other action of IntelliJ IDEA and the other JetBrains IDEs.",
+      "group": "Developer tools",
+      "icon": "terminal",
+      "version": "1.0.6.1",
+      "license": "Apache-2.0",
+      "page": "https://github.com/JetBrains/intellij-streamdeck-plugin",
+      "url": "https://github.com/JetBrains/intellij-streamdeck-plugin/releases/download/1.0.6.1/com.jetbrains.ide.streamDeckPlugin",
+      "size": 561267,
+      "sha256": "d3661d45067836af9cefb295680a4b661a40d6ca8d80998c1b7741e021268325",
+      "os": [
+        "windows"
+      ],
+      "needs": "JetBrains IDE"
+    },
+    {
+      "uuid": "gg.datagram.web-requests",
+      "name": "Web Requests",
+      "author": "Adrian Mullings",
+      "about": "Sends a web request or a WebSocket message with a press.",
+      "group": "Developer tools",
+      "icon": "web",
+      "version": "0.1.1.0",
+      "license": "MIT",
+      "page": "https://github.com/data-enabler/streamdeck-web-requests",
+      "url": "https://github.com/data-enabler/streamdeck-web-requests/releases/download/v0.1.1/gg.datagram.web-requests.streamDeckPlugin",
+      "size": 75778,
+      "sha256": "88a7e079de88bc1d5ba07cb8364034e13bde150399bb3a4c4453e10a4a5965be",
+      "os": [
+        "windows"
+      ]
+    }
+  ]
+}
