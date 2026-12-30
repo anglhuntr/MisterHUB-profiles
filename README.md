@@ -54,6 +54,27 @@ profile with the app yet. If you try one, open an issue to say how it went.
 
 GitHub runs all of these on every pull request.
 
+## The plugin catalog
+
+`plugins.json` lists the free, open-source Stream Deck plugins that MisterHUB (0.4.0 and later) offers
+in **Settings → Plugins → Browse plugins…**. It holds no plugins, only where each author publishes
+theirs and the SHA-256 of the file that was checked. MisterHUB downloads the plugin from there and
+adds it only if it's that very file.
+
+**Checked** means it started in MisterHUB on Windows, drew its keys and took presses, and that its files
+showed nothing alarming. It isn't a security audit: a plugin is a program that can do whatever you can.
+Those with `needs` weren't tried with that app or device.
+
+To add or update one, change its entry (`version` as in the plugin's `manifest.json`, `url` among its
+repository's releases, `size` and `sha256` of that file), try it in MisterHUB, and run:
+
+```powershell
+$env:MISTERHUB_GALLERY = 'C:\path\to\MisterHUB-profiles\'; cargo test -p misterhubd a_catalog_checks_out -- --ignored
+```
+
+Left out: plugins that ask for account passwords, that report usage without asking, or whose license or
+source isn't public. If you made one of these plugins and don't want it listed, open an issue.
+
 ## Games
 
 Game profiles use game hotkeys (`game_keys`): each presses one key by its place on the keyboard

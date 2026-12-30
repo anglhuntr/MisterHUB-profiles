@@ -57,3 +57,16 @@ jobs:
         run: |
           cargo test --locked -p misterhubd a_gallery_folder_checks_out -- --ignored --nocapture | tee out.txt
           grep -q "profiles check out" out.txt
+
+      # Downloads every plugin from its author and compares it with the list. MisterHUB has had
+      # the catalog since 0.4.0.
+      - name: Every plugin is the file that was checked
+        shell: bash
+        working-directory: app
+        env:
+          MISTERHUB_GALLERY: ${{ github.workspace }}\
+        run: |
+          if [ -f crates/misterhub-daemon/src/settings/catalog.rs ]; then
+            cargo test --locked -p misterhubd a_catalog_checks_out -- --ignored | tee out.txt
+            grep -q "1 passed" out.txt
+          fi
