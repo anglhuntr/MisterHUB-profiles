@@ -1,6 +1,18 @@
-# Rust. Source: rustmates.com Rust keybinds.
-# The game's own keys are game hotkeys: each one key, pressed by its place on the keyboard and held a moment.
-# Rust uses Easy Anti-Cheat. No rule against keys sent from other programs was found either way.
+# Rust. Sources: keymap.io and rustmates.com for the default keys, Facepunch's own wiki for the binds.
+# Combat log and the gestures are Rust's own commands. Bind them once: press F1 in the game and enter
+# these lines one at a time. F13 to F19 are on no keyboard, so nothing you use changes.
+#   bind f13 combatlog
+#   bind f14 "gesture wave"
+#   bind f15 "gesture friendly"
+#   bind f16 "gesture thumbsup"
+#   bind f17 "gesture hurry"
+#   bind f18 "gesture point"
+#   bind f19 "gesture shrug"
+#   writecfg
+# Each key here is one key in the game, pressed as it reads them: no macros, and nothing that
+# moves, aims, fires or crafts.
+# Facepunch bans scripts and automation, and says nothing of keys like these: use them at your own risk.
+# The timer is 15 minutes, as long as a locked crate takes to open; hold it to clear it.
 # Save clip, Shot and Record are Windows' own (Game Bar) and work in any game.
 [[profiles]]
 name = "Rust"
@@ -10,7 +22,7 @@ apps = ["RustClient"]
 
 [profiles.keypad]
 key_color = "#1A0E0A"
-text_color = "#FBE9E7"
+text_color = "#F1F3F7"
 
 [profiles.lighting]
 color = "#CE422B"
@@ -19,14 +31,29 @@ effect = "static"
 [[profiles.pages]]
 name = "Rust"
 keys = [
-  { key = 0, color = "#C4422C", icon = "tabler:backpack", icon_color = "#FFFFFF", label = "Inventory", action = { game_keys = "tab" } },
-  { key = 1, color = "#C13C3D", icon = "tabler-filled:message", icon_color = "#FFFFFF", label = "Chat", action = { game_keys = "t" } },
-  { key = 2, color = "#BD374B", icon = "terminal", icon_color = "#FFFFFF", label = "Console", action = { game_keys = "f1" } },
-  { key = 3, color = "#B83357", icon = "tabler-filled:flag", icon_color = "#FFFFFF", label = "Report", action = { game_keys = "f7" } },
-  { key = 4, color = "#B23063", icon = "tabler:history", icon_color = "#FFFFFF", label = "Save clip", action = { keys = "win+alt+g" } },
-  { key = 5, color = "#C03B40", icon = "tabler-filled:camera", icon_color = "#FFFFFF", label = "Shot", action = { keys = "win+alt+prtsc" } },
-  { key = 6, color = "#BC364D", icon = "record", icon_color = "#FFFFFF", label = "Record", action = { keys = "win+alt+r" } },
-  { key = 7, color = "#B7325A", show = "gpu" },
-  { key = 8, color = "#B13065", show = "cpu" },
-  { key = 9, color = "#AA2F70", show = "timer", action = { timer = 60 }, hold = { timer = "stop" } },
+  { key = 0, color = "#C4422C", icon = "tabler-filled:map", icon_color = "#FFFFFF", label = "Map", action = { hold_keys = "g" } },
+  { key = 1, color = "#BF403E", icon = "tabler:backpack", icon_color = "#FFFFFF", label = "Inventory", action = { game_keys = "tab" } },
+  { key = 2, color = "#B93D4C", icon = "tabler:hammer", icon_color = "#FFFFFF", label = "Crafting", action = { game_keys = "q" } },
+  { key = 3, color = "#B43959", icon = "tabler:swords", icon_color = "#FFFFFF", label = "Combat log", action = { game_keys = "f13" } },
+  { key = 4, color = "#AF3564", show = "timer", action = { timer = 15 }, hold = { timer = "stop" } },
+  { key = 5, color = "#BE3F41", icon = "tabler:history", icon_color = "#FFFFFF", label = "Save clip", action = { keys = "win+alt+g" } },
+  { key = 6, color = "#B83C4F", icon = "tabler-filled:camera", icon_color = "#FFFFFF", label = "Shot", action = { keys = "win+alt+prtsc" } },
+  { key = 7, color = "#B3395B", icon = "record", icon_color = "#FFFFFF", label = "Record", action = { keys = "win+alt+r" } },
+  { key = 8, color = "#AE3466", show = "gpu" },
+  { key = 9, color = "#A93070", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Gestures"
+keys = [
+  { key = 0, color = "#C4422C", icon = "tabler:hand-stop", icon_color = "#FFFFFF", label = "Wave", action = { game_keys = "f14" } },
+  { key = 1, color = "#BF403E", icon = "tabler:heart-handshake", icon_color = "#FFFFFF", label = "Friendly", action = { game_keys = "f15" } },
+  { key = 2, color = "#B93D4C", icon = "tabler-filled:thumb-up", icon_color = "#FFFFFF", label = "Thumbs up", action = { game_keys = "f16" } },
+  { key = 3, color = "#B43959", icon = "tabler:run", icon_color = "#FFFFFF", label = "Hurry", action = { game_keys = "f17" } },
+  { key = 4, color = "#AF3564", icon = "tabler:hand-finger", icon_color = "#FFFFFF", label = "Point", action = { game_keys = "f18" } },
+  { key = 5, color = "#BE3F41", icon = "tabler:mood-confuzed", icon_color = "#FFFFFF", label = "Shrug", action = { game_keys = "f19" } },
+  { key = 6, color = "#B83C4F", icon = "tabler-filled:message", icon_color = "#FFFFFF", label = "Chat", action = { game_keys = "t" } },
+  { key = 7, color = "#B3395B", icon = "tabler-filled:flag", icon_color = "#FFFFFF", label = "Report", action = { game_keys = "f7" } },
+  { key = 8, color = "#AE3466", icon = "terminal", icon_color = "#FFFFFF", label = "Console", action = { game_keys = "f1" } },
+  { key = 9, color = "#A93070", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
 ]

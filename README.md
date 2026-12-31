@@ -105,6 +105,22 @@ there is none (Battlefield 6).
 Some games run as administrator (the HoYoverse games, for one). Windows only lets keys reach those
 from a program that runs as administrator too.
 
+### Rust
+
+The Rust profile's combat log and gestures are commands of the game's own, on F13 to F19: keys no
+keyboard has, so nothing you use changes. Press F1 in the game and enter these once, one at a time:
+
+```
+bind f13 combatlog
+bind f14 "gesture wave"
+bind f15 "gesture friendly"
+bind f16 "gesture thumbsup"
+bind f17 "gesture hurry"
+bind f18 "gesture point"
+bind f19 "gesture shrug"
+writecfg
+```
+
 ## Security
 
 If a profile could hurt someone who adds it, please report it privately, as
