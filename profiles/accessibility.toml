@@ -1,0 +1,59 @@
+# Windows' help for seeing, hearing and typing, from any app. The first press of Captions asks to
+# download a language, and Dictate needs the internet and the cursor in a text box. Filters works
+# once its shortcut is on in Settings, Accessibility, Color filters. Captions need Windows 11. Page
+# 2's first row is for Narrator while it's on, with Insert as its key, as it is at first; the other
+# keys there are Magnifier's, with Ctrl+Alt as its reading keys, as they are at first. Speak has
+# Magnifier read aloud, and Views goes through its full screen, lens and docked views. Turning the
+# dial zooms Magnifier in and out, and a press turns it off. If zooming in does nothing, your
+# keyboard has the plus sign on a key of its own: change win+= to win+plus.
+# Source: Microsoft Support, "Windows keyboard shortcuts for accessibility", "Keyboard shortcuts for
+# Magnifier", "Narrator keyboard commands and touch gestures", "Use live captions to better
+# understand audio" and "Use voice typing to talk instead of type on your PC"; Microsoft Learn,
+# "Launch Windows Settings", for Contrast and Text size.
+[[profiles]]
+name = "Accessibility"
+icon = "tabler:accessible"
+base = "Base"
+
+[profiles.keypad]
+key_color = "#101427"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#4F6BED"
+effect = "static"
+
+[[profiles.pages]]
+name = "Turn on"
+keys = [
+  { key = 0, color = "#2675D1", icon = "tabler:speakerphone", icon_color = "#FFFFFF", label = "Narrator", action = { keys = "win+ctrl+enter" } },
+  { key = 1, color = "#4470D3", icon = "tabler:badge-cc", icon_color = "#FFFFFF", label = "Captions", action = { keys = "win+ctrl+l" } },
+  { key = 2, color = "#5A6CD4", icon = "mic", icon_color = "#FFFFFF", label = "Dictate", action = { keys = "win+h" } },
+  { key = 3, color = "#6B67D2", icon = "zoom-in", icon_color = "#FFFFFF", label = "Zoom", action = { keys = "win+=" } },
+  { key = 4, color = "#7A61CD", icon = "tabler:zoom-cancel", icon_color = "#FFFFFF", label = "Zoom off", action = { keys = "win+esc" } },
+  { key = 5, color = "#4470D3", icon = "tabler-filled:palette", icon_color = "#FFFFFF", label = "Filters", action = { keys = "win+ctrl+c" } },
+  { key = 6, color = "#5A6CD4", icon = "keyboard", icon_color = "#FFFFFF", label = "Keyboard", action = { keys = "win+ctrl+o" } },
+  { key = 7, color = "#6B67D2", icon = "tabler-filled:contrast", icon_color = "#FFFFFF", label = "Contrast", action = { run = ["explorer.exe", "ms-settings:easeofaccess-highcontrast"] } },
+  { key = 8, color = "#7A61CD", icon = "settings", icon_color = "#FFFFFF", label = "Settings", action = { keys = "win+u" } },
+  { key = 9, color = "#875CC6", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Read"
+keys = [
+  { key = 0, color = "#2675D1", icon = "play", icon_color = "#FFFFFF", label = "Read on", action = { keys = "insert+down" } },
+  { key = 1, color = "#4470D3", icon = "stop", icon_color = "#FFFFFF", label = "Hush", action = { keys = "ctrl" } },
+  { key = 2, color = "#5A6CD4", icon = "previous", icon_color = "#FFFFFF", label = "Previous", action = { keys = "insert+left" } },
+  { key = 3, color = "#6B67D2", icon = "next", icon_color = "#FFFFFF", label = "Next", action = { keys = "insert+right" } },
+  { key = 4, color = "#7A61CD", icon = "help", icon_color = "#FFFFFF", label = "Commands", action = { keys = "insert+f1" } },
+  { key = 5, color = "#4470D3", icon = "tabler:book", icon_color = "#FFFFFF", label = "Speak", action = { keys = "ctrl+alt+enter" } },
+  { key = 6, color = "#5A6CD4", icon = "tabler-filled:brightness", icon_color = "#FFFFFF", label = "Invert", action = { keys = "ctrl+alt+i" } },
+  { key = 7, color = "#6B67D2", icon = "tabler:zoom-scan", icon_color = "#FFFFFF", label = "Views", action = { keys = "ctrl+alt+m" } },
+  { key = 8, color = "#7A61CD", icon = "tabler:text-size", icon_color = "#FFFFFF", label = "Text size", action = { run = ["explorer.exe", "ms-settings:easeofaccess-display"] } },
+  { key = 9, color = "#875CC6", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Magnifier"
+turn = { clockwise = { keys = "win+=" }, anticlockwise = { keys = "win+-" } }
+press = { keys = "win+esc" }

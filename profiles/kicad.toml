@@ -1,0 +1,61 @@
+# The PCB Editor of KiCad 9 and 10, not the schematic. Most keys act where the mouse is. Via is for while
+# you route a track; at other times V changes layer.
+# Opened from the project window it is part of kicad.exe, and found by "PCB Editor" in its title: in
+# another language, put that language's words in the profile's apps.
+# Source: KiCad Documentation, "PCB Editor", "Actions reference" (9.0, and the same keys in 10.0).
+[[profiles]]
+name = "KiCad PCB"
+icon = "tabler:cpu-2"
+base = "Base"
+apps = ["pcbnew", "kicad: PCB Editor"]
+
+[profiles.keypad]
+key_color = "#111622"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#3E63D6"
+effect = "static"
+
+[[profiles.pages]]
+name = "Route"
+keys = [
+  { key = 0, color = "#496BC8", icon = "tabler:route", icon_color = "#FFFFFF", label = "Route", action = { keys = "x" } },
+  { key = 1, color = "#5867C8", icon = "tabler-filled:circle-dot", icon_color = "#FFFFFF", label = "Via", action = { keys = "v" } },
+  { key = 2, color = "#6463C6", icon = "tabler:arrows-move", icon_color = "#FFFFFF", label = "Move", action = { keys = "m" } },
+  { key = 3, color = "#6F5FC3", icon = "tabler:rotate", icon_color = "#FFFFFF", label = "Rotate", action = { keys = "r" } },
+  { key = 4, color = "#795BBF", icon = "tabler:flip-vertical", icon_color = "#FFFFFF", label = "Flip", action = { keys = "f" } },
+  { key = 5, color = "#5867C8", icon = "tabler:bucket-droplet", icon_color = "#FFFFFF", label = "Fill zones", action = { keys = "b" } },
+  { key = 6, color = "#6463C6", icon = "tabler:hand-grab", icon_color = "#FFFFFF", label = "Drag", action = { keys = "d" } },
+  { key = 7, color = "#6F5FC3", icon = "tabler-filled:bulb", icon_color = "#FFFFFF", label = "Net", action = { keys = "`" } },
+  { key = 8, color = "#795BBF", icon = "tabler:cube", icon_color = "#FFFFFF", label = "3D view", action = { keys = "alt+3" } },
+  { key = 9, color = "#8258B9", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Board"
+keys = [
+  { key = 0, color = "#496BC8", icon = "refresh", icon_color = "#FFFFFF", label = "Update", action = { keys = "f8" } },
+  { key = 1, color = "#5867C8", icon = "tabler:cpu", icon_color = "#FFFFFF", label = "Footprint", action = { keys = "a" } },
+  { key = 2, color = "#6463C6", icon = "tabler:polygon", icon_color = "#FFFFFF", label = "Zone", action = { keys = "ctrl+shift+z" } },
+  { key = 3, color = "#6F5FC3", icon = "tabler:route-2", icon_color = "#FFFFFF", label = "Pair", action = { keys = "6" } },
+  { key = 4, color = "#795BBF", icon = "lock", icon_color = "#FFFFFF", label = "Lock", action = { keys = "l" } },
+  { key = 5, color = "#5867C8", icon = "tabler-filled:adjustments", icon_color = "#FFFFFF", label = "Edit", action = { keys = "e" } },
+  { key = 6, color = "#6463C6", icon = "tabler:ruler-measure", icon_color = "#FFFFFF", label = "Measure", action = { keys = "ctrl+shift+m" } },
+  { key = 7, color = "#6F5FC3", icon = "search", icon_color = "#FFFFFF", label = "Find", action = { keys = "ctrl+f" } },
+  { key = 8, color = "#795BBF", icon = "save", icon_color = "#FFFFFF", label = "Save", action = { keys = "ctrl+s" } },
+  { key = 9, color = "#8258B9", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Zoom"
+turn = { clockwise = { keys = "f1" }, anticlockwise = { keys = "f2" } }
+press = { keys = "home" }
+
+[profiles.knobs.middle]
+label = "Front Back"
+turn = { clockwise = { keys = "pageup" }, anticlockwise = { keys = "pagedown" } }
+
+[profiles.knobs.right]
+label = "Undo"
+turn = { clockwise = { keys = "ctrl+y" }, anticlockwise = { keys = "ctrl+z" } }

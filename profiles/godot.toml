@@ -1,0 +1,58 @@
+# Godot 4's editor. Click the scene view first for the tools on page 2, the scene tree for Add node and
+# Duplicate. Before Godot 4.5, Scale in 2D is S.
+# Godot's file name has its version in it, so the profile comes by itself in 4.8 from godotengine.org, or in
+# a godot.exe. For any other, Steam's too, add its file name to the profile's apps.
+# Source: Godot Docs 4.4, "Default editor shortcuts", checked against the source code of Godot 4.8
+# (ED_SHORTCUT in editor/), which has changed some of them.
+[[profiles]]
+name = "Godot"
+icon = "robot"
+base = "Base"
+apps = ["godot", "godot_v4.8-stable_win64", "godot_v4.8-stable_mono_win64"]
+
+[profiles.keypad]
+key_color = "#0C1721"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#478CBF"
+effect = "static"
+
+[[profiles.pages]]
+name = "Editor"
+keys = [
+  { key = 0, color = "#3278A9", icon = "play", icon_color = "#FFFFFF", label = "Play", action = { keys = "f5" } },
+  { key = 1, color = "#3D75AC", icon = "tabler-filled:movie", icon_color = "#FFFFFF", label = "Scene", action = { keys = "f6" } },
+  { key = 2, color = "#C62828", icon = "stop", icon_color = "#FFFFFF", label = "Stop", action = { keys = "f8" } },
+  { key = 3, color = "#5270AF", icon = "tabler-filled:square", icon_color = "#FFFFFF", label = "2D", action = { keys = "ctrl+f1" } },
+  { key = 4, color = "#5B6DAF", icon = "tabler:cube", icon_color = "#FFFFFF", label = "3D", action = { keys = "ctrl+f2" } },
+  { key = 5, color = "#3D75AC", icon = "code", icon_color = "#FFFFFF", label = "Script", action = { keys = "ctrl+f3" } },
+  { key = 6, color = "#4872AE", icon = "tabler:file-search", icon_color = "#FFFFFF", label = "Quick open", action = { keys = "shift+alt+o" } },
+  { key = 7, color = "#5270AF", icon = "tabler-filled:circle-plus", icon_color = "#FFFFFF", label = "Add node", action = { keys = "ctrl+a" } },
+  { key = 8, color = "#5B6DAF", icon = "save", icon_color = "#FFFFFF", label = "Save", action = { keys = "ctrl+s" } },
+  { key = 9, color = "#646AAE", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Tools"
+keys = [
+  { key = 0, color = "#3278A9", icon = "tabler-filled:pointer", icon_color = "#FFFFFF", label = "Select", action = { keys = "q" } },
+  { key = 1, color = "#3D75AC", icon = "tabler:arrows-move", icon_color = "#FFFFFF", label = "Move", action = { keys = "w" } },
+  { key = 2, color = "#4872AE", icon = "tabler:rotate-clockwise", icon_color = "#FFFFFF", label = "Rotate", action = { keys = "e" } },
+  { key = 3, color = "#5270AF", icon = "tabler:resize", icon_color = "#FFFFFF", label = "Scale", action = { keys = "r" } },
+  { key = 4, color = "#5B6DAF", icon = "copy", icon_color = "#FFFFFF", label = "Duplicate", action = { keys = "ctrl+d" } },
+  { key = 5, color = "#3D75AC", icon = "tabler:command", icon_color = "#FFFFFF", label = "Commands", action = { keys = "ctrl+shift+p" } },
+  { key = 6, color = "#4872AE", icon = "tabler-filled:circle-dot", icon_color = "#FFFFFF", label = "Break pt", action = { keys = "f9" } },
+  { key = 7, color = "#5270AF", icon = "tabler:arrow-forward", icon_color = "#FFFFFF", label = "Step over", action = { keys = "f10" } },
+  { key = 8, color = "#5B6DAF", icon = "forward", icon_color = "#FFFFFF", label = "Continue", action = { keys = "f12" } },
+  { key = 9, color = "#646AAE", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Scenes"
+turn = { clockwise = { keys = "ctrl+tab" }, anticlockwise = { keys = "ctrl+shift+tab" } }
+press = { keys = "ctrl+shift+f11" }
+
+[profiles.knobs.right]
+label = "Undo"
+turn = { clockwise = { keys = "ctrl+shift+z" }, anticlockwise = { keys = "ctrl+z" } }

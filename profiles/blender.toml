@@ -1,5 +1,9 @@
-# Blender. Source: the default keymap in Blender's own source (blender_default.py). A key acts
-# on the part of the window the mouse is over, as Blender's shortcuts do.
+# Blender: modeling and rendering on page 1, views and sculpting on page 2. A key acts on the part of
+# the window the mouse is over, as Blender's shortcuts do. Mask and Remesh are for Sculpt Mode, and
+# so is the left knob, the brush size: in other modes Blender has other uses for the same keys.
+# Mode switches to Sculpt Mode and the others. Front, Right, Top and Camera press the number pad's keys.
+# Source: the default keymap in Blender's own source (blender_default.py), the same for these keys
+# in 4.2 and 5.3.
 [[profiles]]
 name = "Blender"
 icon = "tabler-filled:box"
@@ -26,9 +30,34 @@ keys = [
   { key = 6, color = "#BD3B27", icon = "tabler-filled:copy", icon_color = "#FFFFFF", label = "Duplicate", action = { keys = "shift+d" } },
   { key = 7, color = "#BA3538", icon = "tabler-filled:keyframe", icon_color = "#FFFFFF", label = "Keyframe", action = { keys = "i" } },
   { key = 8, color = "#B62F46", icon = "tabler:cube", icon_color = "#FFFFFF", label = "X-ray", action = { keys = "alt+z" } },
-  { key = 9, color = "#B12C52", icon = "tabler:maximize", icon_color = "#FFFFFF", label = "Maximize", action = { keys = "ctrl+space" } },
+  { key = 9, color = "#B12C52", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "View"
+keys = [
+  { key = 0, color = "#BF4B00", icon = "tabler:square-letter-f", icon_color = "#FFFFFF", label = "Front", action = { keys = "num1" } },
+  { key = 1, color = "#BF4301", icon = "tabler:square-letter-r", icon_color = "#FFFFFF", label = "Right", action = { keys = "num3" } },
+  { key = 2, color = "#BD3C23", icon = "tabler:square-letter-t", icon_color = "#FFFFFF", label = "Top", action = { keys = "num7" } },
+  { key = 3, color = "#BB3635", icon = "tabler-filled:video", icon_color = "#FFFFFF", label = "Camera", action = { keys = "num0" } },
+  { key = 4, color = "#B73043", icon = "tabler:focus-centered", icon_color = "#FFFFFF", label = "Isolate", action = { keys = "/" } },
+  { key = 5, color = "#BF420B", icon = "tabler:switch-3", icon_color = "#FFFFFF", label = "Mode", action = { keys = "ctrl+tab" } },
+  { key = 6, color = "#BD3B27", icon = "tabler-filled:mask", icon_color = "#FFFFFF", label = "Mask", action = { keys = "m" } },
+  { key = 7, color = "#BA3538", icon = "tabler:grid-dots", icon_color = "#FFFFFF", label = "Remesh", action = { keys = "ctrl+r" } },
+  { key = 8, color = "#B62F46", icon = "tabler:maximize", icon_color = "#FFFFFF", label = "Maximize", action = { keys = "ctrl+space" } },
+  { key = 9, color = "#B12C52", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
 ]
 
 [profiles.dial]
 label = "Undo"
 turn = { clockwise = { keys = "ctrl+shift+z" }, anticlockwise = { keys = "ctrl+z" } }
+press = { keys = "shift+r" }
+
+[profiles.knobs.left]
+label = "Brush size"
+turn = { clockwise = { keys = "]" }, anticlockwise = { keys = "[" } }
+
+[profiles.knobs.right]
+label = "Zoom"
+turn = { clockwise = { keys = "ctrl+=" }, anticlockwise = { keys = "ctrl+-" } }
+press = { keys = "home" }

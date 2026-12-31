@@ -1,0 +1,51 @@
+# AnyDesk on Windows, during a session: these hotkeys act on AnyDesk itself, everything else you
+# press goes to the other computer. Mouse (mouse capture) needs AnyDesk 8 or later.
+# Source: AnyDesk Help Center, "Keyboard and hotkeys" (July 2025).
+[[profiles]]
+name = "AnyDesk"
+icon = "tabler-filled:device-desktop"
+base = "Base"
+apps = ["anydesk"]
+
+[profiles.keypad]
+key_color = "#201210"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#EF443B"
+effect = "static"
+
+[[profiles.pages]]
+name = "Session"
+keys = [
+  { key = 0, color = "#B9473D", icon = "fullscreen", icon_color = "#FFFFFF", label = "Full screen", action = { keys = "ctrl+alt+shift+enter" } },
+  { key = 1, color = "#B8492E", icon = "tabler:arrows-minimize", icon_color = "#FFFFFF", label = "Shrink", action = { keys = "ctrl+alt+shift+f3" } },
+  { key = 2, color = "#B74C1C", icon = "tabler:arrows-maximize", icon_color = "#FFFFFF", label = "Stretch", action = { keys = "ctrl+alt+shift+f4" } },
+  { key = 3, color = "#B35000", icon = "tabler:aspect-ratio", icon_color = "#FFFFFF", label = "Real size", action = { keys = "ctrl+alt+shift+f2" } },
+  { key = 4, color = "#AB5803", icon = "keyboard", icon_color = "#FFFFFF", label = "Ctrl Alt Del", action = { keys = "ctrl+alt+shift+delete" } },
+  { key = 5, color = "#B8492E", icon = "screenshot", icon_color = "#FFFFFF", label = "Snapshot", action = { keys = "ctrl+alt+shift+p" } },
+  { key = 6, color = "#B74C1C", icon = "volume", icon_color = "#FFFFFF", label = "Sound", action = { keys = "ctrl+alt+shift+s" } },
+  { key = 7, color = "#B35000", icon = "tabler:hand-click", icon_color = "#FFFFFF", label = "Input", action = { keys = "ctrl+alt+shift+i" } },
+  { key = 8, color = "#AB5803", icon = "mouse", icon_color = "#FFFFFF", label = "Mouse", action = { keys = "ctrl+alt+shift+space" } },
+  { key = 9, color = "#A35E05", icon = "tabler-filled:layout-navbar", icon_color = "#FFFFFF", label = "Tabs", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Tabs"
+keys = [
+  { key = 0, color = "#B9473D", icon = "tabler:number-1", icon_color = "#FFFFFF", label = "Tab 1", action = { keys = "ctrl+alt+shift+1" } },
+  { key = 1, color = "#B8492E", icon = "tabler:number-2", icon_color = "#FFFFFF", label = "Tab 2", action = { keys = "ctrl+alt+shift+2" } },
+  { key = 2, color = "#B74C1C", icon = "tabler:number-3", icon_color = "#FFFFFF", label = "Tab 3", action = { keys = "ctrl+alt+shift+3" } },
+  { key = 3, color = "#B35000", icon = "tabler:number-4", icon_color = "#FFFFFF", label = "Tab 4", action = { keys = "ctrl+alt+shift+4" } },
+  { key = 4, color = "#AB5803", icon = "tabler:number-5", icon_color = "#FFFFFF", label = "Tab 5", action = { keys = "ctrl+alt+shift+5" } },
+  { key = 5, color = "#B8492E", icon = "tabler:number-6", icon_color = "#FFFFFF", label = "Tab 6", action = { keys = "ctrl+alt+shift+6" } },
+  { key = 6, color = "#B74C1C", icon = "tabler:number-7", icon_color = "#FFFFFF", label = "Tab 7", action = { keys = "ctrl+alt+shift+7" } },
+  { key = 7, color = "#B35000", icon = "tabler:number-8", icon_color = "#FFFFFF", label = "Tab 8", action = { keys = "ctrl+alt+shift+8" } },
+  { key = 8, color = "#AB5803", icon = "tabler:number-9", icon_color = "#FFFFFF", label = "Tab 9", action = { keys = "ctrl+alt+shift+9" } },
+  { key = 9, color = "#A35E05", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Displays"
+turn = { clockwise = { keys = "ctrl+alt+shift+right" }, anticlockwise = { keys = "ctrl+alt+shift+left" } }
+press = { keys = "ctrl+alt+shift+enter" }

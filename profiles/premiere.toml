@@ -1,5 +1,9 @@
-# Adobe Premiere Pro: editing on the timeline, the dial steps frame by frame.
-# Source: Adobe Help, "Default keyboard shortcuts in Premiere Pro".
+# Adobe Premiere Pro: marking and cutting on page 1, trimming, transitions, speed and export on
+# page 2. The dial steps frame by frame, the knobs jump between edits and zoom the timeline.
+# These are the default shortcuts; a set of your own can differ. Click the timeline first.
+# Sources: page 1, the dial and zoom are from Adobe Help, "Default keyboard shortcuts in Premiere
+# Pro". The rest is from current shortcut lists that agree (Editors Keys, Storyblocks, Evercast,
+# LogicKeyboard, Filmora), as Adobe's page couldn't be opened: still to be checked against it.
 [[profiles]]
 name = "Premiere Pro"
 icon = "tabler-filled:movie"
@@ -26,13 +30,34 @@ keys = [
   { key = 6, color = "#7B57B6", icon = "tabler:arrow-bar-to-right", icon_color = "#FFFFFF", label = "Extend", action = { keys = "e" } },
   { key = 7, color = "#8251AD", icon = "tabler:loader", icon_color = "#FFFFFF", label = "Render", action = { keys = "enter" } },
   { key = 8, color = "#874BA3", icon = "save", icon_color = "#FFFFFF", label = "Save", action = { keys = "ctrl+s" } },
-  { key = 9, color = "#8C4598", icon = "tabler:file-export", icon_color = "#FFFFFF", label = "Export", action = { keys = "ctrl+m" } },
+  { key = 9, color = "#8C4598", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Trim"
+keys = [
+  { key = 0, color = "#6966C7", icon = "tabler:arrow-bar-to-left", icon_color = "#FFFFFF", label = "Trim start", action = { keys = "q" } },
+  { key = 1, color = "#725FC0", icon = "tabler:arrow-bar-right", icon_color = "#FFFFFF", label = "Trim end", action = { keys = "w" } },
+  { key = 2, color = "#7A58B8", icon = "tabler-filled:transition-right", icon_color = "#FFFFFF", label = "Transition", action = { keys = "shift+d" } },
+  { key = 3, color = "#8052AF", icon = "tabler:gauge", icon_color = "#FFFFFF", label = "Speed", action = { keys = "ctrl+r" } },
+  { key = 4, color = "#864CA5", icon = "volume", icon_color = "#FFFFFF", label = "Gain", action = { keys = "g" } },
+  { key = 5, color = "#745EBF", icon = "tabler-filled:bookmark", icon_color = "#FFFFFF", label = "Marker", action = { keys = "m" } },
+  { key = 6, color = "#7B57B6", icon = "tabler:photo-search", icon_color = "#FFFFFF", label = "Match", action = { keys = "f" } },
+  { key = 7, color = "#8251AD", icon = "tabler-filled:magnet", icon_color = "#FFFFFF", label = "Snap", action = { keys = "s" } },
+  { key = 8, color = "#874BA3", icon = "tabler:file-export", icon_color = "#FFFFFF", label = "Export", action = { keys = "ctrl+m" } },
+  { key = 9, color = "#8C4598", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
 ]
 
 [profiles.dial]
 label = "Frames"
 turn = { clockwise = { keys = "right" }, anticlockwise = { keys = "left" } }
+press = { keys = "space" }
 
 [profiles.knobs.right]
 label = "Zoom"
 turn = { clockwise = { keys = "=" }, anticlockwise = { keys = "-" } }
+press = { keys = "\\" }
+
+[profiles.knobs.left]
+label = "Edits"
+turn = { clockwise = { keys = "down" }, anticlockwise = { keys = "up" } }

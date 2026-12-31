@@ -1,0 +1,57 @@
+# Work in blocks of 25 or 50 minutes with short breaks between, on MisterHUB's own timer. A key with
+# minutes on it starts them afresh, whatever is running. Start pauses the timer and lets it go on,
+# as a press on the dial does, and the dial shows what's left. Press the stopwatch to start or pause
+# it, and Reset to zero it. Windows has no shortcut for do not disturb: Quiet opens its
+# notifications, where the bell with zZ turns it on. (Windows 10 opens them with win+a: change the
+# key's action to that.) Focus opens Windows' own focus settings.
+# Source: MisterHUB's guide, and Microsoft Support, "Notifications and do not disturb in Windows"
+# and "Focus: stay on task without distractions in Windows".
+[[profiles]]
+name = "Focus timer"
+icon = "tabler-filled:hourglass"
+base = "Base"
+
+[profiles.keypad]
+key_color = "#1C130A"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#E67E22"
+effect = "static"
+
+[[profiles.pages]]
+name = "Focus"
+keys = [
+  { key = 0, color = "#AC630A", icon = "tabler-filled:hourglass", icon_color = "#FFFFFF", label = "Focus 25", action = { macro = [{ timer = "stop" }, { timer = 25 }] } },
+  { key = 1, color = "#B15F05", icon = "tabler-filled:flame", icon_color = "#FFFFFF", label = "Focus 50", action = { macro = [{ timer = "stop" }, { timer = 50 }] } },
+  { key = 2, color = "#B75A05", icon = "tabler:coffee", icon_color = "#FFFFFF", label = "Break 5", action = { macro = [{ timer = "stop" }, { timer = 5 }] } },
+  { key = 3, color = "#BE5301", icon = "tabler:walk", icon_color = "#FFFFFF", label = "Break 15", action = { macro = [{ timer = "stop" }, { timer = 15 }] } },
+  { key = 4, color = "#C14F14", icon = "play", icon_color = "#FFFFFF", label = "Start", action = { timer = 25 }, looks = [{ when = "timer_running", icon = "pause", label = "Pause" }, { when = "timer_done", icon = "check", label = "Done" }] },
+  { key = 5, color = "#B15F05", action = { stopwatch = "start" }, show = "stopwatch" },
+  { key = 6, color = "#B75A05", icon = "tabler:rotate", icon_color = "#FFFFFF", label = "Reset", action = { stopwatch = "reset" } },
+  { key = 7, color = "#BE5301", icon = "tabler-filled:bell-z", icon_color = "#FFFFFF", label = "Quiet", action = { keys = "win+n" } },
+  { key = 8, color = "#C62828", icon = "stop", icon_color = "#FFFFFF", label = "Stop", action = { timer = "stop" } },
+  { key = 9, color = "#C24D25", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Timers"
+keys = [
+  { key = 0, color = "#AC630A", icon = "clock", icon_color = "#FFFFFF", label = "1 min", action = { macro = [{ timer = "stop" }, { timer = 1 }] } },
+  { key = 1, color = "#B15F05", icon = "clock", icon_color = "#FFFFFF", label = "3 min", action = { macro = [{ timer = "stop" }, { timer = 3 }] } },
+  { key = 2, color = "#B75A05", icon = "clock", icon_color = "#FFFFFF", label = "10 min", action = { macro = [{ timer = "stop" }, { timer = 10 }] } },
+  { key = 3, color = "#BE5301", icon = "clock", icon_color = "#FFFFFF", label = "20 min", action = { macro = [{ timer = "stop" }, { timer = 20 }] } },
+  { key = 4, color = "#C14F14", icon = "clock", icon_color = "#FFFFFF", label = "30 min", action = { macro = [{ timer = "stop" }, { timer = 30 }] } },
+  { key = 5, color = "#B15F05", icon = "clock", icon_color = "#FFFFFF", label = "45 min", action = { macro = [{ timer = "stop" }, { timer = 45 }] } },
+  { key = 6, color = "#B75A05", icon = "tabler-filled:alarm", icon_color = "#FFFFFF", label = "60 min", action = { macro = [{ timer = "stop" }, { timer = 60 }] } },
+  { key = 7, color = "#BE5301", icon = "tabler-filled:alarm", icon_color = "#FFFFFF", label = "90 min", action = { macro = [{ timer = "stop" }, { timer = 90 }] } },
+  { key = 8, color = "#C14F14", icon = "tabler:focus-2", icon_color = "#FFFFFF", label = "Focus", action = { run = ["explorer.exe", "ms-settings:quiethours"] } },
+  { key = 9, color = "#C24D25", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Timer"
+screen = "timer"
+turn = { volume = 2 }
+press = { timer = 25 }
+hold = { timer = "stop" }

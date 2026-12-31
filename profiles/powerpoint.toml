@@ -1,4 +1,6 @@
-# Microsoft PowerPoint, set up for presenting: the dial moves through the slides.
+# Microsoft PowerPoint: presenting on page 1, making slides on page 2. The dial moves through the
+# slides, in the show and while you work on them; the knobs undo and change the size of the text.
+# Copy look and Paste look carry the formatting from one object to another.
 # Sources: Microsoft's articles on keyboard shortcuts for delivering and for making
 # PowerPoint presentations.
 [[profiles]]
@@ -26,10 +28,33 @@ keys = [
   { key = 5, color = "#C03C37", icon = "tabler-filled:pointer", icon_color = "#FFFFFF", label = "Laser", action = { keys = "ctrl+l" } },
   { key = 6, color = "#BD3746", icon = "tabler-filled:pencil", icon_color = "#FFFFFF", label = "Pen", action = { keys = "ctrl+p" } },
   { key = 7, color = "#B83252", icon = "tabler:eraser", icon_color = "#FFFFFF", label = "Erase ink", action = { keys = "e" } },
+  { key = 8, color = "#C62828", icon = "stop", icon_color = "#FFFFFF", label = "End show", action = { keys = "esc" } },
+  { key = 9, color = "#AC2E69", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Make"
+keys = [
+  { key = 0, color = "#C34421", icon = "tabler-filled:copy", icon_color = "#FFFFFF", label = "Copy slide", action = { keys = "ctrl+shift+d" } },
+  { key = 1, color = "#C13D34", icon = "tabler-filled:paint", icon_color = "#FFFFFF", label = "Copy look", action = { keys = "ctrl+shift+c" } },
+  { key = 2, color = "#BE3843", icon = "tabler-filled:clipboard", icon_color = "#FFFFFF", label = "Paste look", action = { keys = "ctrl+shift+v" } },
+  { key = 3, color = "#B93350", icon = "tabler-filled:box-multiple", icon_color = "#FFFFFF", label = "Group", action = { keys = "ctrl+g" } },
+  { key = 4, color = "#B4305C", icon = "tabler:box-multiple", icon_color = "#FFFFFF", label = "Ungroup", action = { keys = "ctrl+shift+g" } },
+  { key = 5, color = "#C03C37", icon = "tabler-filled:stack-2", icon_color = "#FFFFFF", label = "Layers", action = { keys = "alt+f10" } },
+  { key = 6, color = "#BD3746", icon = "tabler:ruler-2", icon_color = "#FFFFFF", label = "Guides", action = { keys = "alt+f9" } },
+  { key = 7, color = "#B83252", icon = "tabler:message-plus", icon_color = "#FFFFFF", label = "Comment", action = { keys = "ctrl+alt+m" } },
   { key = 8, color = "#B22F5E", icon = "tabler-filled:square-plus", icon_color = "#FFFFFF", label = "New slide", action = { keys = "ctrl+m" } },
-  { key = 9, color = "#AC2E69", icon = "stop", icon_color = "#FFFFFF", label = "End show", action = { keys = "esc" } },
+  { key = 9, color = "#AC2E69", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
 ]
 
 [profiles.dial]
 label = "Slides"
-turn = { clockwise = { keys = "n" }, anticlockwise = { keys = "p" } }
+turn = { clockwise = { keys = "pagedown" }, anticlockwise = { keys = "pageup" } }
+
+[profiles.knobs.left]
+label = "Undo"
+turn = { clockwise = { keys = "ctrl+y" }, anticlockwise = { keys = "ctrl+z" } }
+
+[profiles.knobs.right]
+label = "Font size"
+turn = { clockwise = { keys = "ctrl+shift+>" }, anticlockwise = { keys = "ctrl+shift+<" } }

@@ -1,0 +1,56 @@
+# DBeaver on Windows: the SQL editor on page 1, the results on page 2. Commit, Rollback, Save rows and
+# Discard ask first: press again to do it. Commit and Rollback are for a connection in manual commit
+# mode. Next page fetches more rows.
+# Source: DBeaver Documentation, "Shortcuts".
+[[profiles]]
+name = "DBeaver"
+icon = "tabler-filled:database"
+base = "Base"
+apps = ["dbeaver"]
+
+[profiles.keypad]
+key_color = "#1F130B"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#8A5A3C"
+effect = "static"
+
+[[profiles.pages]]
+name = "SQL"
+keys = [
+  { key = 0, color = "#9B623E", icon = "play", icon_color = "#FFFFFF", label = "Run", action = { keys = "ctrl+enter" } },
+  { key = 1, color = "#986438", icon = "tabler:player-track-next", icon_color = "#FFFFFF", label = "Script", action = { keys = "alt+x" } },
+  { key = 2, color = "#956633", icon = "tabler-filled:sitemap", icon_color = "#FFFFFF", label = "Plan", action = { keys = "ctrl+shift+e" } },
+  { key = 3, color = "#916930", icon = "tabler-filled:file-plus", icon_color = "#FFFFFF", label = "New script", action = { keys = "ctrl+]" } },
+  { key = 4, color = "#8D6B2D", icon = "tabler:align-left", icon_color = "#FFFFFF", label = "Format", action = { keys = "ctrl+shift+f" } },
+  { key = 5, color = "#986438", icon = "tabler:message-code", icon_color = "#FFFFFF", label = "Comment", action = { keys = "ctrl+/" } },
+  { key = 6, color = "#956633", icon = "tabler-filled:table", icon_color = "#FFFFFF", label = "Results", action = { keys = "ctrl+t" } },
+  { key = 7, color = "#916930", icon = "tabler-filled:circle-check", icon_color = "#FFFFFF", label = "Commit", action = { keys = "ctrl+alt+shift+k" }, confirm = true },
+  { key = 8, color = "#C62828", icon = "tabler:arrow-back-up-double", icon_color = "#FFFFFF", label = "Rollback", action = { keys = "ctrl+alt+shift+r" }, confirm = true },
+  { key = 9, color = "#886E2C", icon = "tabler-filled:table-row", icon_color = "#FFFFFF", label = "Data", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Data"
+keys = [
+  { key = 0, color = "#9B623E", icon = "tabler:row-insert-bottom", icon_color = "#FFFFFF", label = "Add row", action = { keys = "alt+insert" } },
+  { key = 1, color = "#986438", icon = "copy", icon_color = "#FFFFFF", label = "Copy row", action = { keys = "ctrl+alt+insert" } },
+  { key = 2, color = "#956633", icon = "save", icon_color = "#FFFFFF", label = "Save rows", action = { keys = "ctrl+s" }, confirm = true },
+  { key = 3, color = "#C62828", icon = "close", icon_color = "#FFFFFF", label = "Discard", action = { keys = "ctrl+r" }, confirm = true },
+  { key = 4, color = "#8D6B2D", icon = "down", icon_color = "#FFFFFF", label = "Next page", action = { keys = "ctrl+alt+n" } },
+  { key = 5, color = "#986438", icon = "tabler-filled:layout-sidebar-right", icon_color = "#FFFFFF", label = "Panels", action = { keys = "f7" } },
+  { key = 6, color = "#956633", icon = "tabler-filled:table", icon_color = "#FFFFFF", label = "Open table", action = { keys = "f4" } },
+  { key = 7, color = "#916930", icon = "tabler:plug-connected", icon_color = "#FFFFFF", label = "Connect", action = { keys = "ctrl+9" } },
+  { key = 8, color = "#8D6B2D", icon = "fullscreen", icon_color = "#FFFFFF", label = "Maximize", action = { keys = "ctrl+shift+t" } },
+  { key = 9, color = "#886E2C", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Queries"
+turn = { clockwise = { keys = "alt+down" }, anticlockwise = { keys = "alt+up" } }
+press = { keys = "ctrl+t" }
+
+[profiles.knobs.right]
+label = "Undo"
+turn = { clockwise = { keys = "ctrl+y" }, anticlockwise = { keys = "ctrl+z" } }

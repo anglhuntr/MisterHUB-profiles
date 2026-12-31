@@ -1,4 +1,7 @@
-# Microsoft Excel. Source: Microsoft's "Keyboard shortcuts in Excel" article.
+# Microsoft Excel: formulas and filling on page 1, filters, formats and refreshing on page 2. The dial
+# changes sheet and goes to the top of it when pressed, the knobs undo and zoom.
+# Sources: Microsoft's "Keyboard shortcuts in Excel" article, and for Filter its "Use a screen reader
+# to sort or filter a table in Excel".
 [[profiles]]
 name = "Excel"
 icon = "tabler-filled:table"
@@ -25,9 +28,33 @@ keys = [
   { key = 6, color = "#008767", icon = "tabler-filled:clock", icon_color = "#FFFFFF", label = "Now", action = { keys = "ctrl+shift+;" } },
   { key = 7, color = "#008571", icon = "tabler-filled:adjustments", icon_color = "#FFFFFF", label = "Format", action = { keys = "ctrl+1" } },
   { key = 8, color = "#008179", icon = "tabler:chart-bar", icon_color = "#FFFFFF", label = "Chart", action = { keys = "alt+f1" } },
-  { key = 9, color = "#007D81", icon = "refresh", icon_color = "#FFFFFF", label = "Calculate", action = { keys = "f9" } },
+  { key = 9, color = "#007D81", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Data"
+keys = [
+  { key = 0, color = "#008C51", icon = "tabler-filled:filter", icon_color = "#FFFFFF", label = "Filter", action = { keys = "ctrl+shift+l" } },
+  { key = 1, color = "#008A5B", icon = "paste", icon_color = "#FFFFFF", label = "Paste as", action = { keys = "ctrl+alt+v" } },
+  { key = 2, color = "#008865", icon = "tabler:currency-dollar", icon_color = "#FFFFFF", label = "Currency", action = { keys = "ctrl+shift+$" } },
+  { key = 3, color = "#00856F", icon = "tabler:percentage", icon_color = "#FFFFFF", label = "Percent", action = { keys = "ctrl+shift+%" } },
+  { key = 4, color = "#008278", icon = "code", icon_color = "#FFFFFF", label = "Formulas", action = { keys = "ctrl+`" } },
+  { key = 5, color = "#008A5D", icon = "tabler-filled:chart-dots-3", icon_color = "#FFFFFF", label = "Analyze", action = { keys = "ctrl+q" } },
+  { key = 6, color = "#008767", icon = "tabler:database-import", icon_color = "#FFFFFF", label = "Refresh", action = { keys = "ctrl+alt+f5" } },
+  { key = 7, color = "#008571", icon = "tabler-filled:file-plus", icon_color = "#FFFFFF", label = "New sheet", action = { keys = "shift+f11" } },
+  { key = 8, color = "#008179", icon = "refresh", icon_color = "#FFFFFF", label = "Calculate", action = { keys = "f9" } },
+  { key = 9, color = "#007D81", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
 ]
 
 [profiles.dial]
 label = "Sheets"
 turn = { clockwise = { keys = "ctrl+pagedown" }, anticlockwise = { keys = "ctrl+pageup" } }
+press = { keys = "ctrl+home" }
+
+[profiles.knobs.left]
+label = "Undo"
+turn = { clockwise = { keys = "ctrl+y" }, anticlockwise = { keys = "ctrl+z" } }
+
+[profiles.knobs.right]
+label = "Zoom"
+turn = { clockwise = { keys = "ctrl+alt+=" }, anticlockwise = { keys = "ctrl+alt+-" } }

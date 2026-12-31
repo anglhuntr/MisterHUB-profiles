@@ -1,0 +1,55 @@
+# SQL Server Management Studio, in a query window. Run runs what you selected, or the whole query when
+# nothing is. Comment and Uncomment press two shortcuts, one after the other.
+# Source: Microsoft Learn, "SQL Server Management Studio keyboard shortcuts".
+[[profiles]]
+name = "SSMS"
+icon = "tabler-filled:database"
+base = "Base"
+apps = ["ssms"]
+
+[profiles.keypad]
+key_color = "#1D1409"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#C98A1B"
+effect = "static"
+
+[[profiles.pages]]
+name = "Query"
+keys = [
+  { key = 0, color = "#986605", icon = "play", icon_color = "#FFFFFF", label = "Run", action = { keys = "f5" } },
+  { key = 1, color = "#C62828", icon = "stop", icon_color = "#FFFFFF", label = "Cancel", action = { keys = "alt+pause" } },
+  { key = 2, color = "#8C6D06", icon = "tabler-filled:file-plus", icon_color = "#FFFFFF", label = "New query", action = { keys = "ctrl+n" } },
+  { key = 3, color = "#867002", icon = "check", icon_color = "#FFFFFF", label = "Check", action = { keys = "ctrl+f5" } },
+  { key = 4, color = "#7F7303", icon = "tabler:message-code", icon_color = "#FFFFFF", label = "Comment", action = { macro = [{ keys = "ctrl+k" }, { keys = "ctrl+c" }] } },
+  { key = 5, color = "#926A03", icon = "tabler-filled:sitemap", icon_color = "#FFFFFF", label = "Est. plan", action = { keys = "ctrl+l" } },
+  { key = 6, color = "#8C6D06", icon = "tabler-filled:table", icon_color = "#FFFFFF", label = "Results", action = { keys = "ctrl+r" } },
+  { key = 7, color = "#867002", icon = "tabler-filled:database", icon_color = "#FFFFFF", label = "Objects", action = { keys = "f8" } },
+  { key = 8, color = "#7F7303", icon = "save", icon_color = "#FFFFFF", label = "Save", action = { keys = "ctrl+s" } },
+  { key = 9, color = "#777704", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Results"
+keys = [
+  { key = 0, color = "#986605", icon = "tabler-filled:layout-grid", icon_color = "#FFFFFF", label = "As grid", action = { keys = "ctrl+d" } },
+  { key = 1, color = "#926A03", icon = "tabler:align-left", icon_color = "#FFFFFF", label = "As text", action = { keys = "ctrl+t" } },
+  { key = 2, color = "#8C6D06", icon = "copy", icon_color = "#FFFFFF", label = "Copy all", action = { keys = "ctrl+shift+c" } },
+  { key = 3, color = "#867002", icon = "tabler:chart-bar", icon_color = "#FFFFFF", label = "Real plan", action = { keys = "ctrl+m" } },
+  { key = 4, color = "#7F7303", icon = "tabler:message-off", icon_color = "#FFFFFF", label = "Uncomment", action = { macro = [{ keys = "ctrl+k" }, { keys = "ctrl+u" }] } },
+  { key = 5, color = "#926A03", icon = "search", icon_color = "#FFFFFF", label = "Find", action = { keys = "ctrl+f" } },
+  { key = 6, color = "#8C6D06", icon = "tabler:arrow-bar-to-right", icon_color = "#FFFFFF", label = "Go to line", action = { keys = "ctrl+g" } },
+  { key = 7, color = "#867002", icon = "tabler:activity", icon_color = "#FFFFFF", label = "Activity", action = { keys = "ctrl+alt+a" } },
+  { key = 8, color = "#7F7303", icon = "refresh", icon_color = "#FFFFFF", label = "New names", action = { keys = "ctrl+shift+r" } },
+  { key = 9, color = "#777704", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Queries"
+turn = { clockwise = { keys = "ctrl+f6" }, anticlockwise = { keys = "ctrl+shift+f6" } }
+press = { keys = "f6" }
+
+[profiles.knobs.right]
+label = "Undo"
+turn = { clockwise = { keys = "ctrl+y" }, anticlockwise = { keys = "ctrl+z" } }

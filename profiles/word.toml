@@ -1,4 +1,7 @@
-# Microsoft Word. Source: Microsoft's "Keyboard shortcuts in Word" article.
+# Microsoft Word: styles and reviewing on page 1, layout and clean-up on page 2. The dial undoes and
+# redoes and repeats the last thing when pressed, the knobs change page and the size of the text.
+# Copy look and Paste look carry the formatting from one text to another.
+# Source: Microsoft's "Keyboard shortcuts in Word" article.
 [[profiles]]
 name = "Word"
 icon = "tabler-filled:file-text"
@@ -25,13 +28,33 @@ keys = [
   { key = 6, color = "#4D65C7", icon = "tabler-filled:link", icon_color = "#FFFFFF", label = "Link", action = { keys = "ctrl+k" } },
   { key = 7, color = "#595EC2", icon = "tabler:message-plus", icon_color = "#FFFFFF", label = "Comment", action = { keys = "ctrl+alt+m" } },
   { key = 8, color = "#6357BC", icon = "tabler:git-compare", icon_color = "#FFFFFF", label = "Track", action = { keys = "ctrl+shift+e" } },
-  { key = 9, color = "#6C50B5", icon = "tabler:pilcrow", icon_color = "#FFFFFF", label = "Marks", action = { keys = "ctrl+shift+8" } },
+  { key = 9, color = "#6C50B5", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Layout"
+keys = [
+  { key = 0, color = "#2375CB", icon = "tabler-filled:list", icon_color = "#FFFFFF", label = "Bullets", action = { keys = "ctrl+shift+l" } },
+  { key = 1, color = "#3A6ECA", icon = "tabler-filled:paint", icon_color = "#FFFFFF", label = "Copy look", action = { keys = "ctrl+alt+c" } },
+  { key = 2, color = "#4A66C8", icon = "tabler-filled:clipboard", icon_color = "#FFFFFF", label = "Paste look", action = { keys = "ctrl+alt+v" } },
+  { key = 3, color = "#575FC3", icon = "tabler-filled:clipboard-text", icon_color = "#FFFFFF", label = "Paste text", action = { keys = "ctrl+shift+v" } },
+  { key = 4, color = "#6158BE", icon = "tabler:letter-case", icon_color = "#FFFFFF", label = "Case", action = { keys = "shift+f3" } },
+  { key = 5, color = "#3E6CCA", icon = "tabler:page-break", icon_color = "#FFFFFF", label = "Page break", action = { keys = "ctrl+enter" } },
+  { key = 6, color = "#4D65C7", icon = "tabler:superscript", icon_color = "#FFFFFF", label = "Footnote", action = { keys = "ctrl+alt+f" } },
+  { key = 7, color = "#595EC2", icon = "tabler:text-spellcheck", icon_color = "#FFFFFF", label = "Spelling", action = { keys = "f7" } },
+  { key = 8, color = "#6357BC", icon = "tabler:pilcrow", icon_color = "#FFFFFF", label = "Marks", action = { keys = "ctrl+shift+8" } },
+  { key = 9, color = "#6C50B5", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
 ]
 
 [profiles.dial]
 label = "Undo"
 turn = { clockwise = { keys = "ctrl+y" }, anticlockwise = { keys = "ctrl+z" } }
+press = { keys = "f4" }
 
 [profiles.knobs.right]
 label = "Font size"
 turn = { clockwise = { keys = "ctrl+shift+>" }, anticlockwise = { keys = "ctrl+shift+<" } }
+
+[profiles.knobs.left]
+label = "Pages"
+turn = { clockwise = { keys = "ctrl+pagedown" }, anticlockwise = { keys = "ctrl+pageup" } }

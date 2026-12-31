@@ -1,0 +1,55 @@
+# Zotero's own shortcuts: the library on page 1, the reader on page 2. Text, Area, Draw and Eraser are
+# for PDFs, and so is the dial.
+# Source: Zotero Documentation, "Zotero Keyboard Shortcuts".
+[[profiles]]
+name = "Zotero"
+icon = "tabler:books"
+base = "Base"
+apps = ["zotero"]
+
+[profiles.keypad]
+key_color = "#201111"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#CC2936"
+effect = "static"
+
+[[profiles.pages]]
+name = "Library"
+keys = [
+  { key = 0, color = "#B94546", icon = "search", icon_color = "#FFFFFF", label = "Search", action = { keys = "ctrl+f" } },
+  { key = 1, color = "#B94738", icon = "tabler-filled:file-plus", icon_color = "#FFFFFF", label = "New item", action = { keys = "ctrl+shift+n" } },
+  { key = 2, color = "#B84A29", icon = "tabler:note", icon_color = "#FFFFFF", label = "New note", action = { keys = "ctrl+shift+o" } },
+  { key = 3, color = "#B64D14", icon = "tabler-filled:quote", icon_color = "#FFFFFF", label = "Copy cite", action = { keys = "ctrl+shift+a" } },
+  { key = 4, color = "#B05403", icon = "copy", icon_color = "#FFFFFF", label = "Copy refs", action = { keys = "ctrl+shift+c" } },
+  { key = 5, color = "#B94738", icon = "tabler-filled:clipboard", icon_color = "#FFFFFF", label = "Paste import", action = { keys = "ctrl+shift+alt+i" } },
+  { key = 6, color = "#B84A29", icon = "tabler:books", icon_color = "#FFFFFF", label = "Libraries", action = { keys = "ctrl+shift+l" } },
+  { key = 7, color = "#B64D14", icon = "tabler-filled:tag", icon_color = "#FFFFFF", label = "Tags", action = { keys = "ctrl+shift+t" } },
+  { key = 8, color = "#B05403", icon = "tabler-filled:layout-list", icon_color = "#FFFFFF", label = "All tabs", action = { keys = "ctrl+;" } },
+  { key = 9, color = "#A85B05", icon = "tabler-filled:book", icon_color = "#FFFFFF", label = "Reader", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Reader"
+keys = [
+  { key = 0, color = "#B94546", icon = "tabler-filled:highlight", icon_color = "#FFFFFF", label = "Highlight", action = { keys = "alt+1" } },
+  { key = 1, color = "#B94738", icon = "tabler:underline", icon_color = "#FFFFFF", label = "Underline", action = { keys = "alt+2" } },
+  { key = 2, color = "#B84A29", icon = "tabler:note", icon_color = "#FFFFFF", label = "Note", action = { keys = "alt+3" } },
+  { key = 3, color = "#B64D14", icon = "tabler:typography", icon_color = "#FFFFFF", label = "Text", action = { keys = "alt+4" } },
+  { key = 4, color = "#B05403", icon = "tabler:marquee-2", icon_color = "#FFFFFF", label = "Area", action = { keys = "alt+5" } },
+  { key = 5, color = "#B94738", icon = "tabler-filled:pencil", icon_color = "#FFFFFF", label = "Draw", action = { keys = "alt+6" } },
+  { key = 6, color = "#B84A29", icon = "tabler:eraser", icon_color = "#FFFFFF", label = "Eraser", action = { keys = "alt+7" } },
+  { key = 7, color = "#B64D14", icon = "tabler:arrow-back-up", icon_color = "#FFFFFF", label = "Undo", action = { keys = "ctrl+z" } },
+  { key = 8, color = "#B05403", icon = "tabler-filled:arrow-big-left", icon_color = "#FFFFFF", label = "Go back", action = { keys = "alt+left" } },
+  { key = 9, color = "#A85B05", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Pages"
+turn = { clockwise = { keys = "alt+down" }, anticlockwise = { keys = "alt+up" } }
+press = { keys = "ctrl+0" }
+
+[profiles.knobs.middle]
+label = "Zoom"
+turn = { clockwise = { keys = "ctrl+=" }, anticlockwise = { keys = "ctrl+-" } }

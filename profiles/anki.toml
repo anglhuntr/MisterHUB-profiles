@@ -1,0 +1,57 @@
+# Anki for Windows, while you study. The keys are plain letters and numbers, so while you write a card
+# they type instead. Hidden cards come back with Undo: Bury hides one until tomorrow, Suspend until you
+# unsuspend it in the browser.
+# Source: the Anki Manual (Studying, Browsing), and the source code of Anki 26.11 (reviewer.py and
+# main.py in ankitects/anki) for the keys it doesn't list.
+[[profiles]]
+name = "Anki"
+icon = "tabler-filled:cards"
+base = "Base"
+apps = ["anki"]
+
+[profiles.keypad]
+key_color = "#0D1721"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#4B94D8"
+effect = "static"
+
+[[profiles.pages]]
+name = "Study"
+keys = [
+  { key = 0, color = "#2A75B7", icon = "eye", icon_color = "#FFFFFF", label = "Show", action = { keys = "space" } },
+  { key = 1, color = "#3B72B9", icon = "repeat", icon_color = "#FFFFFF", label = "Again", action = { keys = "1" } },
+  { key = 2, color = "#496FBA", icon = "tabler-filled:mood-sad", icon_color = "#FFFFFF", label = "Hard", action = { keys = "2" } },
+  { key = 3, color = "#556CBB", icon = "tabler-filled:thumb-up", icon_color = "#FFFFFF", label = "Good", action = { keys = "3" } },
+  { key = 4, color = "#6068BA", icon = "tabler-filled:mood-happy", icon_color = "#FFFFFF", label = "Easy", action = { keys = "4" } },
+  { key = 5, color = "#3B72B9", icon = "undo", icon_color = "#FFFFFF", label = "Undo", action = { keys = "ctrl+z" } },
+  { key = 6, color = "#496FBA", icon = "edit", icon_color = "#FFFFFF", label = "Edit", action = { keys = "e" } },
+  { key = 7, color = "#556CBB", icon = "volume", icon_color = "#FFFFFF", label = "Replay", action = { keys = "r" } },
+  { key = 8, color = "#6068BA", icon = "flag", icon_color = "#FFFFFF", label = "Flag", action = { keys = "ctrl+1" } },
+  { key = 9, color = "#6A65B8", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Cards"
+keys = [
+  { key = 0, color = "#2A75B7", icon = "tabler-filled:cards", icon_color = "#FFFFFF", label = "Decks", action = { keys = "d" } },
+  { key = 1, color = "#3B72B9", icon = "tabler-filled:circle-plus", icon_color = "#FFFFFF", label = "Add", action = { keys = "a" } },
+  { key = 2, color = "#496FBA", icon = "search", icon_color = "#FFFFFF", label = "Browse", action = { keys = "b" } },
+  { key = 3, color = "#556CBB", icon = "tabler-filled:chart-pie", icon_color = "#FFFFFF", label = "Stats", action = { keys = "t" } },
+  { key = 4, color = "#6068BA", icon = "refresh", icon_color = "#FFFFFF", label = "Sync", action = { keys = "y" } },
+  { key = 5, color = "#3B72B9", icon = "tabler:moon", icon_color = "#FFFFFF", label = "Bury", action = { keys = "-" } },
+  { key = 6, color = "#496FBA", icon = "pause", icon_color = "#FFFFFF", label = "Suspend", action = { keys = "@" } },
+  { key = 7, color = "#556CBB", icon = "star", icon_color = "#FFFFFF", label = "Mark note", action = { keys = "*" } },
+  { key = 8, color = "#6068BA", icon = "info", icon_color = "#FFFFFF", label = "Card info", action = { keys = "i" } },
+  { key = 9, color = "#6A65B8", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Audio"
+turn = { clockwise = { keys = "7" }, anticlockwise = { keys = "6" } }
+press = { keys = "5" }
+
+[profiles.knobs.right]
+label = "Undo"
+turn = { clockwise = { keys = "ctrl+shift+z" }, anticlockwise = { keys = "ctrl+z" } }
