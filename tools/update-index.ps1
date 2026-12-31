@@ -15,9 +15,24 @@ foreach ($e in $index.profiles) {
     $path = Join-Path $root $e.file
     if (-not (Test-Path $path)) { throw "missing: $($e.file)" }
     $e.sha256 = (Get-FileHash $path -Algorithm SHA256).Hash.ToLowerInvariant()
+    # The sounds that come with it: sounds/<id>/.
+    $dir = Join-Path $root "sounds/$($e.id)"
+    $sounds = @(if (Test-Path $dir) { Get-ChildItem $dir -File | Sort-Object Name })
+    foreach ($s in $sounds) {
+        if ($s.Name -cnotmatch '^[a-z0-9-]{1,48}\.(wav|mp3)$') { throw "bad sound name: $($s.Name)" }
+        if ($s.Length -gt 1MB) { throw "over 1 MB: $($s.Name)" }
+    }
+    if ($sounds.Count -gt 24) { throw "over 24 sounds: $($e.id)" }
+    $e | Add-Member -Force sounds $sounds
 }
 foreach ($f in Get-ChildItem (Join-Path $root 'profiles') -Filter *.toml) {
     if (-not $listed.ContainsKey($f.BaseName)) { throw "not in index.json: profiles/$($f.Name)" }
+}
+
+if (Test-Path (Join-Path $root 'sounds')) {
+    foreach ($d in Get-ChildItem (Join-Path $root 'sounds') -Directory) {
+        if (-not $listed.ContainsKey($d.Name)) { throw "no profile for sounds/$($d.Name)" }
+    }
 }
 
 # Written by hand: Windows PowerShell's ConvertTo-Json lays JSON out oddly.
@@ -26,16 +41,25 @@ function Format-Value($v) {
     if ($v -is [bool]) { if ($v) { return 'true' } else { return 'false' } }
     if ($v -is [int] -or $v -is [long]) { return "$v" }
     if ($v -is [array]) { return '[' + (($v | ForEach-Object { Format-Value $_ }) -join ', ') + ']' }
+    if ($v -is [IO.FileInfo]) {
+        $hash = (Get-FileHash $v.FullName -Algorithm SHA256).Hash.ToLowerInvariant()
+        return "{ `"name`": `"$($v.Name)`", `"size`": $($v.Length), `"sha256`": `"$hash`" }"
+    }
     $s = [string]$v
     $s = $s.Replace('\', '\\').Replace('"', '\"')
     return '"' + $s + '"'
 }
-$fields = 'id', 'name', 'title', 'about', 'file', 'sha256', 'apps', 'icon', 'tested', 'group', 'kind', 'source', 'license', 'logo'
+$fields = 'id', 'name', 'title', 'about', 'file', 'sha256', 'apps', 'icon', 'tested', 'group', 'kind', 'source', 'license', 'logo', 'sounds'
 $entries = foreach ($e in $index.profiles) {
     $lines = foreach ($k in $fields) {
         $v = $e.$k
         if ($k -eq 'apps') { $v = @($v) }
         if ($k -eq 'logo' -and -not $v) { continue }
+        if ($k -eq 'sounds') {
+            if (-not @($v).Count) { continue }
+            "      `"sounds`": [`n" + ((@($v) | ForEach-Object { '        ' + (Format-Value $_) }) -join ",`n") + "`n      ]"
+            continue
+        }
         "      `"$k`": $(Format-Value $v)"
     }
     "    {`n" + ($lines -join ",`n") + "`n    }"

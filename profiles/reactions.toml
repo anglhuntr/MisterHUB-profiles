@@ -1,0 +1,31 @@
+# The sounds were made for this profile, from scratch, and are free for anyone to use (MIT, as the rest).
+# They come with it into MisterHUB's folder, under sounds. Press a key again to stop its sound.
+# To let a call or a game hear them, pick a virtual audio cable in Settings, General, Sounds.
+# Needs MisterHUB 0.6.0 or later.
+[[profiles]]
+name = "Reactions"
+icon = "tabler-filled:mood-xd"
+base = "Base"
+
+[profiles.keypad]
+key_color = "#19140B"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#E0A030"
+effect = "static"
+
+[[profiles.pages]]
+name = "Reactions"
+keys = [
+  { key = 0, color = "#B9731A", icon = "tabler:hand-stop", icon_color = "#FFFFFF", label = "Applause", action = { sound = "sounds/reactions/applause.wav" } },
+  { key = 1, color = "#B96B37", icon = "tabler-filled:mood-tongue-wink", icon_color = "#FFFFFF", label = "Ba dum tss", action = { sound = "sounds/reactions/ba-dum-tss.wav" } },
+  { key = 2, color = "#B96349", icon = "tabler-filled:bug", icon_color = "#FFFFFF", label = "Crickets", action = { sound = "sounds/reactions/crickets.wav" } },
+  { key = 3, color = "#B95A58", icon = "tabler:speakerphone", icon_color = "#FFFFFF", label = "Air horn", action = { sound = "sounds/reactions/air-horn.wav" } },
+  { key = 4, color = "#B95064", icon = "tabler-filled:mood-sad", icon_color = "#FFFFFF", label = "Aww", action = { sound = "sounds/reactions/sad-trombone.wav" } },
+  { key = 5, color = "#B96A3B", icon = "tabler-filled:confetti", icon_color = "#FFFFFF", label = "Ta-da", action = { sound = "sounds/reactions/ta-da.wav" } },
+  { key = 6, color = "#B9614D", icon = "tabler:wave-sine", icon_color = "#FFFFFF", label = "Boing", action = { sound = "sounds/reactions/boing.wav" } },
+  { key = 7, color = "#B9585B", icon = "tabler-filled:x", icon_color = "#FFFFFF", label = "Wrong", action = { sound = "sounds/reactions/buzzer.wav" } },
+  { key = 8, color = "#B84E67", icon = "tabler-filled:bell", icon_color = "#FFFFFF", label = "Ding", action = { sound = "sounds/reactions/ding.wav" } },
+  { key = 9, color = "#C62828", icon = "stop", icon_color = "#FFFFFF", label = "Stop", action = { sound = "stop" } },
+]

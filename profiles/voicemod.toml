@@ -1,0 +1,32 @@
+# Voicemod lets you choose its keybinds, and has none a profile could rely on, so set them once: in
+# Voicemod, open each voice, sound or switch, choose its keybind, and press the matching key here. They
+# are Ctrl+Alt with F13 to F24, which no keyboard has, so they clash with nothing. Voicemod must be running.
+# Source: Voicemod's own keybinds. The program's name is from users' reports.
+[[profiles]]
+name = "Voicemod"
+icon = "tabler-filled:microphone"
+base = "Base"
+apps = ["VoicemodDesktop", "Voicemod"]
+
+[profiles.keypad]
+key_color = "#0B1719"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#22B8C7"
+effect = "static"
+
+[[profiles.pages]]
+name = "Voices"
+keys = [
+  { key = 0, color = "#008796", icon = "tabler-filled:microphone", icon_color = "#FFFFFF", label = "Changer", action = { keys = "ctrl+alt+f13" } },
+  { key = 1, color = "#00829A", icon = "tabler-filled:headphones", icon_color = "#FFFFFF", label = "Hear me", action = { keys = "ctrl+alt+f14" } },
+  { key = 2, color = "#007D9E", icon = "mic-off", icon_color = "#FFFFFF", label = "Mute", action = { keys = "ctrl+alt+f15" } },
+  { key = 3, color = "#0078A1", icon = "tabler-filled:flag", icon_color = "#FFFFFF", label = "Censor", action = { keys = "ctrl+alt+f16" } },
+  { key = 4, color = "#0072A3", icon = "tabler:robot", icon_color = "#FFFFFF", label = "Voice 1", action = { keys = "ctrl+alt+f17" } },
+  { key = 5, color = "#00819B", icon = "tabler-filled:ghost", icon_color = "#FFFFFF", label = "Voice 2", action = { keys = "ctrl+alt+f18" } },
+  { key = 6, color = "#007C9F", icon = "tabler-filled:alien", icon_color = "#FFFFFF", label = "Voice 3", action = { keys = "ctrl+alt+f19" } },
+  { key = 7, color = "#0077A2", icon = "tabler-filled:mood-smile", icon_color = "#FFFFFF", label = "Voice 4", action = { keys = "ctrl+alt+f20" } },
+  { key = 8, color = "#0071A4", icon = "tabler-filled:mood-crazy-happy", icon_color = "#FFFFFF", label = "Voice 5", action = { keys = "ctrl+alt+f21" } },
+  { key = 9, color = "#1B6BA4", icon = "tabler:spy", icon_color = "#FFFFFF", label = "Voice 6", action = { keys = "ctrl+alt+f22" } },
+]

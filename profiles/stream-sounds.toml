@@ -1,0 +1,32 @@
+# The sounds were made for this profile, from scratch, and are free for anyone to use (MIT, as the rest).
+# They come with it into MisterHUB's folder, under sounds. Press a key again to stop its sound.
+# To let a call or a game hear them, pick a virtual audio cable in Settings, General, Sounds.
+# Needs MisterHUB 0.6.0 or later.
+# Waiting and Suspense go on until you press them again, and fade out then.
+[[profiles]]
+name = "Stream sounds"
+icon = "tabler:broadcast"
+base = "Base"
+
+[profiles.keypad]
+key_color = "#140E1E"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#9A5BE0"
+effect = "static"
+
+[[profiles.pages]]
+name = "Stream"
+keys = [
+  { key = 0, color = "#8955C5", icon = "tabler-filled:player-play", icon_color = "#FFFFFF", label = "Intro", action = { sound = "sounds/stream-sounds/intro.wav" } },
+  { key = 1, color = "#904EBA", icon = "tabler-filled:sparkles", icon_color = "#FFFFFF", label = "Drum roll", action = { sound = "sounds/stream-sounds/drum-roll.wav" } },
+  { key = 2, color = "#9647AE", icon = "tabler:wind", icon_color = "#FFFFFF", label = "Whoosh", action = { sound = "sounds/stream-sounds/whoosh.wav" } },
+  { key = 3, color = "#9B40A0", icon = "tabler-filled:user", icon_color = "#FFFFFF", label = "Follower", action = { sound = "sounds/stream-sounds/new-follower.wav" } },
+  { key = 4, color = "#A03A92", icon = "tabler:vinyl", icon_color = "#FFFFFF", label = "Scratch", action = { sound = "sounds/stream-sounds/record-scratch.wav" } },
+  { key = 5, color = "#924DB7", icon = "tabler-filled:camera", icon_color = "#FFFFFF", label = "Camera", action = { sound = "sounds/stream-sounds/shutter.wav" } },
+  { key = 6, color = "#9746AB", icon = "tabler-filled:bell-ringing", icon_color = "#FFFFFF", label = "Doorbell", action = { sound = "sounds/stream-sounds/doorbell.wav" } },
+  { key = 7, color = "#9C3F9E", icon = "tabler-filled:hourglass", icon_color = "#FFFFFF", label = "Waiting", action = { sound = { file = "sounds/stream-sounds/waiting-loop.wav", loop = true, fade_in = 1, fade_out = 2 } } },
+  { key = 8, color = "#A0398F", icon = "tabler-filled:eye", icon_color = "#FFFFFF", label = "Suspense", action = { sound = { file = "sounds/stream-sounds/suspense-loop.wav", loop = true, fade_in = 1, fade_out = 2 } } },
+  { key = 9, color = "#C62828", icon = "stop", icon_color = "#FFFFFF", label = "Stop", action = { sound = "stop" } },
+]
