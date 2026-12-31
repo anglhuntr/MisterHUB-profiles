@@ -1,0 +1,32 @@
+# Sounds for a night of Rust. They were made for this profile, from scratch, and are free for anyone to
+# use (MIT, as the rest): none is from the game. They come with it into MisterHUB's folder, under sounds.
+# Press a key again to stop its sound; Helicopter goes on until you do.
+# To let your team hear them, pick a virtual audio cable in Settings, General, Sounds.
+# Needs MisterHUB 0.6.0 or later.
+[[profiles]]
+name = "Rust sounds"
+icon = "tabler-filled:bomb"
+base = "Base"
+
+[profiles.keypad]
+key_color = "#1A0E0A"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#CE422B"
+effect = "static"
+
+[[profiles.pages]]
+name = "Rust sounds"
+keys = [
+  { key = 0, color = "#C4422C", icon = "tabler-filled:bomb", icon_color = "#FFFFFF", label = "Fuse", action = { sound = "sounds/rust-sounds/fuse-and-boom.wav" } },
+  { key = 1, color = "#BF403E", icon = "tabler:rocket", icon_color = "#FFFFFF", label = "Rocket", action = { sound = "sounds/rust-sounds/rocket.wav" } },
+  { key = 2, color = "#B93D4C", icon = "tabler-filled:alert-triangle", icon_color = "#FFFFFF", label = "Raid!", action = { sound = "sounds/rust-sounds/raid-siren.wav" } },
+  { key = 3, color = "#B43959", icon = "tabler-filled:helicopter", icon_color = "#FFFFFF", label = "Helicopter", action = { sound = { file = "sounds/rust-sounds/helicopter-loop.wav", loop = true, fade_in = 1, fade_out = 2 } } },
+  { key = 4, color = "#AF3564", icon = "tabler:door", icon_color = "#FFFFFF", label = "Knock", action = { sound = "sounds/rust-sounds/door-knock.wav" } },
+  { key = 5, color = "#BE3F41", icon = "tabler:lock-open", icon_color = "#FFFFFF", label = "Code OK", action = { sound = "sounds/rust-sounds/code-right.wav" } },
+  { key = 6, color = "#B83C4F", icon = "tabler-filled:lock", icon_color = "#FFFFFF", label = "No entry", action = { sound = "sounds/rust-sounds/code-wrong.wav" } },
+  { key = 7, color = "#B3395B", icon = "tabler:pick", icon_color = "#FFFFFF", label = "Mining", action = { sound = "sounds/rust-sounds/mining-hit.wav" } },
+  { key = 8, color = "#AE3466", icon = "tabler-filled:radioactive", icon_color = "#FFFFFF", label = "Radiation", action = { sound = "sounds/rust-sounds/radiation.wav" } },
+  { key = 9, color = "#C62828", icon = "stop", icon_color = "#FFFFFF", label = "Stop", action = { sound = "stop" } },
+]

@@ -62,6 +62,11 @@ for (const e of index) {
   if (combos !== [...text.matchAll(/\b(keys|game_keys|hold_keys) = [^\[\s]/g)].length)
     bad("a shortcut this check can't read");
   if (!text.startsWith('#')) bad('no comment at the top saying where the shortcuts come from');
+  // Every sound a key plays comes with the profile, and every one that comes is played.
+  const played = new Set([...text.matchAll(/"sounds\/([^"]+)"/g)].map((m) => m[1]));
+  const come = new Set((e.sounds || []).map((s) => `${e.id}/${s.name}`));
+  for (const s of played) if (!come.has(s)) bad(`no sound sounds/${s}`);
+  for (const s of come) if (!played.has(s)) bad(`no key plays sounds/${s}`);
   if (e.logo && !e.logo.startsWith('https://')) bad('"logo" must be an https address');
   if (!e.source) bad('no "source" in index.json');
   if (/^\s*(style|gauge)\s*=/m.test(text)) bad('leave out "style" and "gauge"');

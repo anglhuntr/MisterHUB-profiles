@@ -1,0 +1,31 @@
+# The sounds were made for this profile, from scratch, and are free for anyone to use (MIT, as the rest).
+# They come with it into MisterHUB's folder, under sounds. Press a key again to stop its sound.
+# To let a call or a game hear them, pick a virtual audio cable in Settings, General, Sounds.
+# Needs MisterHUB 0.6.0 or later.
+[[profiles]]
+name = "Game moments"
+icon = "tabler-filled:trophy"
+base = "Base"
+
+[profiles.keypad]
+key_color = "#0D1320"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#3E7BE0"
+effect = "static"
+
+[[profiles.pages]]
+name = "Moments"
+keys = [
+  { key = 0, color = "#3470D4", icon = "tabler-filled:arrow-big-up", icon_color = "#FFFFFF", label = "Level up", action = { sound = "sounds/game-moments/level-up.wav" } },
+  { key = 1, color = "#4768D2", icon = "tabler-filled:coin", icon_color = "#FFFFFF", label = "Coin", action = { sound = "sounds/game-moments/coin.wav" } },
+  { key = 2, color = "#5661CE", icon = "tabler-filled:trophy", icon_color = "#FFFFFF", label = "Victory", action = { sound = "sounds/game-moments/victory.wav" } },
+  { key = 3, color = "#6259C8", icon = "tabler-filled:skull", icon_color = "#FFFFFF", label = "Defeat", action = { sound = "sounds/game-moments/defeat.wav" } },
+  { key = 4, color = "#6C52C1", icon = "tabler-filled:bolt", icon_color = "#FFFFFF", label = "Power up", action = { sound = "sounds/game-moments/power-up.wav" } },
+  { key = 5, color = "#4B67D1", icon = "tabler:line-dashed", icon_color = "#FFFFFF", label = "Laser", action = { sound = "sounds/game-moments/laser.wav" } },
+  { key = 6, color = "#595FCD", icon = "tabler-filled:bomb", icon_color = "#FFFFFF", label = "Boom", action = { sound = "sounds/game-moments/explosion.wav" } },
+  { key = 7, color = "#6458C7", icon = "tabler-filled:alarm", icon_color = "#FFFFFF", label = "Alarm", action = { sound = "sounds/game-moments/alarm.wav" } },
+  { key = 8, color = "#6E50BF", icon = "tabler:stopwatch", icon_color = "#FFFFFF", label = "Get ready", action = { sound = "sounds/game-moments/get-ready.wav" } },
+  { key = 9, color = "#C62828", icon = "stop", icon_color = "#FFFFFF", label = "Stop", action = { sound = "stop" } },
+]

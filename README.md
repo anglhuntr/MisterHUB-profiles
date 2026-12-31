@@ -1,7 +1,7 @@
 # MisterHUB profiles
 
 Profiles for [MisterHUB](https://github.com/anglhuntr/MisterHUB), the open-source software for
-the Cooler Master MasterHUB: 87 for apps and 77 for games. Browse and add them from MisterHUB's
+the Cooler Master MasterHUB: 88 for apps, 77 for games and 4 soundboards. Browse and add them from MisterHUB's
 Settings: **Add → Apps from the gallery…** or **Add → Games from the gallery…**.
 
 Their icons are built into MisterHUB from 0.5.0 on. A profile you add takes the key style (soft
@@ -12,10 +12,12 @@ gradient, solid, glow or classic) of the profile you have open, so it matches th
 | <img src="screenshots/photoshop.png" alt="The Photoshop profile on the hub: select and transform tools on the keys, brush size, hardness and undo on the knobs"> | <img src="screenshots/premiere-pro.png" alt="The Premiere Pro profile on the hub: marking, cutting and exporting on the keys, zoom on a knob"> |
 | **Factorio** | **Minecraft Java** |
 | <img src="screenshots/factorio.png" alt="The Factorio profile on the hub: map, research, trains and blueprints on the keys, CPU load on the dial"> | <img src="screenshots/minecraft-java.png" alt="The Minecraft Java profile on the hub: inventory, chat, perspective and screenshots on the keys"> |
+| **Rust** | **Reactions, a soundboard** |
+| <img src="screenshots/rust.png" alt="The Rust profile on the hub: map, inventory, crafting, combat log, a timer and clips on the keys"> | <img src="screenshots/reactions.png" alt="The Reactions soundboard on the hub: applause, crickets, air horn and more, and a key that stops them"> |
 
 The gallery in MisterHUB's Settings:
 
-<img src="screenshots/gallery.png" alt="The profile gallery in Settings, showing games by kind, each with what its keys do">
+<img src="screenshots/gallery.png" alt="The profile gallery in Settings, showing games by kind, each with its logo and what its keys do">
 
 Each profile is one file in `profiles/`. It only presses keys, controls media and shows readings
 on the hub. Before a profile is added, Settings lists anything it would do beyond that (programs it
@@ -58,12 +60,27 @@ profile with the app yet. If you try one, open an issue to say how it went.
 
 GitHub runs all of these on every pull request.
 
+## Soundboards
+
+To make one of your own sounds, there's nothing to do here: in MisterHUB, **Add → Make a
+soundboard…**. This is how one gets into the gallery.
+
+A profile can come with sounds, from MisterHUB 0.6.0 on. They go in `sounds/<the profile's id>/`, as
+WAV or MP3, at most 24 of them and 1 MB each, with names in small letters, digits and hyphens. A key
+plays one with `{ sound = "sounds/<id>/<name>.wav" }`, and `update-index.ps1` lists them in
+`index.json` with their SHA-256: MisterHUB takes no others.
+
+Only sounds you made yourself, or that are free for anyone to share and change (CC0). None from
+films, series, songs or games, however well known. The ones here are made by
+[`tools/make-sounds.mjs`](tools/make-sounds.mjs) from sine waves and noise, so nobody else's
+recording is in them.
+
 ## Logos
 
 From 0.6.0 on, MisterHUB shows each app's or game's own logo in the gallery. None is kept here: `logo`
 in `index.json` is only the address where whoever publishes the app shows it, and MisterHUB loads it
 from there when you browse the gallery. It takes PNG, JPEG, WebP and ICO pictures from Steam, the
-Microsoft Store, the App Store, Google Play, Wikimedia Commons, and GitHub (for open-source apps).
+Microsoft Store, the App Store, Wikimedia Commons, and GitHub (for open-source apps).
 Leave `logo` out for a profile that isn't for one app. An app you have installed shows its own icon.
 
 If a logo is yours and you don't want it shown, open an issue.
