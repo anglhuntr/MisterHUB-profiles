@@ -1,0 +1,59 @@
+# DesignCraft's default shortcuts. The single letters type text while the cursor is in a text frame.
+# Test builds of DesignCraft change often: these keys are from version 0.23, late December 2026.
+# Source: DesignCraft's own source code (catalog.rs, ui_commands.rs and the engine commands).
+[[profiles]]
+name = "DesignCraft"
+icon = "tabler-filled:book"
+base = "Base"
+apps = ["designcraft"]
+
+[profiles.keypad]
+key_color = "#131B08"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#7BB51C"
+effect = "static"
+
+[[profiles.pages]]
+name = "Layout"
+keys = [
+  { key = 0, color = "#538600", icon = "tabler-filled:pointer", icon_color = "#FFFFFF", label = "Select", action = { keys = "v" } },
+  { key = 1, color = "#388700", icon = "tabler:typography", icon_color = "#FFFFFF", label = "Type", action = { keys = "t" } },
+  { key = 2, color = "#048722", icon = "tabler:frame", icon_color = "#FFFFFF", label = "Frame", action = { keys = "f" } },
+  { key = 3, color = "#008635", icon = "tabler-filled:rectangle", icon_color = "#FFFFFF", label = "Rectangle", action = { keys = "m" } },
+  { key = 4, color = "#008545", icon = "tabler:photo-plus", icon_color = "#FFFFFF", label = "Place", action = { keys = "ctrl+d" } },
+  { key = 5, color = "#328705", icon = "tabler:arrows-maximize", icon_color = "#FFFFFF", label = "Fill frame", action = { keys = "ctrl+alt+shift+c" } },
+  { key = 6, color = "#008726", icon = "tabler:arrows-minimize", icon_color = "#FFFFFF", label = "Fit image", action = { keys = "ctrl+alt+shift+e" } },
+  { key = 7, color = "#008639", icon = "tabler-filled:eye", icon_color = "#FFFFFF", label = "Preview", action = { keys = "w" } },
+  { key = 8, color = "#008548", icon = "save", icon_color = "#FFFFFF", label = "Save", action = { keys = "ctrl+s" } },
+  { key = 9, color = "#008355", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Pages"
+keys = [
+  { key = 0, color = "#538600", icon = "tabler-filled:file-plus", icon_color = "#FFFFFF", label = "Add pages", action = { keys = "ctrl+shift+p" } },
+  { key = 1, color = "#388700", icon = "tabler:file-search", icon_color = "#FFFFFF", label = "Go to page", action = { keys = "ctrl+j" } },
+  { key = 2, color = "#048722", icon = "tabler:pilcrow", icon_color = "#FFFFFF", label = "Styles", action = { keys = "ctrl+f11" } },
+  { key = 3, color = "#008635", icon = "tabler-filled:edit", icon_color = "#FFFFFF", label = "Story", action = { keys = "ctrl+y" } },
+  { key = 4, color = "#008545", icon = "search", icon_color = "#FFFFFF", label = "Find", action = { keys = "ctrl+f" } },
+  { key = 5, color = "#328705", icon = "tabler:text-spellcheck", icon_color = "#FFFFFF", label = "Spelling", action = { keys = "ctrl+i" } },
+  { key = 6, color = "#008726", icon = "tabler:text-wrap", icon_color = "#FFFFFF", label = "Text wrap", action = { keys = "ctrl+alt+w" } },
+  { key = 7, color = "#008639", icon = "tabler:file-export", icon_color = "#FFFFFF", label = "Page PNG", action = { keys = "ctrl+e" } },
+  { key = 8, color = "#008548", icon = "tabler-filled:package", icon_color = "#FFFFFF", label = "Package", action = { keys = "ctrl+alt+shift+p" } },
+  { key = 9, color = "#008355", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Pages"
+turn = { clockwise = { keys = "shift+pagedown" }, anticlockwise = { keys = "shift+pageup" } }
+press = { keys = "ctrl+0" }
+
+[profiles.knobs.left]
+label = "Undo"
+turn = { clockwise = { keys = "ctrl+shift+z" }, anticlockwise = { keys = "ctrl+z" } }
+
+[profiles.knobs.right]
+label = "Zoom"
+turn = { clockwise = { keys = "ctrl+=" }, anticlockwise = { keys = "ctrl+-" } }

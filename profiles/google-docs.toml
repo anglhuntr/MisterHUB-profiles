@@ -1,0 +1,50 @@
+# Google Docs in a browser. Suggest and Edit switch between suggesting changes and making them.
+# Find tool searches all of Docs' menus.
+# Source: Google Docs Editors Help, "Keyboard shortcuts for Google Docs" (December 2026).
+[[profiles]]
+name = "Google Docs"
+icon = "tabler-filled:file-text"
+base = "Base"
+apps = ["chrome: Google Docs", "msedge: Google Docs", "firefox: Google Docs", "brave: Google Docs", "opera: Google Docs", "vivaldi: Google Docs"]
+
+[profiles.keypad]
+key_color = "#0E141F"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#4285F4"
+effect = "static"
+
+[[profiles.pages]]
+name = "Write"
+keys = [
+  { key = 0, color = "#3270D6", icon = "tabler:h-1", icon_color = "#FFFFFF", label = "Heading 1", action = { keys = "ctrl+alt+1" } },
+  { key = 1, color = "#4768D4", icon = "tabler:h-2", icon_color = "#FFFFFF", label = "Heading 2", action = { keys = "ctrl+alt+2" } },
+  { key = 2, color = "#5660D0", icon = "tabler:pilcrow", icon_color = "#FFFFFF", label = "Normal", action = { keys = "ctrl+alt+0" } },
+  { key = 3, color = "#6258CA", icon = "tabler-filled:list", icon_color = "#FFFFFF", label = "Bullets", action = { keys = "ctrl+shift+8" } },
+  { key = 4, color = "#6C51C2", icon = "tabler:list-numbers", icon_color = "#FFFFFF", label = "Numbers", action = { keys = "ctrl+shift+7" } },
+  { key = 5, color = "#4A66D3", icon = "tabler-filled:list-check", icon_color = "#FFFFFF", label = "Checklist", action = { keys = "ctrl+shift+9" } },
+  { key = 6, color = "#585FCE", icon = "link", icon_color = "#FFFFFF", label = "Link", action = { keys = "ctrl+k" } },
+  { key = 7, color = "#6457C8", icon = "tabler:message-plus", icon_color = "#FFFFFF", label = "Comment", action = { keys = "ctrl+alt+m" } },
+  { key = 8, color = "#6E4FC1", icon = "search", icon_color = "#FFFFFF", label = "Find tool", action = { keys = "alt+/" } },
+  { key = 9, color = "#7648B8", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Review"
+keys = [
+  { key = 0, color = "#3270D6", icon = "tabler-filled:file-diff", icon_color = "#FFFFFF", label = "Suggest", action = { keys = "ctrl+alt+shift+x" } },
+  { key = 1, color = "#4768D4", icon = "edit", icon_color = "#FFFFFF", label = "Edit", action = { keys = "ctrl+alt+shift+z" } },
+  { key = 2, color = "#5660D0", icon = "tabler:brush", icon_color = "#FFFFFF", label = "Copy style", action = { keys = "ctrl+alt+c" } },
+  { key = 3, color = "#6258CA", icon = "tabler-filled:paint", icon_color = "#FFFFFF", label = "Use style", action = { keys = "ctrl+alt+v" } },
+  { key = 4, color = "#6C51C2", icon = "tabler:clear-formatting", icon_color = "#FFFFFF", label = "Clear", action = { keys = "ctrl+\\" } },
+  { key = 5, color = "#4A66D3", icon = "tabler-filled:replace", icon_color = "#FFFFFF", label = "Replace", action = { keys = "ctrl+h" } },
+  { key = 6, color = "#585FCE", icon = "tabler:superscript", icon_color = "#FFFFFF", label = "Footnote", action = { keys = "ctrl+alt+f" } },
+  { key = 7, color = "#6457C8", icon = "tabler:numbers", icon_color = "#FFFFFF", label = "Words", action = { keys = "ctrl+shift+c" } },
+  { key = 8, color = "#6E4FC1", icon = "tabler:history", icon_color = "#FFFFFF", label = "Versions", action = { keys = "ctrl+alt+shift+h" } },
+  { key = 9, color = "#7648B8", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.knobs.right]
+label = "Undo"
+turn = { clockwise = { keys = "ctrl+shift+z" }, anticlockwise = { keys = "ctrl+z" } }

@@ -1,0 +1,68 @@
+# AutoCAD 2027. Pages 1 and 2, and Layers and Text on page 3, type a command's short name and
+# press Enter, such as L and Enter for a line, as AutoCAD has no shortcut for these. So press them with
+# the drawing in front and no command running. If you changed the aliases (acad.pgp), they follow yours.
+# The rest of page 3 is real shortcuts.
+# Sources: Autodesk's AutoCAD 2027 help, "Shortcut Keys Reference", for the shortcuts; for the short
+# names, two current lists that agree (iic.huce.edu.vn, from AutoCAD 2027's own file, and xlncad.com).
+[[profiles]]
+name = "AutoCAD"
+icon = "tabler:ruler-measure"
+base = "Base"
+apps = ["acad"]
+
+[profiles.keypad]
+key_color = "#1D0F11"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#D93A45"
+effect = "static"
+
+[[profiles.pages]]
+name = "Draw"
+keys = [
+  { key = 0, color = "#C43E45", icon = "tabler:line", icon_color = "#FFFFFF", label = "Line", action = { macro = [{ keys = "l" }, { keys = "enter" }] } },
+  { key = 1, color = "#C03A52", icon = "tabler:polygon", icon_color = "#FFFFFF", label = "Polyline", action = { macro = [{ keys = "p" }, { keys = "l" }, { keys = "enter" }] } },
+  { key = 2, color = "#BB365E", icon = "tabler:circle", icon_color = "#FFFFFF", label = "Circle", action = { macro = [{ keys = "c" }, { keys = "enter" }] } },
+  { key = 3, color = "#B4346A", icon = "tabler:rectangle", icon_color = "#FFFFFF", label = "Rectangle", action = { macro = [{ keys = "r" }, { keys = "e" }, { keys = "c" }, { keys = "enter" }] } },
+  { key = 4, color = "#AD3374", icon = "tabler:texture", icon_color = "#FFFFFF", label = "Hatch", action = { macro = [{ keys = "h" }, { keys = "enter" }] } },
+  { key = 5, color = "#BF3954", icon = "cut", icon_color = "#FFFFFF", label = "Trim", action = { macro = [{ keys = "t" }, { keys = "r" }, { keys = "enter" }] } },
+  { key = 6, color = "#B93661", icon = "tabler:box-margin", icon_color = "#FFFFFF", label = "Offset", action = { macro = [{ keys = "o" }, { keys = "enter" }] } },
+  { key = 7, color = "#B3346C", icon = "tabler:arrows-move", icon_color = "#FFFFFF", label = "Move", action = { macro = [{ keys = "m" }, { keys = "enter" }] } },
+  { key = 8, color = "#AB3377", icon = "tabler-filled:copy", icon_color = "#FFFFFF", label = "Copy", action = { macro = [{ keys = "c" }, { keys = "o" }, { keys = "enter" }] } },
+  { key = 9, color = "#A33280", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Modify"
+keys = [
+  { key = 0, color = "#C43E45", icon = "tabler:rotate-clockwise", icon_color = "#FFFFFF", label = "Rotate", action = { macro = [{ keys = "r" }, { keys = "o" }, { keys = "enter" }] } },
+  { key = 1, color = "#C03A52", icon = "tabler:resize", icon_color = "#FFFFFF", label = "Scale", action = { macro = [{ keys = "s" }, { keys = "c" }, { keys = "enter" }] } },
+  { key = 2, color = "#BB365E", icon = "tabler:flip-vertical", icon_color = "#FFFFFF", label = "Mirror", action = { macro = [{ keys = "m" }, { keys = "i" }, { keys = "enter" }] } },
+  { key = 3, color = "#B4346A", icon = "tabler:arrows-horizontal", icon_color = "#FFFFFF", label = "Stretch", action = { macro = [{ keys = "s" }, { keys = "enter" }] } },
+  { key = 4, color = "#AD3374", icon = "tabler:arrow-bar-to-right", icon_color = "#FFFFFF", label = "Extend", action = { macro = [{ keys = "e" }, { keys = "x" }, { keys = "enter" }] } },
+  { key = 5, color = "#BF3954", icon = "tabler:border-corner-rounded", icon_color = "#FFFFFF", label = "Fillet", action = { macro = [{ keys = "f" }, { keys = "enter" }] } },
+  { key = 6, color = "#B93661", icon = "tabler:arrows-join", icon_color = "#FFFFFF", label = "Join", action = { macro = [{ keys = "j" }, { keys = "enter" }] } },
+  { key = 7, color = "#B3346C", icon = "tabler:arrows-maximize", icon_color = "#FFFFFF", label = "Explode", action = { macro = [{ keys = "x" }, { keys = "enter" }] } },
+  { key = 8, color = "#AB3377", icon = "tabler:brush", icon_color = "#FFFFFF", label = "Match", action = { macro = [{ keys = "m" }, { keys = "a" }, { keys = "enter" }] } },
+  { key = 9, color = "#A33280", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Settings"
+keys = [
+  { key = 0, color = "#C43E45", icon = "tabler-filled:magnet", icon_color = "#FFFFFF", label = "Obj snap", action = { keys = "f3" } },
+  { key = 1, color = "#C03A52", icon = "tabler:angle", icon_color = "#FFFFFF", label = "Ortho", action = { keys = "f8" } },
+  { key = 2, color = "#BB365E", icon = "tabler-filled:compass", icon_color = "#FFFFFF", label = "Polar", action = { keys = "f10" } },
+  { key = 3, color = "#B4346A", icon = "tabler:focus-2", icon_color = "#FFFFFF", label = "Tracking", action = { keys = "f11" } },
+  { key = 4, color = "#AD3374", icon = "tabler:forms", icon_color = "#FFFFFF", label = "Input", action = { keys = "f12" } },
+  { key = 5, color = "#BF3954", icon = "tabler-filled:list-details", icon_color = "#FFFFFF", label = "Properties", action = { keys = "ctrl+1" } },
+  { key = 6, color = "#B93661", icon = "tabler:repeat", icon_color = "#FFFFFF", label = "Repeat", action = { keys = "ctrl+j" } },
+  { key = 7, color = "#B3346C", icon = "tabler-filled:stack-2", icon_color = "#FFFFFF", label = "Layers", action = { macro = [{ keys = "l" }, { keys = "a" }, { keys = "enter" }] } },
+  { key = 8, color = "#AB3377", icon = "tabler:typography", icon_color = "#FFFFFF", label = "Text", action = { macro = [{ keys = "t" }, { keys = "enter" }] } },
+  { key = 9, color = "#A33280", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Undo"
+turn = { clockwise = { keys = "ctrl+y" }, anticlockwise = { keys = "ctrl+z" } }

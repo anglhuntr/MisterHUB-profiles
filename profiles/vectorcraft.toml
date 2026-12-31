@@ -1,0 +1,55 @@
+# VectorCraft's default shortcuts. The tool letters type text while you are editing type.
+# Test builds of VectorCraft change often: these keys are from version 0.27, late December 2026.
+# Source: VectorCraft's own source code (catalog.rs, commands.rs and ui_commands.rs).
+[[profiles]]
+name = "VectorCraft"
+icon = "tabler:vector-spline"
+base = "Base"
+apps = ["vectorcraft"]
+
+[profiles.keypad]
+key_color = "#21100C"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#E8573F"
+effect = "static"
+
+[[profiles.pages]]
+name = "Draw"
+keys = [
+  { key = 0, color = "#C4422D", icon = "tabler-filled:pointer", icon_color = "#FFFFFF", label = "Select", action = { keys = "v" } },
+  { key = 1, color = "#C13C3D", icon = "tabler:pointer-plus", icon_color = "#FFFFFF", label = "Direct", action = { keys = "a" } },
+  { key = 2, color = "#BD374B", icon = "tabler:vector-bezier", icon_color = "#FFFFFF", label = "Pen", action = { keys = "p" } },
+  { key = 3, color = "#B83358", icon = "tabler-filled:pencil", icon_color = "#FFFFFF", label = "Pencil", action = { keys = "n" } },
+  { key = 4, color = "#B23063", icon = "tabler:typography", icon_color = "#FFFFFF", label = "Type", action = { keys = "t" } },
+  { key = 5, color = "#C03B40", icon = "tabler-filled:rectangle", icon_color = "#FFFFFF", label = "Rectangle", action = { keys = "m" } },
+  { key = 6, color = "#BC364E", icon = "tabler-filled:circle", icon_color = "#FFFFFF", label = "Ellipse", action = { keys = "l" } },
+  { key = 7, color = "#B7325A", icon = "tabler-filled:layers-union", icon_color = "#FFFFFF", label = "Builder", action = { keys = "shift+m" } },
+  { key = 8, color = "#B13065", icon = "tabler:color-picker", icon_color = "#FFFFFF", label = "Dropper", action = { keys = "i" } },
+  { key = 9, color = "#AA2F70", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Arrange"
+keys = [
+  { key = 0, color = "#C4422D", icon = "tabler-filled:box-multiple", icon_color = "#FFFFFF", label = "Group", action = { keys = "ctrl+g" } },
+  { key = 1, color = "#C13C3D", icon = "tabler:unlink", icon_color = "#FFFFFF", label = "Ungroup", action = { keys = "ctrl+shift+g" } },
+  { key = 2, color = "#BD374B", icon = "tabler:stack-front", icon_color = "#FFFFFF", label = "To front", action = { keys = "ctrl+shift+]" } },
+  { key = 3, color = "#B83358", icon = "tabler:stack-back", icon_color = "#FFFFFF", label = "To back", action = { keys = "ctrl+shift+[" } },
+  { key = 4, color = "#B23063", icon = "tabler:layers-intersect", icon_color = "#FFFFFF", label = "Clip mask", action = { keys = "ctrl+7" } },
+  { key = 5, color = "#C03B40", icon = "tabler:arrows-join", icon_color = "#FFFFFF", label = "Join", action = { keys = "ctrl+j" } },
+  { key = 6, color = "#BC364E", icon = "tabler-filled:lock", icon_color = "#FFFFFF", label = "Lock", action = { keys = "ctrl+2" } },
+  { key = 7, color = "#B7325A", icon = "tabler-filled:artboard", icon_color = "#FFFFFF", label = "Artboard", action = { keys = "shift+o" } },
+  { key = 8, color = "#B13065", icon = "tabler:file-export", icon_color = "#FFFFFF", label = "Export", action = { keys = "ctrl+alt+e" } },
+  { key = 9, color = "#AA2F70", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Zoom"
+turn = { clockwise = { keys = "ctrl+=" }, anticlockwise = { keys = "ctrl+-" } }
+press = { keys = "ctrl+0" }
+
+[profiles.knobs.right]
+label = "Undo"
+turn = { clockwise = { keys = "ctrl+shift+z" }, anticlockwise = { keys = "ctrl+z" } }

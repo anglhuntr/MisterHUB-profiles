@@ -1,0 +1,61 @@
+# LightCraft's default shortcuts. Copy edits and Paste edits carry the look from one photo to the next.
+# With the Crop panel open, X turns the crop round instead of rejecting the photo.
+# Test builds of LightCraft change often: these keys are from version 0.24, late December 2026.
+# Source: LightCraft's own source code (ui_commands.rs, shortcuts.rs and the engine commands).
+[[profiles]]
+name = "LightCraft"
+icon = "tabler-filled:aperture"
+base = "Base"
+apps = ["lightcraft"]
+
+[profiles.keypad]
+key_color = "#1D1608"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#F2A516"
+effect = "static"
+
+[[profiles.pages]]
+name = "Cull"
+keys = [
+  { key = 0, color = "#AA6100", icon = "tabler-filled:flag", icon_color = "#FFFFFF", label = "Pick", action = { keys = "p" } },
+  { key = 1, color = "#AD5900", icon = "tabler:flag-off", icon_color = "#FFFFFF", label = "Reject", action = { keys = "x" } },
+  { key = 2, color = "#AF5000", icon = "tabler:flag-question", icon_color = "#FFFFFF", label = "Unflag", action = { keys = "u" } },
+  { key = 3, color = "#B14800", icon = "tabler-filled:layout-grid", icon_color = "#FFFFFF", label = "Grid", action = { keys = "g" } },
+  { key = 4, color = "#B14000", icon = "tabler-filled:photo", icon_color = "#FFFFFF", label = "Detail", action = { keys = "d" } },
+  { key = 5, color = "#AE5700", icon = "tabler-filled:columns-2", icon_color = "#FFFFFF", label = "Compare", action = { keys = "shift+c" } },
+  { key = 6, color = "#B04F00", icon = "tabler-filled:adjustments-horizontal", icon_color = "#FFFFFF", label = "Edit", action = { keys = "e" } },
+  { key = 7, color = "#B14700", icon = "tabler-filled:wand", icon_color = "#FFFFFF", label = "Auto", action = { keys = "shift+a" } },
+  { key = 8, color = "#B03F00", icon = "tabler:crop", icon_color = "#FFFFFF", label = "Crop", action = { keys = "c" } },
+  { key = 9, color = "#AF3819", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Edit"
+keys = [
+  { key = 0, color = "#AA6100", icon = "tabler:flip-vertical", icon_color = "#FFFFFF", label = "Before", action = { keys = "y" } },
+  { key = 1, color = "#AD5900", icon = "tabler-filled:mask", icon_color = "#FFFFFF", label = "Masks", action = { keys = "m" } },
+  { key = 2, color = "#AF5000", icon = "tabler-filled:bandage", icon_color = "#FFFFFF", label = "Remove", action = { keys = "h" } },
+  { key = 3, color = "#B14800", icon = "copy", icon_color = "#FFFFFF", label = "Copy edits", action = { keys = "ctrl+c" } },
+  { key = 4, color = "#B14000", icon = "tabler-filled:clipboard", icon_color = "#FFFFFF", label = "Paste edits", action = { keys = "ctrl+v" } },
+  { key = 5, color = "#AE5700", icon = "tabler:history", icon_color = "#FFFFFF", label = "Previous", action = { keys = "ctrl+alt+v" } },
+  { key = 6, color = "#B04F00", icon = "tabler-filled:copy-plus", icon_color = "#FFFFFF", label = "Version", action = { keys = "ctrl+shift+s" } },
+  { key = 7, color = "#C62828", icon = "refresh", icon_color = "#FFFFFF", label = "Reset", action = { keys = "ctrl+shift+r" }, confirm = true },
+  { key = 8, color = "#B03F00", icon = "tabler:file-export", icon_color = "#FFFFFF", label = "Export", action = { keys = "shift+e" } },
+  { key = 9, color = "#AF3819", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Photos"
+turn = { clockwise = { keys = "right" }, anticlockwise = { keys = "left" } }
+press = { keys = "z" }
+
+[profiles.knobs.left]
+label = "Undo"
+turn = { clockwise = { keys = "ctrl+shift+z" }, anticlockwise = { keys = "ctrl+z" } }
+
+[profiles.knobs.right]
+label = "Zoom"
+turn = { clockwise = { keys = "ctrl+=" }, anticlockwise = { keys = "ctrl+-" } }
+press = { keys = "ctrl+0" }

@@ -1,0 +1,49 @@
+# EVE Online's default shortcuts. Windows open and close with the same key. Drones calls them back to
+# the bay. CCP's EULA bars macros and stored keystrokes that play faster than you could: each key here
+# is one shortcut, pressed once.
+# The game's own keys are game hotkeys: each pressed by its place on the keyboard and held a moment.
+# Save clip, Shot and Record are Windows' own (Game Bar) and work in any game.
+# Sources: EVE University's wiki and Gamepressure, which agree on these.
+[[profiles]]
+name = "EVE Online"
+icon = "tabler-filled:satellite"
+base = "Base"
+apps = ["exefile"]
+
+[profiles.keypad]
+key_color = "#0B1418"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#3FA7B5"
+effect = "static"
+
+[[profiles.pages]]
+name = "Windows"
+keys = [
+  { key = 0, color = "#028491", icon = "tabler-filled:package", icon_color = "#FFFFFF", label = "Inventory", action = { game_keys = "alt+c" } },
+  { key = 1, color = "#087F95", icon = "tabler-filled:adjustments", icon_color = "#FFFFFF", label = "Fitting", action = { game_keys = "alt+f" } },
+  { key = 2, color = "#147B97", icon = "tabler-filled:chart-candle", icon_color = "#FFFFFF", label = "Market", action = { game_keys = "alt+r" } },
+  { key = 3, color = "#1F7699", icon = "tabler:building-warehouse", icon_color = "#FFFFFF", label = "Assets", action = { game_keys = "alt+t" } },
+  { key = 4, color = "#29719A", icon = "tabler-filled:briefcase", icon_color = "#FFFFFF", label = "Agency", action = { game_keys = "alt+m" } },
+  { key = 5, color = "#0B7E95", icon = "tabler:radar-2", icon_color = "#FFFFFF", label = "D-scan", action = { game_keys = "alt+d" } },
+  { key = 6, color = "#167A98", icon = "tabler-filled:satellite", icon_color = "#FFFFFF", label = "Probes", action = { game_keys = "alt+p" } },
+  { key = 7, color = "#217599", icon = "tabler-filled:school", icon_color = "#FFFFFF", label = "Skills", action = { game_keys = "alt+x" } },
+  { key = 8, color = "#2B709A", icon = "tabler-filled:map", icon_color = "#FFFFFF", label = "Map", action = { game_keys = "f10" } },
+  { key = 9, color = "#346B9A", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Ship"
+keys = [
+  { key = 0, color = "#028491", icon = "stop", icon_color = "#FFFFFF", label = "Stop ship", action = { game_keys = "ctrl+space" } },
+  { key = 1, color = "#087F95", icon = "tabler:route", icon_color = "#FFFFFF", label = "Autopilot", action = { game_keys = "ctrl+s" } },
+  { key = 2, color = "#147B97", icon = "tabler:chart-radar", icon_color = "#FFFFFF", label = "Tactical", action = { game_keys = "ctrl+d" } },
+  { key = 3, color = "#1F7699", icon = "tabler-filled:radar", icon_color = "#FFFFFF", label = "Scan", action = { game_keys = "v" } },
+  { key = 4, color = "#29719A", icon = "tabler:drone", icon_color = "#FFFFFF", label = "Drones", action = { game_keys = "shift+r" } },
+  { key = 5, color = "#0B7E95", icon = "refresh", icon_color = "#FFFFFF", label = "Reload", action = { game_keys = "ctrl+r" } },
+  { key = 6, color = "#167A98", icon = "tabler-filled:map-pin", icon_color = "#FFFFFF", label = "Save spot", action = { game_keys = "ctrl+b" } },
+  { key = 7, color = "#217599", icon = "tabler:eye-off", icon_color = "#FFFFFF", label = "Hide UI", action = { game_keys = "ctrl+f9" } },
+  { key = 8, color = "#2B709A", icon = "tabler:history", icon_color = "#FFFFFF", label = "Save clip", action = { keys = "win+alt+g" } },
+  { key = 9, color = "#346B9A", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]

@@ -52,16 +52,17 @@ for (const e of index) {
     if (!known) bad(`no icon called "${name}"`);
   }
   let combos = 0;
-  for (const [, kind, a, b] of text.matchAll(/\b(keys|game_keys) = (?:"([^"]*)"|'([^']*)')/g)) {
+  for (const [, kind, a, b] of text.matchAll(/\b(keys|game_keys|hold_keys) = (?:"([^"]*)"|'([^']*)')/g)) {
     combos++;
     const combo = a !== undefined ? JSON.parse(`"${a}"`) : b;
     const wrong = combo.split('+').filter((k) => !isKey(k.trim().toLowerCase()));
     if (wrong.length) bad(`${kind} "${combo}": no key called "${wrong.join('", "')}"`);
   }
   // Every shortcut was read, however it's written.
-  if (combos !== [...text.matchAll(/\b(keys|game_keys) = [^\[\s]/g)].length)
+  if (combos !== [...text.matchAll(/\b(keys|game_keys|hold_keys) = [^\[\s]/g)].length)
     bad("a shortcut this check can't read");
   if (!text.startsWith('#')) bad('no comment at the top saying where the shortcuts come from');
+  if (e.logo && !e.logo.startsWith('https://')) bad('"logo" must be an https address');
   if (!e.source) bad('no "source" in index.json');
   if (/^\s*(style|gauge)\s*=/m.test(text)) bad('leave out "style" and "gauge"');
   text.split(/^\[\[profiles\.pages\]\]/m).slice(1).forEach((page, i) => {

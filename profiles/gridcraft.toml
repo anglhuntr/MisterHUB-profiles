@@ -1,0 +1,55 @@
+# GridCraft, ArtCraft's open-source spreadsheet. It comes as nightly test builds that change often;
+# made for version 0.20.0 (31 December 2026). Not tested in the app itself.
+# The keys work with the grid in front, not while you type in a cell.
+# Source: GridCraft's own source code (github.com/storytold/gridcraft, commit 5b4f12c).
+[[profiles]]
+name = "GridCraft"
+icon = "tabler-filled:table"
+base = "Base"
+apps = ["gridcraft"]
+
+[profiles.keypad]
+key_color = "#0D1A13"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#1F9D55"
+effect = "static"
+
+[[profiles.pages]]
+name = "Cells"
+keys = [
+  { key = 0, color = "#008C45", icon = "tabler:sum", icon_color = "#FFFFFF", label = "AutoSum", action = { keys = "alt+=" } },
+  { key = 1, color = "#008B52", icon = "tabler:math-function", icon_color = "#FFFFFF", label = "Function", action = { keys = "shift+f3" } },
+  { key = 2, color = "#00895D", icon = "tabler:arrow-bar-to-down", icon_color = "#FFFFFF", label = "Fill down", action = { keys = "ctrl+d" } },
+  { key = 3, color = "#008667", icon = "tabler-filled:bolt", icon_color = "#FFFFFF", label = "Flash fill", action = { keys = "ctrl+e" } },
+  { key = 4, color = "#008371", icon = "tabler:table-plus", icon_color = "#FFFFFF", label = "Table", action = { keys = "ctrl+t" } },
+  { key = 5, color = "#008B54", icon = "tabler-filled:filter", icon_color = "#FFFFFF", label = "Filter", action = { keys = "ctrl+shift+l" } },
+  { key = 6, color = "#00895F", icon = "tabler-filled:calendar", icon_color = "#FFFFFF", label = "Today", action = { keys = "ctrl+;" } },
+  { key = 7, color = "#00866A", icon = "tabler-filled:adjustments", icon_color = "#FFFFFF", label = "Format", action = { keys = "ctrl+1" } },
+  { key = 8, color = "#008373", icon = "tabler:chart-bar", icon_color = "#FFFFFF", label = "Chart", action = { keys = "alt+f1" } },
+  { key = 9, color = "#007F7C", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "More"
+keys = [
+  { key = 0, color = "#008C45", icon = "tabler-filled:clock", icon_color = "#FFFFFF", label = "Time now", action = { keys = "ctrl+shift+;" } },
+  { key = 1, color = "#008B52", icon = "tabler:currency-dollar", icon_color = "#FFFFFF", label = "Currency", action = { keys = "ctrl+shift+4" } },
+  { key = 2, color = "#00895D", icon = "tabler:percentage", icon_color = "#FFFFFF", label = "Percent", action = { keys = "ctrl+shift+5" } },
+  { key = 3, color = "#008667", icon = "tabler-filled:sparkles", icon_color = "#FFFFFF", label = "Analysis", action = { keys = "ctrl+q" } },
+  { key = 4, color = "#008371", icon = "tabler:message-plus", icon_color = "#FFFFFF", label = "Note", action = { keys = "shift+f2" } },
+  { key = 5, color = "#008B54", icon = "tabler-filled:box-multiple", icon_color = "#FFFFFF", label = "Group", action = { keys = "alt+shift+right" } },
+  { key = 6, color = "#00895F", icon = "tabler-filled:bookmark", icon_color = "#FFFFFF", label = "Names", action = { keys = "ctrl+f3" } },
+  { key = 7, color = "#00866A", icon = "tabler:code", icon_color = "#FFFFFF", label = "Formulas", action = { keys = "ctrl+`" } },
+  { key = 8, color = "#008373", icon = "save", icon_color = "#FFFFFF", label = "Save", action = { keys = "ctrl+s" } },
+  { key = 9, color = "#007F7C", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Sheets"
+turn = { clockwise = { keys = "ctrl+pagedown" }, anticlockwise = { keys = "ctrl+pageup" } }
+
+[profiles.knobs.right]
+label = "Zoom"
+turn = { clockwise = { keys = "ctrl+alt+=" }, anticlockwise = { keys = "ctrl+alt+-" } }

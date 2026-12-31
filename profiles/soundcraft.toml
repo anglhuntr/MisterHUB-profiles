@@ -1,0 +1,60 @@
+# SoundCraft's default shortcuts. Arm, Mute and Solo act on the selected tracks. No key here is a
+# single letter. Marker opens a small window: its OK button adds the marker.
+# Test builds of SoundCraft change often: these keys are from version 0.21, late December 2026.
+# Source: SoundCraft's own source code (shortcuts.rs and the engine commands).
+[[profiles]]
+name = "SoundCraft"
+icon = "tabler:wave-saw-tool"
+base = "Base"
+apps = ["soundcraft"]
+
+[profiles.keypad]
+key_color = "#07191D"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#14A9C4"
+effect = "static"
+
+[[profiles.pages]]
+name = "Record"
+keys = [
+  { key = 0, color = "#00859F", icon = "play", icon_color = "#FFFFFF", label = "Play", action = { keys = "space" } },
+  { key = 1, color = "#007FA3", icon = "record", icon_color = "#FFFFFF", label = "Record", action = { keys = "f12" } },
+  { key = 2, color = "#007AA5", icon = "tabler-filled:player-skip-back", icon_color = "#FFFFFF", label = "To start", action = { keys = "home" } },
+  { key = 3, color = "#0374A7", icon = "tabler:repeat", icon_color = "#FFFFFF", label = "Loop", action = { keys = "ctrl+shift+l" } },
+  { key = 4, color = "#206FA8", icon = "tabler-filled:map-pin", icon_color = "#FFFFFF", label = "Marker", action = { keys = "enter" } },
+  { key = 5, color = "#007EA3", icon = "mic", icon_color = "#FFFFFF", label = "Arm", action = { keys = "shift+r" } },
+  { key = 6, color = "#0079A6", icon = "mute", icon_color = "#FFFFFF", label = "Mute", action = { keys = "shift+m" } },
+  { key = 7, color = "#0B73A7", icon = "headphones", icon_color = "#FFFFFF", label = "Solo", action = { keys = "shift+s" } },
+  { key = 8, color = "#246DA8", icon = "mixer", icon_color = "#FFFFFF", label = "Mix/Edit", action = { keys = "ctrl+=" } },
+  { key = 9, color = "#3268A7", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Edit"
+keys = [
+  { key = 0, color = "#00859F", icon = "cut", icon_color = "#FFFFFF", label = "Split", action = { keys = "ctrl+e" } },
+  { key = 1, color = "#007FA3", icon = "tabler-filled:bandage", icon_color = "#FFFFFF", label = "Heal", action = { keys = "ctrl+h" } },
+  { key = 2, color = "#007AA5", icon = "tabler:crop", icon_color = "#FFFFFF", label = "Trim", action = { keys = "ctrl+t" } },
+  { key = 3, color = "#0374A7", icon = "tabler:ease-in-out", icon_color = "#FFFFFF", label = "Fades", action = { keys = "ctrl+f" } },
+  { key = 4, color = "#206FA8", icon = "copy", icon_color = "#FFFFFF", label = "Duplicate", action = { keys = "ctrl+d" } },
+  { key = 5, color = "#007EA3", icon = "tabler:volume-off", icon_color = "#FFFFFF", label = "Mute clip", action = { keys = "ctrl+m" } },
+  { key = 6, color = "#0079A6", icon = "tabler:hand-finger", icon_color = "#FFFFFF", label = "Smart tool", action = { keys = "ctrl+7" } },
+  { key = 7, color = "#0B73A7", icon = "tabler:playlist-add", icon_color = "#FFFFFF", label = "New track", action = { keys = "ctrl+shift+n" } },
+  { key = 8, color = "#246DA8", icon = "tabler:file-export", icon_color = "#FFFFFF", label = "Bounce", action = { keys = "ctrl+alt+b" } },
+  { key = 9, color = "#3268A7", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Zoom"
+turn = { clockwise = { keys = "ctrl+]" }, anticlockwise = { keys = "ctrl+[" } }
+press = { keys = "alt+a" }
+
+[profiles.knobs.left]
+label = "Markers"
+turn = { clockwise = { keys = "alt+." }, anticlockwise = { keys = "alt+," } }
+
+[profiles.knobs.right]
+label = "Undo"
+turn = { clockwise = { keys = "ctrl+shift+z" }, anticlockwise = { keys = "ctrl+z" } }

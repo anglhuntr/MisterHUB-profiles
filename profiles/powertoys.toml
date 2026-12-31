@@ -1,0 +1,49 @@
+# Microsoft PowerToys, from any app: its utilities work everywhere, so turn the hub to this profile
+# by hand. Each key needs its utility on in PowerToys' settings. A new install has these on: Command
+# Palette, Color Picker, Always On Top, FancyZones, Screen Ruler and Mouse Highlighter. Turn these on
+# yourself: Text Extractor, Advanced Paste (Paste as, Plain), Light Switch (Theme), Workspaces,
+# Crop And Lock (Crop), Mouse Jump, Shortcut Guide, Power Display and ZoomIt (Zoom, Draw,
+# Record). Crop makes a small live view of a part of the window in front.
+# Source: PowerToys 0.103's own source code (default shortcuts) and Microsoft's documentation.
+[[profiles]]
+name = "PowerToys"
+icon = "tabler:tools"
+base = "Base"
+
+[profiles.keypad]
+key_color = "#0D181C"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#2AA7C9"
+effect = "static"
+
+[[profiles.pages]]
+name = "Tools"
+keys = [
+  { key = 0, color = "#1F87B8", icon = "tabler:command", icon_color = "#FFFFFF", label = "Palette", action = { keys = "win+alt+space" } },
+  { key = 1, color = "#3E7FBA", icon = "tabler:color-picker", icon_color = "#FFFFFF", label = "Color", action = { keys = "win+shift+c" } },
+  { key = 2, color = "#5176BC", icon = "tabler:text-recognition", icon_color = "#FFFFFF", label = "Copy text", action = { keys = "win+shift+t" } },
+  { key = 3, color = "#5E6DBF", icon = "tabler-filled:clipboard-plus", icon_color = "#FFFFFF", label = "Paste as", action = { keys = "win+shift+v" } },
+  { key = 4, color = "#6A63C1", icon = "tabler-filled:clipboard-text", icon_color = "#FFFFFF", label = "Plain", action = { keys = "win+ctrl+alt+v" } },
+  { key = 5, color = "#427DBB", icon = "tabler-filled:pin", icon_color = "#FFFFFF", label = "On top", action = { keys = "win+ctrl+t" } },
+  { key = 6, color = "#5474BD", icon = "tabler-filled:layout-board-split", icon_color = "#FFFFFF", label = "Zones", action = { keys = "win+shift+`" } },
+  { key = 7, color = "#616BBF", icon = "tabler-filled:ruler-2", icon_color = "#FFFFFF", label = "Ruler", action = { keys = "win+ctrl+shift+m" } },
+  { key = 8, color = "#6C61C1", icon = "tabler:sun-moon", icon_color = "#FFFFFF", label = "Theme", action = { keys = "win+ctrl+shift+d" } },
+  { key = 9, color = "#7556C3", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "More"
+keys = [
+  { key = 0, color = "#1F87B8", icon = "tabler-filled:briefcase", icon_color = "#FFFFFF", label = "Spaces", action = { keys = "win+ctrl+`" } },
+  { key = 1, color = "#3E7FBA", icon = "tabler:crop", icon_color = "#FFFFFF", label = "Crop", action = { keys = "win+ctrl+shift+t" } },
+  { key = 2, color = "#5176BC", icon = "tabler-filled:pointer", icon_color = "#FFFFFF", label = "Highlight", action = { keys = "win+shift+h" } },
+  { key = 3, color = "#5E6DBF", icon = "mouse", icon_color = "#FFFFFF", label = "Jump", action = { keys = "win+shift+d" } },
+  { key = 4, color = "#6A63C1", icon = "keyboard", icon_color = "#FFFFFF", label = "Guide", action = { keys = "win+shift+/" } },
+  { key = 5, color = "#427DBB", icon = "brightness", icon_color = "#FFFFFF", label = "Displays", action = { keys = "win+ctrl+shift+p" } },
+  { key = 6, color = "#5474BD", icon = "zoom-in", icon_color = "#FFFFFF", label = "Zoom", action = { keys = "ctrl+1" } },
+  { key = 7, color = "#616BBF", icon = "tabler-filled:pencil", icon_color = "#FFFFFF", label = "Draw", action = { keys = "ctrl+2" } },
+  { key = 8, color = "#6C61C1", icon = "record", icon_color = "#FFFFFF", label = "Record", action = { keys = "ctrl+5" } },
+  { key = 9, color = "#7556C3", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]

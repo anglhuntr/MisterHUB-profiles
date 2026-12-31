@@ -1,0 +1,56 @@
+# WhatsApp for Windows, the app from the Microsoft Store. WhatsApp Web in a browser has other keys, so
+# it isn't here. Reply, Forward and Star are for the message you've selected, and Lock needs the
+# app lock on. Voice starts recording a voice message.
+# Source: WhatsApp Help Center, "About keyboard shortcuts", Windows (December 2026).
+[[profiles]]
+name = "WhatsApp"
+icon = "tabler-filled:message-circle"
+base = "Base"
+apps = ["whatsapp.root", "whatsapp"]
+
+[profiles.keypad]
+key_color = "#0B1912"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#25D366"
+effect = "static"
+
+[[profiles.pages]]
+name = "Chats"
+keys = [
+  { key = 0, color = "#008E37", icon = "tabler:message-plus", icon_color = "#FFFFFF", label = "New chat", action = { keys = "ctrl+alt+n" } },
+  { key = 1, color = "#008D47", icon = "search", icon_color = "#FFFFFF", label = "Search", action = { keys = "ctrl+alt+/" } },
+  { key = 2, color = "#008C55", icon = "tabler:list-search", icon_color = "#FFFFFF", label = "In chat", action = { keys = "ctrl+shift+f" } },
+  { key = 3, color = "#008962", icon = "tabler-filled:mail", icon_color = "#FFFFFF", label = "Unread", action = { keys = "ctrl+shift+u" } },
+  { key = 4, color = "#00866E", icon = "tabler:bell-off", icon_color = "#FFFFFF", label = "Mute", action = { keys = "ctrl+shift+m" } },
+  { key = 5, color = "#008D4A", icon = "tabler-filled:archive", icon_color = "#FFFFFF", label = "Archive", action = { keys = "ctrl+shift+a" } },
+  { key = 6, color = "#008B58", icon = "tabler-filled:pin", icon_color = "#FFFFFF", label = "Pin", action = { keys = "ctrl+alt+shift+p" } },
+  { key = 7, color = "#008964", icon = "tabler-filled:mood-smile", icon_color = "#FFFFFF", label = "Emoji", action = { keys = "ctrl+alt+e" } },
+  { key = 8, color = "#008670", icon = "tabler:paperclip", icon_color = "#FFFFFF", label = "Attach", action = { keys = "alt+a" } },
+  { key = 9, color = "#00827B", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Message"
+keys = [
+  { key = 0, color = "#008E37", icon = "tabler:corner-up-left", icon_color = "#FFFFFF", label = "Reply", action = { keys = "alt+r" } },
+  { key = 1, color = "#008D47", icon = "tabler:corner-up-right", icon_color = "#FFFFFF", label = "Forward", action = { keys = "ctrl+alt+d" } },
+  { key = 2, color = "#008C55", icon = "star", icon_color = "#FFFFFF", label = "Star", action = { keys = "alt+8" } },
+  { key = 3, color = "#008962", icon = "tabler-filled:pencil", icon_color = "#FFFFFF", label = "Edit last", action = { keys = "ctrl+up" } },
+  { key = 4, color = "#00866E", icon = "mic", icon_color = "#FFFFFF", label = "Voice", action = { keys = "ctrl+alt+shift+r" } },
+  { key = 5, color = "#008D4A", icon = "tabler:sticker", icon_color = "#FFFFFF", label = "Stickers", action = { keys = "ctrl+alt+s" } },
+  { key = 6, color = "#008B58", icon = "tabler:gif", icon_color = "#FFFFFF", label = "GIF", action = { keys = "ctrl+alt+g" } },
+  { key = 7, color = "#008964", icon = "info", icon_color = "#FFFFFF", label = "Chat info", action = { keys = "alt+i" } },
+  { key = 8, color = "#008670", icon = "lock", icon_color = "#FFFFFF", label = "Lock", action = { keys = "alt+l" } },
+  { key = 9, color = "#00827B", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Chats"
+turn = { clockwise = { keys = "ctrl+]" }, anticlockwise = { keys = "ctrl+[" } }
+
+[profiles.knobs.right]
+label = "Zoom"
+turn = { clockwise = { keys = "ctrl+=" }, anticlockwise = { keys = "ctrl+-" } }
+press = { keys = "ctrl+0" }

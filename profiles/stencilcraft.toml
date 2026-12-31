@@ -1,0 +1,57 @@
+# StencilCraft, ArtCraft's open-source app for cutting machines. Its makers say it isn't ready for users
+# yet: there are only nightly test builds and they change often. Made for version 0.1.2 (30 December
+# 2026), not tested in the app itself. Send only opens the send window, it doesn't start a cut.
+# The tools are single letters, so they work with the design in front, not while you type.
+# Source: StencilCraft's own source code (github.com/storytold/stencilcraft, commit cc18353).
+[[profiles]]
+name = "StencilCraft"
+icon = "cut"
+base = "Base"
+apps = ["stencilcraft"]
+
+[profiles.keypad]
+key_color = "#170E1B"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#8E35AA"
+effect = "static"
+
+[[profiles.pages]]
+name = "Tools"
+keys = [
+  { key = 0, color = "#9B4DB5", icon = "tabler-filled:pointer", icon_color = "#FFFFFF", label = "Select", action = { keys = "v" } },
+  { key = 1, color = "#A047A8", icon = "tabler:vector-spline", icon_color = "#FFFFFF", label = "Points", action = { keys = "a" } },
+  { key = 2, color = "#A5409A", icon = "tabler:vector-bezier", icon_color = "#FFFFFF", label = "Pen", action = { keys = "p" } },
+  { key = 3, color = "#A83A8B", icon = "tabler:rectangle", icon_color = "#FFFFFF", label = "Rectangle", action = { keys = "r" } },
+  { key = 4, color = "#AA347C", icon = "tabler:circle", icon_color = "#FFFFFF", label = "Ellipse", action = { keys = "o" } },
+  { key = 5, color = "#A145A5", icon = "tabler:typography", icon_color = "#FFFFFF", label = "Text", action = { keys = "t" } },
+  { key = 6, color = "#A63F97", icon = "tabler-filled:slice", icon_color = "#FFFFFF", label = "Knife", action = { keys = "k" } },
+  { key = 7, color = "#A93988", icon = "tabler:eraser", icon_color = "#FFFFFF", label = "Eraser", action = { keys = "e" } },
+  { key = 8, color = "#AB3378", icon = "tabler:photo-scan", icon_color = "#FFFFFF", label = "Trace", action = { keys = "i" } },
+  { key = 9, color = "#AC2D69", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Cut"
+keys = [
+  { key = 0, color = "#9B4DB5", icon = "tabler:file-import", icon_color = "#FFFFFF", label = "Import", action = { keys = "ctrl+shift+o" } },
+  { key = 1, color = "#A047A8", icon = "tabler-filled:layers-union", icon_color = "#FFFFFF", label = "Union", action = { keys = "ctrl+shift+w" } },
+  { key = 2, color = "#A5409A", icon = "tabler:layers-subtract", icon_color = "#FFFFFF", label = "Compound", action = { keys = "ctrl+e" } },
+  { key = 3, color = "#A83A8B", icon = "tabler:route", icon_color = "#FFFFFF", label = "Simplify", action = { keys = "ctrl+j" } },
+  { key = 4, color = "#AA347C", icon = "tabler-filled:copy", icon_color = "#FFFFFF", label = "Duplicate", action = { keys = "ctrl+d" } },
+  { key = 5, color = "#A145A5", icon = "tabler-filled:layout-grid", icon_color = "#FFFFFF", label = "Fill page", action = { keys = "ctrl+shift+f" } },
+  { key = 6, color = "#A63F97", icon = "tabler-filled:box-multiple", icon_color = "#FFFFFF", label = "Group", action = { keys = "ctrl+g" } },
+  { key = 7, color = "#A93988", icon = "save", icon_color = "#FFFFFF", label = "Save", action = { keys = "ctrl+s" } },
+  { key = 8, color = "#AB3378", icon = "tabler-filled:send", icon_color = "#FFFFFF", label = "Send", action = { keys = "ctrl+l" } },
+  { key = 9, color = "#AC2D69", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Zoom"
+turn = { clockwise = { keys = "ctrl+=" }, anticlockwise = { keys = "ctrl+-" } }
+press = { keys = "ctrl+0" }
+
+[profiles.knobs.right]
+label = "Undo"
+turn = { clockwise = { keys = "ctrl+y" }, anticlockwise = { keys = "ctrl+z" } }

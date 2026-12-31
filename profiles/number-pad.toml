@@ -1,0 +1,66 @@
+# A number pad for keyboards without one: all 15 keys, with Enter on the dial. The dial turns from
+# field to field. Page 2 has F13 to F24, which no keyboard has, so they never clash: set them as
+# hotkeys in other apps.
+# Source: standard Windows keys.
+[[profiles]]
+name = "Number pad"
+icon = "tabler:number-123"
+base = "Base"
+
+[profiles.keypad]
+key_color = "#0D1817"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#35B3A2"
+effect = "static"
+
+[[profiles.pages]]
+name = "Numbers"
+keys = [
+  { key = 0, color = "#008979", icon = "tabler:number-7", icon_color = "#FFFFFF", label = "", action = { keys = "num7" } },
+  { key = 1, color = "#008680", icon = "tabler:number-8", icon_color = "#FFFFFF", label = "", action = { keys = "num8" } },
+  { key = 2, color = "#008285", icon = "tabler:number-9", icon_color = "#FFFFFF", label = "", action = { keys = "num9" } },
+  { key = 3, color = "#007E8A", icon = "tabler:divide", icon_color = "#FFFFFF", label = "Divide", action = { keys = "/" } },
+  { key = 4, color = "#00798F", icon = "tabler-filled:x", icon_color = "#FFFFFF", label = "Times", action = { text = "*" } },
+  { key = 5, color = "#008581", icon = "tabler:number-4", icon_color = "#FFFFFF", label = "", action = { keys = "num4" } },
+  { key = 6, color = "#008186", icon = "tabler:number-5", icon_color = "#FFFFFF", label = "", action = { keys = "num5" } },
+  { key = 7, color = "#007D8B", icon = "tabler:number-6", icon_color = "#FFFFFF", label = "", action = { keys = "num6" } },
+  { key = 8, color = "#007890", icon = "tabler:minus", icon_color = "#FFFFFF", label = "Minus", action = { keys = "-" } },
+  { key = 9, color = "#007393", icon = "tabler-filled:plus", icon_color = "#FFFFFF", label = "Plus", action = { keys = "plus" } },
+  { key = 10, color = "#008087", icon = "tabler:number-1", icon_color = "#FFFFFF", label = "", action = { keys = "num1" } },
+  { key = 11, color = "#007C8C", icon = "tabler:number-2", icon_color = "#FFFFFF", label = "", action = { keys = "num2" } },
+  { key = 12, color = "#007790", icon = "tabler:number-3", icon_color = "#FFFFFF", label = "", action = { keys = "num3" } },
+  { key = 13, color = "#007294", icon = "tabler:number-0", icon_color = "#FFFFFF", label = "", action = { keys = "num0" } },
+  { key = 14, color = "#006D96", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "F keys", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "F keys"
+keys = [
+  { key = 0, color = "#008979", icon = "tabler-filled:keyboard", icon_color = "#FFFFFF", label = "F13", action = { keys = "f13" } },
+  { key = 1, color = "#008680", icon = "tabler-filled:keyboard", icon_color = "#FFFFFF", label = "F14", action = { keys = "f14" } },
+  { key = 2, color = "#008285", icon = "tabler-filled:keyboard", icon_color = "#FFFFFF", label = "F15", action = { keys = "f15" } },
+  { key = 3, color = "#007E8A", icon = "tabler-filled:keyboard", icon_color = "#FFFFFF", label = "F16", action = { keys = "f16" } },
+  { key = 4, color = "#00798F", icon = "tabler-filled:keyboard", icon_color = "#FFFFFF", label = "F17", action = { keys = "f17" } },
+  { key = 5, color = "#008581", icon = "tabler-filled:keyboard", icon_color = "#FFFFFF", label = "F18", action = { keys = "f18" } },
+  { key = 6, color = "#008186", icon = "tabler-filled:keyboard", icon_color = "#FFFFFF", label = "F19", action = { keys = "f19" } },
+  { key = 7, color = "#007D8B", icon = "tabler-filled:keyboard", icon_color = "#FFFFFF", label = "F20", action = { keys = "f20" } },
+  { key = 8, color = "#007890", icon = "tabler-filled:keyboard", icon_color = "#FFFFFF", label = "F21", action = { keys = "f21" } },
+  { key = 9, color = "#007393", icon = "tabler-filled:keyboard", icon_color = "#FFFFFF", label = "F22", action = { keys = "f22" } },
+  { key = 10, color = "#008087", icon = "tabler-filled:keyboard", icon_color = "#FFFFFF", label = "F23", action = { keys = "f23" } },
+  { key = 11, color = "#007C8C", icon = "tabler-filled:keyboard", icon_color = "#FFFFFF", label = "F24", action = { keys = "f24" } },
+  { key = 12, color = "#007790", icon = "tabler-filled:point", icon_color = "#FFFFFF", label = "Point", action = { keys = "." } },
+  { key = 13, color = "#007294", icon = "tabler-filled:backspace", icon_color = "#FFFFFF", label = "Backspace", action = { keys = "backspace" } },
+  { key = 14, color = "#006D96", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Enter"
+turn = { clockwise = { keys = "tab" }, anticlockwise = { keys = "shift+tab" } }
+press = { keys = "enter" }
+
+[profiles.knobs.left]
+label = "Erase"
+turn = { clockwise = { keys = "delete" }, anticlockwise = { keys = "backspace" } }
+press = { keys = "." }

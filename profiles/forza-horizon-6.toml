@@ -1,0 +1,57 @@
+# Forza Horizon 6, with its default keyboard keys. Option 1 to 4 pick an answer once ANNA or Forza
+# LINK is open. Rewind is also the game's ping. Look back and Horn last as long as you hold them.
+# Needs MisterHUB 0.4.0 or later.
+# The game's own keys are game hotkeys: each pressed by its place on the keyboard and held a moment.
+# Save clip, Shot and Record are Windows' own (Game Bar) and work in any game.
+# Sources: TechWiser's and Magic Game World's lists (May 2026), which agree on all of these.
+[[profiles]]
+name = "Forza Horizon 6"
+icon = "tabler-filled:car-suv"
+base = "Base"
+apps = ["ForzaHorizon6"]
+
+[profiles.keypad]
+key_color = "#1C0D16"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#E8408A"
+effect = "static"
+
+[[profiles.pages]]
+name = "Drive"
+keys = [
+  { key = 0, color = "#BE3E73", icon = "tabler-filled:map", icon_color = "#FFFFFF", label = "Map", action = { game_keys = "m" } },
+  { key = 1, color = "#BE3A63", icon = "tabler-filled:camera-rotate", icon_color = "#FFFFFF", label = "Camera", action = { game_keys = "tab" } },
+  { key = 2, color = "#BD3651", icon = "tabler:rewind-backward-10", icon_color = "#FFFFFF", label = "Rewind", action = { game_keys = "r" } },
+  { key = 3, color = "#BA343F", icon = "robot", icon_color = "#FFFFFF", label = "ANNA", action = { game_keys = "c" } },
+  { key = 4, color = "#B73429", icon = "people", icon_color = "#FFFFFF", label = "Forza LINK", action = { game_keys = "v" } },
+  { key = 5, color = "#BD395F", icon = "tabler-filled:photo", icon_color = "#FFFFFF", label = "Photo", action = { game_keys = "p" } },
+  { key = 6, color = "#BC364D", icon = "tabler-filled:eye", icon_color = "#FFFFFF", label = "Look back", action = { hold_keys = "down" } },
+  { key = 7, color = "#BA343B", icon = "tabler:speakerphone", icon_color = "#FFFFFF", label = "Horn", action = { hold_keys = "h" } },
+  { key = 8, color = "#B63424", icon = "tabler:chart-line", icon_color = "#FFFFFF", label = "Telemetry", action = { game_keys = "t" } },
+  { key = 9, color = "#B23400", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "More"
+keys = [
+  { key = 0, color = "#BE3E73", icon = "tabler:number-1", icon_color = "#FFFFFF", label = "Option 1", action = { game_keys = "1" } },
+  { key = 1, color = "#BE3A63", icon = "tabler:number-2", icon_color = "#FFFFFF", label = "Option 2", action = { game_keys = "2" } },
+  { key = 2, color = "#BD3651", icon = "tabler:number-3", icon_color = "#FFFFFF", label = "Option 3", action = { game_keys = "3" } },
+  { key = 3, color = "#BA343F", icon = "tabler:number-4", icon_color = "#FFFFFF", label = "Option 4", action = { game_keys = "4" } },
+  { key = 4, color = "#B73429", icon = "tabler-filled:car", icon_color = "#FFFFFF", label = "Roof", action = { game_keys = "g" } },
+  { key = 5, color = "#BD395F", icon = "tabler-filled:trophy", icon_color = "#FFFFFF", label = "Leaders", action = { game_keys = "l" } },
+  { key = 6, color = "#BC364D", icon = "tabler:history", icon_color = "#FFFFFF", label = "Save clip", action = { keys = "win+alt+g" } },
+  { key = 7, color = "#BA343B", icon = "tabler-filled:camera", icon_color = "#FFFFFF", label = "Shot", action = { keys = "win+alt+prtsc" } },
+  { key = 8, color = "#B63424", icon = "record", icon_color = "#FFFFFF", label = "Record", action = { keys = "win+alt+r" } },
+  { key = 9, color = "#B23400", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Radio"
+turn = { clockwise = { game_keys = "=" }, anticlockwise = { game_keys = "-" } }
+
+[profiles.knobs.left]
+label = "Telemetry"
+turn = { clockwise = { game_keys = "pageup" }, anticlockwise = { game_keys = "pagedown" } }

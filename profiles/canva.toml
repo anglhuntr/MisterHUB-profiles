@@ -1,0 +1,52 @@
+# Canva's editor, in its Windows app or a browser. The keys that add things are single letters, so
+# they work with the design in front, not while you type in a text box.
+# In a browser the profile comes by itself while the tab's title says Canva.
+# Source: Canva Help Center, "Canva keyboard shortcuts", Windows (December 2026).
+[[profiles]]
+name = "Canva"
+icon = "tabler-filled:palette"
+base = "Base"
+apps = ["canva", "chrome: Canva", "msedge: Canva", "firefox: Canva", "brave: Canva", "opera: Canva", "vivaldi: Canva"]
+
+[profiles.keypad]
+key_color = "#140F20"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#8B3DFF"
+effect = "static"
+
+[[profiles.pages]]
+name = "Add"
+keys = [
+  { key = 0, color = "#00A5B5", icon = "tabler:typography", icon_color = "#FFFFFF", label = "Text", action = { keys = "t" } },
+  { key = 1, color = "#3C96BF", icon = "tabler:rectangle", icon_color = "#FFFFFF", label = "Rectangle", action = { keys = "r" } },
+  { key = 2, color = "#5386C9", icon = "tabler:circle", icon_color = "#FFFFFF", label = "Circle", action = { keys = "c" } },
+  { key = 3, color = "#6274D2", icon = "tabler:line", icon_color = "#FFFFFF", label = "Line", action = { keys = "l" } },
+  { key = 4, color = "#6E60DA", icon = "tabler-filled:file-plus", icon_color = "#FFFFFF", label = "New page", action = { keys = "ctrl+enter" } },
+  { key = 5, color = "#4293C1", icon = "tabler-filled:copy", icon_color = "#FFFFFF", label = "Duplicate", action = { keys = "ctrl+d" } },
+  { key = 6, color = "#5682CA", icon = "tabler:stack-front", icon_color = "#FFFFFF", label = "To front", action = { keys = "ctrl+alt+]" } },
+  { key = 7, color = "#6570D3", icon = "tabler:stack-back", icon_color = "#FFFFFF", label = "To back", action = { keys = "ctrl+alt+[" } },
+  { key = 8, color = "#705BDB", icon = "tabler-filled:bolt", icon_color = "#FFFFFF", label = "Actions", action = { keys = "ctrl+e" } },
+  { key = 9, color = "#7941E3", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Arrange"
+keys = [
+  { key = 0, color = "#00A5B5", icon = "tabler-filled:box-multiple", icon_color = "#FFFFFF", label = "Group", action = { keys = "ctrl+g" } },
+  { key = 1, color = "#3C96BF", icon = "lock", icon_color = "#FFFFFF", label = "Lock", action = { keys = "alt+shift+l" } },
+  { key = 2, color = "#5386C9", icon = "tabler-filled:stack-2", icon_color = "#FFFFFF", label = "Layers", action = { keys = "alt+1" } },
+  { key = 3, color = "#6274D2", icon = "tabler-filled:layout-grid", icon_color = "#FFFFFF", label = "Tidy up", action = { keys = "alt+shift+t" } },
+  { key = 4, color = "#6E60DA", icon = "tabler:brush", icon_color = "#FFFFFF", label = "Copy style", action = { keys = "ctrl+alt+c" } },
+  { key = 5, color = "#4293C1", icon = "tabler-filled:paint", icon_color = "#FFFFFF", label = "Use style", action = { keys = "ctrl+alt+v" } },
+  { key = 6, color = "#5682CA", icon = "tabler:message-plus", icon_color = "#FFFFFF", label = "Comment", action = { keys = "ctrl+alt+n" } },
+  { key = 7, color = "#6570D3", icon = "tabler:grid-dots", icon_color = "#FFFFFF", label = "Grid view", action = { keys = "ctrl+alt+3" } },
+  { key = 8, color = "#705BDB", icon = "tabler-filled:presentation", icon_color = "#FFFFFF", label = "Present", action = { keys = "ctrl+alt+p" } },
+  { key = 9, color = "#7941E3", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.knobs.right]
+label = "Zoom"
+turn = { clockwise = { keys = "ctrl+=" }, anticlockwise = { keys = "ctrl+-" } }
+press = { keys = "ctrl+alt+0" }

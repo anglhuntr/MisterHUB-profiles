@@ -32,6 +32,52 @@
       "license": "MIT"
     },
     {
+      "id": "powertoys",
+      "name": "PowerToys",
+      "title": "Microsoft PowerToys",
+      "about": "Command Palette, color picker, text from the screen, plain paste, always on top, zones, ruler and dark mode, with workspaces, crop, zoom, draw and record on page 2. Each needs its utility on in PowerToys.",
+      "file": "profiles/powertoys.toml",
+      "sha256": "93e89f39ab28bd3e10b604e3422d207015915de531e510c33a6b312d1fa3c2db",
+      "apps": [],
+      "icon": "tabler:tools",
+      "tested": false,
+      "group": "Everyday",
+      "kind": "app",
+      "source": "PowerToys' source code and Microsoft's documentation",
+      "license": "MIT",
+      "logo": "https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHM0OYfiFeMI2p9MWie0CvL99U4GA1gf6_kayTt_kBblFwHwo8BW8JXlqfnYxKPmmBRY0umJKt.GQbXbqRe3O0.MtuCu4tTPJYQMQpW9uKEjz9lTrpwueKjaz_4c79XGqX4uXEeGD8BD7zHYZo8JfAkI-&format=png&w=128&h=128"
+    },
+    {
+      "id": "emoji",
+      "name": "Emoji",
+      "title": "Emoji",
+      "about": "Types the emoji people use most, in any app: thumbs up, laugh, heart, fire, party and more, with Windows' own emoji panel for the rest.",
+      "file": "profiles/emoji.toml",
+      "sha256": "09ed472ad3dab0170b510e3e46ce5e14bc81eb3c72c79742fcefc9fea114addb",
+      "apps": [],
+      "icon": "tabler-filled:mood-smile",
+      "tested": false,
+      "group": "Everyday",
+      "kind": "app",
+      "source": "Unicode, and Windows' own shortcut",
+      "license": "MIT"
+    },
+    {
+      "id": "number-pad",
+      "name": "Number pad",
+      "title": "Number pad and F13 to F24",
+      "about": "A full number pad for keyboards without one, with Enter on the dial, and F13 to F24 on page 2 to use as hotkeys in any app.",
+      "file": "profiles/number-pad.toml",
+      "sha256": "12d15d1bf5316a6136d81045fa85dfe116fedf12a4de053dfaa0dbf569ac50c5",
+      "apps": [],
+      "icon": "tabler:number-123",
+      "tested": false,
+      "group": "Everyday",
+      "kind": "app",
+      "source": "Standard Windows keys",
+      "license": "MIT"
+    },
+    {
       "id": "claude",
       "name": "Claude",
       "title": "Claude for Windows",
@@ -44,6 +90,54 @@
       "group": "Everyday",
       "kind": "app",
       "source": "Anthropic's desktop documentation",
+      "license": "MIT",
+      "logo": "https://store-images.s-microsoft.com/image/apps.30934.14623156318197416.2222a6d2-32ae-4c91-9e73-03b27916ae1e.0da2813b-92de-4dd6-bc9a-ac80136881cc?w=128&h=128"
+    },
+    {
+      "id": "chatgpt",
+      "name": "ChatGPT",
+      "title": "ChatGPT",
+      "about": "New chat, switch chats, find, sidebar, model, effort, projects and full view, with quick chat, temporary chats, pin, rename and archive for the Windows app on page 2. The dial changes chat.",
+      "file": "profiles/chatgpt.toml",
+      "sha256": "42c1a84f8e9dd1a03a76600a4fc2ee60f23b89dea8ec977b96c50cf0e8a616b4",
+      "apps": ["chatgpt", "chrome: ChatGPT", "msedge: ChatGPT", "firefox: ChatGPT", "brave: ChatGPT", "opera: ChatGPT", "vivaldi: ChatGPT"],
+      "icon": "tabler-filled:message-chatbot",
+      "tested": false,
+      "group": "Everyday",
+      "kind": "app",
+      "source": "OpenAI's documentation for the app, ai-toolbox.co for the website",
+      "license": "MIT",
+      "logo": "https://store-images.s-microsoft.com/image/apps.25486.14314868180609929.d43036af-4b49-4b9b-9813-b08bb6f34d9d.2677a83c-7089-494b-8392-4863e281b6b9?w=128&h=128"
+    },
+    {
+      "id": "tradingview",
+      "name": "TradingView",
+      "title": "TradingView",
+      "about": "Indicators, trend, horizontal and vertical lines, Fibonacci, rectangles and hiding drawings, with date, log, percent and watchlist on page 2. The dial moves the chart. Nothing here trades.",
+      "file": "profiles/tradingview.toml",
+      "sha256": "46db051fed2a42d5a4e34139969421e6891edcd8bed3b324a7029f9ed50fa91e",
+      "apps": ["tradingview"],
+      "icon": "tabler-filled:chart-candle",
+      "tested": false,
+      "group": "Everyday",
+      "kind": "app",
+      "source": "TradingView's charts documentation",
+      "license": "MIT",
+      "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d5/cd/d1/d5cdd1a5-2cc8-b54a-038d-254face18a48/AppIcon-0-0-1x_U007epad-0-11-0-0-0-0-0-85-220.png/128x128bb.png"
+    },
+    {
+      "id": "ai-prompts",
+      "name": "AI prompts",
+      "title": "AI prompts",
+      "about": "Types ready-made prompts into any AI chat: summarize, explain, rewrite, shorten, translate, check, plan and more. Nothing is sent until you press Send.",
+      "file": "profiles/ai-prompts.toml",
+      "sha256": "a6b0d0bfc9090fe5c847892ff5ec953f5a47e1119c01dcfc653f96b2525c94df",
+      "apps": [],
+      "icon": "tabler-filled:message-chatbot",
+      "tested": false,
+      "group": "Everyday",
+      "kind": "app",
+      "source": "Prompts written for this profile",
       "license": "MIT"
     },
     {
@@ -59,7 +153,8 @@
       "group": "Calls",
       "kind": "app",
       "source": "Microsoft's Teams shortcut article",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHHFT949fUipzkiFOBH3fAiZZUCdYojwUyX2aTonS1aIwMrx6NUIsHfUHSLzjGJFxxi87FXbfaqfqVR.HAnzNbchdxTrX6oTHYnKJYGjY.uNRLC1xtHwTCnBNHfwM.TY69WKyCTG.bjYnwWsp6KkJsEM-&format=png&w=128&h=128"
     },
     {
       "id": "zoom",
@@ -74,7 +169,8 @@
       "group": "Calls",
       "kind": "app",
       "source": "Zoom's hot keys article",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHM0OYfiFeMI2p9MWie0CvL99U4GA1gf6_kayTt_kBblFwHwo8BW8JXlqfnYxKPmmBfLf9EetALaWlLDJdgfp14FAtJl7mHqbui.GtMR8.6yyQL7UbLxCNSp1wsDDsGUUFjMsqHN0Qxr8_ApNmb7EhpI-&format=png&w=128&h=128"
     },
     {
       "id": "meet",
@@ -89,7 +185,8 @@
       "group": "Calls",
       "kind": "app",
       "source": "Google Meet Help",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7e/28/21/7e28215c-e20b-2932-3713-f37b64998171/meet_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/128x128bb.png"
     },
     {
       "id": "discord",
@@ -104,7 +201,8 @@
       "group": "Calls",
       "kind": "app",
       "source": "Hongkiat's and Tutorial Tactic's shortcut lists, where they agree",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHM0OYfiFeMI2p9MWie0CvL99U4GA1gf6_kayTt_kBblFwHwo8BW8JXlqfnYxKPmmBevsdZpJiIhrXJKvOSYipsYbqdUBBn6r6Hb.keWYwuyu5QJ84NCtr5ij3JMrlPglnBeeDch3kJBTCQneZnfl9dA-&format=png&w=128&h=128"
     },
     {
       "id": "slack",
@@ -119,7 +217,40 @@
       "group": "Calls",
       "kind": "app",
       "source": "Slack Help Center",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://store-images.s-microsoft.com/image/apps.42903.9007199266520068.549693d0-8fb2-40a9-8093-3f6709ddc1cc.e3d16d17-f700-4f2d-984e-2b19d76ad3ad?w=128&h=128"
+    },
+    {
+      "id": "whatsapp",
+      "name": "WhatsApp",
+      "title": "WhatsApp",
+      "about": "New chat, search, unread, mute, archive, pin, emoji and attachments, with reply, forward, star, edit, voice messages and lock on page 2. The dial changes chat.",
+      "file": "profiles/whatsapp.toml",
+      "sha256": "55cff8092c383cdfe2980fd98b6a55d99532eb6b426f4a640c3b35d6aed94ace",
+      "apps": ["whatsapp.root", "whatsapp"],
+      "icon": "tabler-filled:message-circle",
+      "tested": false,
+      "group": "Calls",
+      "kind": "app",
+      "source": "WhatsApp Help Center",
+      "license": "MIT",
+      "logo": "https://store-images.s-microsoft.com/image/apps.8453.13655054093851568.4a371b72-2ce8-4bdb-9d83-be49894d3fa0.7f3687b9-847d-4f86-bb5c-c73259e2b38e?w=128&h=128"
+    },
+    {
+      "id": "telegram",
+      "name": "Telegram",
+      "title": "Telegram Desktop",
+      "about": "Search, saved messages, archive, contacts, attach and voice messages, with call, mic and camera. The dial changes chat and the left knob changes folder.",
+      "file": "profiles/telegram.toml",
+      "sha256": "f3552a5a6441bc31ca308748b021e88acfc5719e54e8f3836b2baa4d4507bb84",
+      "apps": ["telegram"],
+      "icon": "tabler-filled:send",
+      "tested": false,
+      "group": "Calls",
+      "kind": "app",
+      "source": "Telegram Desktop's source code and wiki",
+      "license": "MIT",
+      "logo": "https://store-images.s-microsoft.com/image/apps.28846.14473651905739879.7f43362d-1933-408d-9e83-d87d2265f4cf.a6be247d-0433-4b8a-ad2f-536e801f6b61?w=128&h=128"
     },
     {
       "id": "word",
@@ -134,7 +265,8 @@
       "group": "Office",
       "kind": "app",
       "source": "Microsoft's Word shortcut article",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/82/98/c4/8298c492-0570-71c7-eb6c-08182a87acea/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-0-0-0-85-220.png/128x128bb.png"
     },
     {
       "id": "excel",
@@ -149,7 +281,8 @@
       "group": "Office",
       "kind": "app",
       "source": "Microsoft's Excel shortcut article",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4d/ef/d5/4defd553-6098-40e4-631c-f97f3736608d/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-0-0-0-85-220.png/128x128bb.png"
     },
     {
       "id": "powerpoint",
@@ -164,7 +297,8 @@
       "group": "Office",
       "kind": "app",
       "source": "Microsoft's PowerPoint shortcut articles",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bf/34/28/bf3428b6-3856-d847-0bcb-15aacc34e3a4/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-0-0-0-85-220.png/128x128bb.png"
     },
     {
       "id": "outlook",
@@ -179,7 +313,24 @@
       "group": "Office",
       "kind": "app",
       "source": "Microsoft's Outlook shortcut article",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://store-images.s-microsoft.com/image/apps.48677.14374512070697751.25968c71-506c-4ac6-a02b-fe78a2531693.f9d2f800-68e5-43b1-b22c-d1d094d5ce47?w=128&h=128"
+    },
+    {
+      "id": "gmail",
+      "name": "Gmail",
+      "title": "Gmail",
+      "about": "Compose, reply, forward, archive, unread, star and search, with snooze, move, label, tasks and undo on page 2. The dial goes through mails. Gmail's keyboard shortcuts must be on in its settings.",
+      "file": "profiles/gmail.toml",
+      "sha256": "54546a155059b79f6a5d52120fb3fd50a36611ca161ad81707070613c9b68ecd",
+      "apps": ["chrome: Gmail", "msedge: Gmail", "firefox: Gmail", "brave: Gmail", "opera: Gmail", "vivaldi: Gmail"],
+      "icon": "tabler-filled:mail",
+      "tested": false,
+      "group": "Office",
+      "kind": "app",
+      "source": "Gmail Help",
+      "license": "MIT",
+      "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/e8/97/1ce897e9-f41e-1997-be2c-7e59182a76ea/gmail_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/128x128bb.png"
     },
     {
       "id": "onenote",
@@ -194,7 +345,8 @@
       "group": "Office",
       "kind": "app",
       "source": "Microsoft's OneNote shortcut article",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHHFT949fUipzkiFOBH3fAiZZUCdYojwUyX2aTonS1aIwMrx6NUIsHfUHSLzjGJFxxoSyrqp5dbqOAqvr8vOzXwB76Q8SbEv7tW2yfKHtyqA1CZfQBsus2k0qWJlAsYox2NEnElKuyN.qwSGNeep2uU8-&format=png&w=128&h=128"
     },
     {
       "id": "notion",
@@ -209,7 +361,8 @@
       "group": "Office",
       "kind": "app",
       "source": "Notion's shortcut page",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHM0OYfiFeMI2p9MWie0CvL99U4GA1gf6_kayTt_kBblFwHwo8BW8JXlqfnYxKPmmBUDu2rz06EjlN1L8I9rDKxNCg2IGGbTjQOO.5uaFqsF_8iCTEsh1tMbIuCdEmsQoq1218ttC.RegNjfGzkysuHc-&format=png&w=128&h=128"
     },
     {
       "id": "obsidian",
@@ -224,7 +377,8 @@
       "group": "Office",
       "kind": "app",
       "source": "Obsidian's help and release notes",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0b/c3/41/0bc341ca-42ac-313e-c1ad-3acfc46a1a83/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/128x128bb.png"
     },
     {
       "id": "acrobat",
@@ -239,7 +393,8 @@
       "group": "Office",
       "kind": "app",
       "source": "Adobe's Acrobat shortcut page",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHHFT949fUipzkiFOBH3fAiZZUCdYojwUyX2aTonS1aIwMrx6NUIsHfUHSLzjGJFxxlyvkTw3vm8lDHAT6SkekwFtJyLq_TDqXnEnGnY2OpOj2HmG8gVRUuvstjzOaFjSdKWOuXCw7gfWk4zFjlDKK5Y-&format=png&w=128&h=128"
     },
     {
       "id": "foxit",
@@ -254,7 +409,24 @@
       "group": "Office",
       "kind": "app",
       "source": "defkey.com and Foxit's own list for PDF Editor",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHM0OYfiFeMI2p9MWie0CvL99U4GA1gf6_kayTt_kBblFwHwo8BW8JXlqfnYxKPmmBTuhe3y__RCMTX6VQQ6dJnhpX481vbUrXMNbBBJrbUqFZG9TSjNQV1o3auIE9qHoGdrz1bHpRPGgE_q9erLQYkA-&format=png&w=128&h=128"
+    },
+    {
+      "id": "pdfcraft",
+      "name": "PdfCraft",
+      "title": "PdfCraft",
+      "about": "Find, go to a page, comments, fit and read mode, with bookmarks, split view, rulers and tool search on page 2. The dial turns the pages.",
+      "file": "profiles/pdfcraft.toml",
+      "sha256": "8ed28cbc3ae00780519e97f889351364d21b80f4102d5a95d0d9f0246e838129",
+      "apps": ["pdfcraft"],
+      "icon": "tabler:file-type-pdf",
+      "tested": false,
+      "group": "Office",
+      "kind": "app",
+      "source": "PdfCraft's own source code",
+      "license": "MIT",
+      "logo": "https://raw.githubusercontent.com/storytold/pdfcraft/main/assets/app-icon/pdfcraft.ico"
     },
     {
       "id": "libreoffice-writer",
@@ -269,7 +441,8 @@
       "group": "Office",
       "kind": "app",
       "source": "LibreOffice's own shortcut file",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://store-images.s-microsoft.com/image/apps.48748.14123721299929786.484b8fb2-ec4e-4d7c-be78-c54f9498f460.68e66935-566a-49ee-ab05-21e1e82f7019?w=128&h=128"
     },
     {
       "id": "libreoffice-calc",
@@ -284,7 +457,8 @@
       "group": "Office",
       "kind": "app",
       "source": "LibreOffice's own shortcut file",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://store-images.s-microsoft.com/image/apps.48748.14123721299929786.484b8fb2-ec4e-4d7c-be78-c54f9498f460.68e66935-566a-49ee-ab05-21e1e82f7019?w=128&h=128"
     },
     {
       "id": "libreoffice-impress",
@@ -299,7 +473,88 @@
       "group": "Office",
       "kind": "app",
       "source": "LibreOffice's own shortcut file",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://store-images.s-microsoft.com/image/apps.48748.14123721299929786.484b8fb2-ec4e-4d7c-be78-c54f9498f460.68e66935-566a-49ee-ab05-21e1e82f7019?w=128&h=128"
+    },
+    {
+      "id": "wordcraft",
+      "name": "WordCraft",
+      "title": "WordCraft",
+      "about": "Bold, headings, bullets, links, comments and tracked changes, with spelling, read aloud, word count and page breaks on page 2. The right knob sets the font size.",
+      "file": "profiles/wordcraft.toml",
+      "sha256": "a9a56d5046aef475d2f1ae6c6e0c0e95ab6dba7a9ce60a7d057d48fa6b52c37b",
+      "apps": ["wordcraft"],
+      "icon": "tabler:typography",
+      "tested": false,
+      "group": "Office",
+      "kind": "app",
+      "source": "WordCraft's own source code",
+      "license": "MIT",
+      "logo": "https://raw.githubusercontent.com/storytold/wordcraft/main/assets/app-icon/wordcraft.ico"
+    },
+    {
+      "id": "gridcraft",
+      "name": "GridCraft",
+      "title": "GridCraft",
+      "about": "AutoSum, functions, fill, tables, filters, today's date and charts, with number formats, groups and names on page 2. The dial goes from sheet to sheet.",
+      "file": "profiles/gridcraft.toml",
+      "sha256": "1b04c25f792da54e98a6c97be7db32978946d9aead7e8dcf74b8799f10ad2e3e",
+      "apps": ["gridcraft"],
+      "icon": "tabler-filled:table",
+      "tested": false,
+      "group": "Office",
+      "kind": "app",
+      "source": "GridCraft's own source code",
+      "license": "MIT",
+      "logo": "https://raw.githubusercontent.com/storytold/gridcraft/main/assets/app-icon/gridcraft.ico"
+    },
+    {
+      "id": "deckcraft",
+      "name": "DeckCraft",
+      "title": "DeckCraft",
+      "about": "Start the show, black or white screen, laser, pen and all slides, with new slide, group, order and format painter on page 2. The dial goes through the slides.",
+      "file": "profiles/deckcraft.toml",
+      "sha256": "ec769432f5d4acef50c915e06fc97ba39182c73cf4224fc7bfeb34ba88044fd9",
+      "apps": ["deckcraft"],
+      "icon": "tabler-filled:presentation",
+      "tested": false,
+      "group": "Office",
+      "kind": "app",
+      "source": "DeckCraft's own source code",
+      "license": "MIT",
+      "logo": "https://raw.githubusercontent.com/storytold/deckcraft/main/assets/app-icon/deckcraft.ico"
+    },
+    {
+      "id": "google-docs",
+      "name": "Google Docs",
+      "title": "Google Docs",
+      "about": "Headings, lists, links, comments and the tool finder, with suggesting, format painter, word count, footnotes and version history on page 2. The right knob undoes and redoes.",
+      "file": "profiles/google-docs.toml",
+      "sha256": "aee20c42d23f6d212abfe79dfec7ce98bc36cb4bf73b0ef94878b8279dd1f05b",
+      "apps": ["chrome: Google Docs", "msedge: Google Docs", "firefox: Google Docs", "brave: Google Docs", "opera: Google Docs", "vivaldi: Google Docs"],
+      "icon": "tabler-filled:file-text",
+      "tested": false,
+      "group": "Office",
+      "kind": "app",
+      "source": "Google Docs Editors Help",
+      "license": "MIT",
+      "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/87/55/87/87558771-2947-362c-b5c8-d6724c2f4b42/docs_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/128x128bb.png"
+    },
+    {
+      "id": "google-sheets",
+      "name": "Google Sheets",
+      "title": "Google Sheets",
+      "about": "Pick, insert and remove rows, paste values, fill down, currency, percent, borders and find and replace, with tables, comments, dates and versions on page 2. The dial changes sheet.",
+      "file": "profiles/google-sheets.toml",
+      "sha256": "b5a17a7e5de1d4d5e9aa316741f61283c7eb279321f698ecb32f5969ec5b2c12",
+      "apps": ["chrome: Google Sheets", "msedge: Google Sheets", "firefox: Google Sheets", "brave: Google Sheets", "opera: Google Sheets", "vivaldi: Google Sheets"],
+      "icon": "tabler-filled:table",
+      "tested": false,
+      "group": "Office",
+      "kind": "app",
+      "source": "Google Docs Editors Help",
+      "license": "MIT",
+      "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7c/fc/ec/7cfcecca-79c9-58f7-d307-84d151801a89/sheets_2026q3_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/128x128bb.png"
     },
     {
       "id": "browsers",
@@ -329,7 +584,8 @@
       "group": "Browsers",
       "kind": "app",
       "source": "Microsoft's Edge shortcut article",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHHFT949fUipzkiFOBH3fAiZZUCdYojwUyX2aTonS1aIwMrx6NUIsHfUHSLzjGJFxxnhbAKvZT06Ee1TnhVHXwv8bCV1yiNuvvt7kj56j3e7IKM1nN5oXKljZdJ67mjum54jkpW5DzceH0PrakbmZsRg-&format=png&w=128&h=128"
     },
     {
       "id": "firefox",
@@ -344,7 +600,8 @@
       "group": "Browsers",
       "kind": "app",
       "source": "Mozilla's Firefox shortcut article",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://store-images.s-microsoft.com/image/apps.7279.14473293538384797.bcb417dc-ffbe-444e-9589-e6a25f04ad52.156eed19-aa35-4e69-96a7-c11abd7f887d?w=128&h=128"
     },
     {
       "id": "code",
@@ -359,7 +616,8 @@
       "group": "Developer",
       "kind": "app",
       "source": "VS Code's default keybindings",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHHFT949fUipzkiFOBH3fAiZZUCdYojwUyX2aTonS1aIwMrx6NUIsHfUHSLzjGJFxxj7kCzMIlSC20SNjaJf9GmESvWFqgy6FNrwzWSIu2lzePyWSz8zg09RAX43OFexidzEE3_7l3auaKk4w9ktJdqg-&format=png&w=128&h=128"
     },
     {
       "id": "notepad-plus-plus",
@@ -374,7 +632,8 @@
       "group": "Developer",
       "kind": "app",
       "source": "Notepad++'s own source",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://raw.githubusercontent.com/notepad-plus-plus/notepad-plus-plus/master/PowerEditor/src/icons/npp.ico"
     },
     {
       "id": "terminal",
@@ -389,7 +648,8 @@
       "group": "Developer",
       "kind": "app",
       "source": "Microsoft Learn, Windows Terminal actions",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://store-images.s-microsoft.com/image/apps.8232.13926773940052066.8978812d-6c65-429b-835d-2cecd178e2d7.7cb2976d-0593-49c3-8ab7-8bce4a09d750?w=128&h=128"
     },
     {
       "id": "visual-studio",
@@ -404,7 +664,8 @@
       "group": "Developer",
       "kind": "app",
       "source": "Microsoft Learn, Visual Studio default shortcuts",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHM0OYfiFeMI2p9MWie0CvL99U4GA1gf6_kayTt_kBblFwHwo8BW8JXlqfnYxKPmmBQk4Fgd0cYavEztNLFcVkRBRvOZ40AdH17uQXVRXdtvNuXjTF6d4SVvTokMOzHlFurktQtIwTW_ULiDeOD9ge8Q-&format=png&w=128&h=128"
     },
     {
       "id": "jetbrains",
@@ -419,7 +680,8 @@
       "group": "Developer",
       "kind": "app",
       "source": "JetBrains' default Windows keymap",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHHFT949fUipzkiFOBH3fAiZZUCdYojwUyX2aTonS1aIwMrx6NUIsHfUHSLzjGJFxxqDhpdDKIR6lnN3qVUuYD8NChNah97nbA.Sp9a0yQTX2Z8wiiIW0ztWhCVc8zGnLHQQnPT5E9d9GH2v91zJ2SnE-&format=png&w=128&h=128"
     },
     {
       "id": "unreal",
@@ -449,7 +711,8 @@
       "group": "Developer",
       "kind": "app",
       "source": "VMware Workstation's own menus and Broadcom's documentation",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Vmware_workstation_16_icon.svg/120px-Vmware_workstation_16_icon.svg.png"
     },
     {
       "id": "music",
@@ -479,7 +742,8 @@
       "group": "Video and audio",
       "kind": "app",
       "source": "VideoLAN wiki hotkeys table",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHHFT949fUipzkiFOBH3fAiZZUCdYojwUyX2aTonS1aIwMrx6NUIsHfUHSLzjGJFxxiJK_HEPrjdesdyeQIKBd8CBvNetP6BxGK.pnI6V6UrP..SFKuYcvjaTTLsMfla_EO_Eyc658MMDVP0xiKCnUoo-&format=png&w=128&h=128"
     },
     {
       "id": "obs",
@@ -494,7 +758,8 @@
       "group": "Video and audio",
       "kind": "app",
       "source": "obs-websocket 5 protocol",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHHFT949fUipzkiFOBH3fAiZZUCdYojwUyX2aTonS1aIwMrx6NUIsHfUHSLzjGJFxxrAWesIFQqd_JTUGW7KWQr7AR7Cn9Ot_rAi9b3kuQ61iMGsalz3VOwI1kYsPLoYMJfDsSWkJhj5eu9msG9losv0-&format=png&w=128&h=128"
     },
     {
       "id": "premiere",
@@ -509,7 +774,40 @@
       "group": "Video and audio",
       "kind": "app",
       "source": "Adobe's Premiere Pro shortcut page",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/04/78/c8/0478c8ca-2238-9fde-42fd-2bb4b38f7dc5/AppIcon_Premiere-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/128x128bb.png"
+    },
+    {
+      "id": "filmcraft",
+      "name": "FilmCraft",
+      "title": "FilmCraft",
+      "about": "Play, mark, cut, trim to the playhead and ripple delete, with tools, speed, render and export on page 2. The dial steps through frames.",
+      "file": "profiles/filmcraft.toml",
+      "sha256": "a921efb8a0815cfa321f62d34a2d5f593beafb533092f74c082fcf6cdd4d75a3",
+      "apps": ["filmcraft"],
+      "icon": "tabler-filled:movie",
+      "tested": false,
+      "group": "Video and audio",
+      "kind": "app",
+      "source": "FilmCraft's source code",
+      "license": "MIT",
+      "logo": "https://raw.githubusercontent.com/storytold/filmcraft/main/assets/app-icon/filmcraft.ico"
+    },
+    {
+      "id": "capcut",
+      "name": "CapCut",
+      "title": "CapCut for Windows",
+      "about": "Play, split, trim to the playhead, close gaps, text, import and export, with split mode, magnet, snapping, keyframes, speed and crop on page 2. The dial steps through frames.",
+      "file": "profiles/capcut.toml",
+      "sha256": "eab5f3215a796114843e4f6f8f3d3d305d75cf1896a109654ddabd09bd5a99a6",
+      "apps": ["capcut"],
+      "icon": "tabler:cut",
+      "tested": false,
+      "group": "Video and audio",
+      "kind": "app",
+      "source": "CapCut's desktop guide",
+      "license": "MIT",
+      "logo": "https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHHFT949fUipzkiFOBH3fAiZZUCdYojwUyX2aTonS1aIwMrx6NUIsHfUHSLzjGJFxxtHdRB6xk71KqOPxE23.XPhFiQ2SlSX2VvvUdw82s1_RsTneEX2CAoz65ctARTmdNZVjBru1uDspzS4cKzePSoU-&format=png&w=128&h=128"
     },
     {
       "id": "resolve",
@@ -524,7 +822,8 @@
       "group": "Video and audio",
       "kind": "app",
       "source": "Current shortcut lists that agree, and Blackmagic's older sheet",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bd/73/d2/bd73d2ae-48de-bf19-5a9f-4c1e812a562c/Resolve.png/128x128bb.png"
     },
     {
       "id": "kdenlive",
@@ -539,7 +838,8 @@
       "group": "Video and audio",
       "kind": "app",
       "source": "Kdenlive's source and handbook",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://raw.githubusercontent.com/KDE/kdenlive/master/data/icons/128-apps-kdenlive.png"
     },
     {
       "id": "after-effects",
@@ -554,7 +854,40 @@
       "group": "Video and audio",
       "kind": "app",
       "source": "Adobe's After Effects shortcut page",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Adobe_After_Effects_CC_2026_icon.svg/120px-Adobe_After_Effects_CC_2026_icon.svg.png"
+    },
+    {
+      "id": "effectcraft",
+      "name": "EffectCraft",
+      "title": "EffectCraft",
+      "about": "Preview, new layers, pre-compose, split, trim and easy ease, with layer properties, the graph and render on page 2. The dial steps through frames.",
+      "file": "profiles/effectcraft.toml",
+      "sha256": "28be2a80e6545c27860cb0d1c972af66eda0de516715fd1d011aed36c2825905",
+      "apps": ["effectcraft"],
+      "icon": "tabler-filled:sparkles",
+      "tested": false,
+      "group": "Video and audio",
+      "kind": "app",
+      "source": "EffectCraft's source code",
+      "license": "MIT",
+      "logo": "https://raw.githubusercontent.com/storytold/effectcraft/main/assets/app-icon/effectcraft.ico"
+    },
+    {
+      "id": "anicraft",
+      "name": "AniCraft",
+      "title": "AniCraft",
+      "about": "Play, frames, keyframes, symbols and onion skin, with drawing tools and publishing on page 2. The dial steps through frames.",
+      "file": "profiles/anicraft.toml",
+      "sha256": "e3b109fc5657f58ec7b9cb959bbf50a31c329d189eee0fdbe3b0d1bfff239e91",
+      "apps": ["anicraft"],
+      "icon": "tabler:run",
+      "tested": false,
+      "group": "Video and audio",
+      "kind": "app",
+      "source": "AniCraft's source code",
+      "license": "MIT",
+      "logo": "https://raw.githubusercontent.com/storytold/anicraft/main/assets/app-icon/anicraft.ico"
     },
     {
       "id": "audacity",
@@ -569,7 +902,24 @@
       "group": "Video and audio",
       "kind": "app",
       "source": "Audacity manual",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHHFT949fUipzkiFOBH3fAiZZUCdYojwUyX2aTonS1aIwMrx6NUIsHfUHSLzjGJFxxseQJV573Uwugf0POF9I45AgBZCoRDv1Ao18BKtk5JEsW3z4AXNh8RKMuM_VkFI6I8j2uinhZr4lE3TRlkpdgu8-&format=png&w=128&h=128"
+    },
+    {
+      "id": "soundcraft",
+      "name": "SoundCraft",
+      "title": "SoundCraft",
+      "about": "Play, record, loop, markers, arm, mute and solo, with splitting, fades, new tracks and bounce on page 2. The dial zooms.",
+      "file": "profiles/soundcraft.toml",
+      "sha256": "eaf21d35dd1aff5f03cdea1f9e7a9296a608e90c9b56c949acfef248f1489e3b",
+      "apps": ["soundcraft"],
+      "icon": "tabler:wave-saw-tool",
+      "tested": false,
+      "group": "Video and audio",
+      "kind": "app",
+      "source": "SoundCraft's source code",
+      "license": "MIT",
+      "logo": "https://raw.githubusercontent.com/storytold/soundcraft/main/assets/app-icon/soundcraft.ico"
     },
     {
       "id": "ableton",
@@ -584,7 +934,8 @@
       "group": "Video and audio",
       "kind": "app",
       "source": "Ableton's Live 12 manual",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Ableton_Live_logo.png/120px-Ableton_Live_logo.png"
     },
     {
       "id": "fl-studio",
@@ -599,6 +950,37 @@
       "group": "Video and audio",
       "kind": "app",
       "source": "Image-Line's FL Studio manual",
+      "license": "MIT",
+      "logo": "https://store-images.s-microsoft.com/image/apps.10768.13510798886194062.beeb6cfa-a41f-4fe5-b441-c123dddc44a5.37c2472c-90b3-4ada-a9c9-cce012b185e9?w=128&h=128"
+    },
+    {
+      "id": "cubase",
+      "name": "Cubase",
+      "title": "Cubase",
+      "about": "Play, click, loop, arm, mute, solo and the MixConsole, with the editing tools, quantize and saving a new version on page 2. The dial zooms.",
+      "file": "profiles/cubase.toml",
+      "sha256": "4a6eb436962005831e7835d908286f6a64e436c003ea9df2b54e052eb1ad5192",
+      "apps": ["Cubase16", "Cubase 16", "Cubase15"],
+      "icon": "music",
+      "tested": false,
+      "group": "Video and audio",
+      "kind": "app",
+      "source": "Steinberg's Cubase Pro 16 help",
+      "license": "MIT"
+    },
+    {
+      "id": "reaper",
+      "name": "REAPER",
+      "title": "REAPER",
+      "about": "Play, record, split, markers, regions, new tracks and the mixer, with ripple editing, takes, item effects and rendering on page 2. The dial zooms.",
+      "file": "profiles/reaper.toml",
+      "sha256": "5a30425f39b65741bf5c689d5381ecf56f6a12220aa64e948f2ca6bcbe77b03f",
+      "apps": ["reaper"],
+      "icon": "tabler:wave-sine",
+      "tested": false,
+      "group": "Video and audio",
+      "kind": "app",
+      "source": "The REAPER User Guide 7.86",
       "license": "MIT"
     },
     {
@@ -614,7 +996,24 @@
       "group": "Design and photos",
       "kind": "app",
       "source": "Adobe's Photoshop shortcut sheet",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHM0OYfiFeMI2p9MWie0CvL99U4GA1gf6_kayTt_kBblFwHwo8BW8JXlqfnYxKPmmBVqgFyIt4fje4zPBjaoJSzNa9eqCz1nwbzx3pTswhSwVn11rs3eoCW5cuHS2Q2BwR_w9vP5bWbS.YST_UUcoZmU-&format=png&w=128&h=128"
+    },
+    {
+      "id": "photocraft",
+      "name": "PhotoCraft",
+      "title": "PhotoCraft",
+      "about": "Move, wand, brush, heal, clone and crop, with transform, layers, levels and curves on page 2. The dial changes the brush size.",
+      "file": "profiles/photocraft.toml",
+      "sha256": "82c65bfe22279f5251853b0ffe01443133034856144fb5419ae95f2916959ae7",
+      "apps": ["photocraft"],
+      "icon": "tabler:photo-edit",
+      "tested": false,
+      "group": "Design and photos",
+      "kind": "app",
+      "source": "PhotoCraft's source code",
+      "license": "MIT",
+      "logo": "https://raw.githubusercontent.com/storytold/photocraft/main/assets/app-icon/photocraft.ico"
     },
     {
       "id": "lightroom",
@@ -629,7 +1028,24 @@
       "group": "Design and photos",
       "kind": "app",
       "source": "Adobe's Lightroom Classic shortcut page",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHM0OYfiFeMI2p9MWie0CvL99U4GA1gf6_kayTt_kBblFwHwo8BW8JXlqfnYxKPmmBWmonbdxXhXdN2q0NA0ENN8ZrSHFIol4ZtH.sqm0CyZB6nobrAeHE2yI7iu.3ulXS1.76sCxwcj5Jwy7VYJG52w-&format=png&w=128&h=128"
+    },
+    {
+      "id": "lightcraft",
+      "name": "LightCraft",
+      "title": "LightCraft",
+      "about": "Pick, reject, auto, crop and compare, with masks, copying edits, versions and export on page 2. The dial steps through photos.",
+      "file": "profiles/lightcraft.toml",
+      "sha256": "ee486d553895db3bfa8764f37a9e821d5eabbd04f683ef2b65a1c87da77c0c90",
+      "apps": ["lightcraft"],
+      "icon": "tabler-filled:aperture",
+      "tested": false,
+      "group": "Design and photos",
+      "kind": "app",
+      "source": "LightCraft's source code",
+      "license": "MIT",
+      "logo": "https://raw.githubusercontent.com/storytold/lightcraft/main/assets/app-icon/lightcraft.ico"
     },
     {
       "id": "illustrator",
@@ -644,7 +1060,56 @@
       "group": "Design and photos",
       "kind": "app",
       "source": "Adobe's Illustrator shortcut page",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c8/9f/bb/c89fbbff-23ab-fa49-fef0-7c96ca0023b9/AppIcon-0-1x_U007emarketing-0-8-0-sRGB-85-220-0.png/128x128bb.png"
+    },
+    {
+      "id": "vectorcraft",
+      "name": "VectorCraft",
+      "title": "VectorCraft",
+      "about": "Selection, pen, type, shapes and the shape builder, with grouping, order, masks and export on page 2. The dial zooms.",
+      "file": "profiles/vectorcraft.toml",
+      "sha256": "515c50e5c824faaa1da65fcdbc418a237c30db0abeb2f4b1d11b7fc612c86f59",
+      "apps": ["vectorcraft"],
+      "icon": "tabler:vector-spline",
+      "tested": false,
+      "group": "Design and photos",
+      "kind": "app",
+      "source": "VectorCraft's source code",
+      "license": "MIT",
+      "logo": "https://raw.githubusercontent.com/storytold/vectorcraft/main/assets/app-icon/vectorcraft.ico"
+    },
+    {
+      "id": "indesign",
+      "name": "InDesign",
+      "title": "Adobe InDesign",
+      "about": "Place, fit, text wrap, preview and export, with the styles, pages, layers and links panels, find, Story Editor and Package on page 2. The dial goes through the spreads.",
+      "file": "profiles/indesign.toml",
+      "sha256": "e80b1b8af35852f6fd2800c79802bb5dea0154e1d32822c4e158a77cf1045560",
+      "apps": ["indesign"],
+      "icon": "tabler-filled:layout",
+      "tested": false,
+      "group": "Design and photos",
+      "kind": "app",
+      "source": "Adobe's InDesign help, and current shortcut lists that agree",
+      "license": "MIT",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Adobe_Indesign_CC_2026_icon.svg/120px-Adobe_Indesign_CC_2026_icon.svg.png"
+    },
+    {
+      "id": "affinity",
+      "name": "Affinity",
+      "title": "Affinity by Canva",
+      "about": "The Vector, Pixel and Layout studios, move, pen, shapes, text and fill, with grouping, order, styles, placing and export on page 2. The dial zooms.",
+      "file": "profiles/affinity.toml",
+      "sha256": "711550da1b2ed5b82454cfa30fe23316da01d6f7684f3aaa92e376d60295910d",
+      "apps": ["affinity"],
+      "icon": "tabler:triangle-square-circle",
+      "tested": false,
+      "group": "Design and photos",
+      "kind": "app",
+      "source": "Affinity's own help",
+      "license": "MIT",
+      "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f9/74/20/f974201f-250e-e60e-d28a-748f3d8e1520/StudioProAppIcon-0-0-1x_U007epad-0-1-0-85-220.png/128x128bb.png"
     },
     {
       "id": "inkscape",
@@ -659,7 +1124,8 @@
       "group": "Design and photos",
       "kind": "app",
       "source": "Inkscape's own shortcut file",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://store-images.s-microsoft.com/image/apps.21754.14153915682528418.0d0413e6-ff4d-45ab-a42a-6799c3da2a7a.8be74b72-a6b3-4cbb-886e-7376f91b091b?w=128&h=128"
     },
     {
       "id": "gimp",
@@ -674,7 +1140,8 @@
       "group": "Design and photos",
       "kind": "app",
       "source": "GIMP 3 documentation",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://store-images.s-microsoft.com/image/apps.8153.14337981917813897.eb8300d5-dfde-4f92-a94d-940b86a95d1b.694e28ca-9847-44fb-aa88-9deb08630188?w=128&h=128"
     },
     {
       "id": "krita",
@@ -689,7 +1156,24 @@
       "group": "Design and photos",
       "kind": "app",
       "source": "Krita documentation, and the shortcuts in Krita's source",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://store-images.s-microsoft.com/image/apps.11071.14005384063704367.67c16706-d461-473f-aa6c-8f23752585d4.64dede09-cb12-4e47-967a-06d2e325671b?w=128&h=128"
+    },
+    {
+      "id": "clip-studio-paint",
+      "name": "Clip Studio",
+      "title": "Clip Studio Paint",
+      "about": "Pen, brush, eraser, blend, fill and selection tools, with new layer, clipping, merge, transform and colour swapping on page 2. The dial sets the brush size.",
+      "file": "profiles/clip-studio-paint.toml",
+      "sha256": "eb16ab98aa178f2fdcca26c5417d87070ce7cf7001645ce58e66925ea4daf546",
+      "apps": ["CLIPStudioPaint"],
+      "icon": "tabler:brush",
+      "tested": false,
+      "group": "Design and photos",
+      "kind": "app",
+      "source": "Celsys' Clip Studio Paint user guide",
+      "license": "MIT",
+      "logo": "https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHM0OYfiFeMI2p9MWie0CvL99U4GA1gf6_kayTt_kBblFwHwo8BW8JXlqfnYxKPmmBSbGlig3QxCGH5S1P6VGKEmSe.r0w5jVCyKJylO2AlEJcPVcN_av4Jnqk8hlx..u.hRUdzWQ5jVRrSh_CFD8sc8-&format=png&w=128&h=128"
     },
     {
       "id": "paint-net",
@@ -704,7 +1188,8 @@
       "group": "Design and photos",
       "kind": "app",
       "source": "Paint.NET documentation",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://store-images.s-microsoft.com/image/apps.42280.13517568566615301.245faaad-842f-4b95-b18e-c5f951f3c0c5.3a9e5c75-ab6a-4366-8076-14137f776ab8?w=128&h=128"
     },
     {
       "id": "figma",
@@ -719,7 +1204,56 @@
       "group": "Design and photos",
       "kind": "app",
       "source": "Figma Help Center",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/73/bb/4e/73bb4ef5-61ca-4a8f-af0c-ef02a95fbb0c/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/128x128bb.png"
+    },
+    {
+      "id": "figcraft",
+      "name": "FigCraft",
+      "title": "FigCraft",
+      "about": "Frames, shapes, text, auto layout and components, with shape joins, copying looks, preview and export on page 2. The dial zooms.",
+      "file": "profiles/figcraft.toml",
+      "sha256": "ef265d9f41b85e6abe583dfde9ace747cdd7a82091d92f42d16dcfa3ab5f6291",
+      "apps": ["figcraft"],
+      "icon": "tabler-filled:layout-board",
+      "tested": false,
+      "group": "Design and photos",
+      "kind": "app",
+      "source": "FigCraft's source code",
+      "license": "MIT",
+      "logo": "https://raw.githubusercontent.com/storytold/figcraft/main/assets/app-icon/figcraft.ico"
+    },
+    {
+      "id": "designcraft",
+      "name": "DesignCraft",
+      "title": "DesignCraft",
+      "about": "Frames, placing and fitting pictures, and preview, with pages, styles, spelling and packaging on page 2. The dial turns pages.",
+      "file": "profiles/designcraft.toml",
+      "sha256": "125f4c8e4e1cdb6bbd18a9ff3d76fff1b8f55e128240acb68b48e3c4792a93eb",
+      "apps": ["designcraft"],
+      "icon": "tabler-filled:book",
+      "tested": false,
+      "group": "Design and photos",
+      "kind": "app",
+      "source": "DesignCraft's source code",
+      "license": "MIT",
+      "logo": "https://raw.githubusercontent.com/storytold/designcraft/main/assets/app-icon/designcraft.ico"
+    },
+    {
+      "id": "canva",
+      "name": "Canva",
+      "title": "Canva",
+      "about": "Add text, shapes, lines and pages, duplicate, order and quick actions, with grouping, lock, layers, tidy up, styles, comments and presenting on page 2. The right knob zooms.",
+      "file": "profiles/canva.toml",
+      "sha256": "c421078048bcaee6cc4d9e032cc7fc3fc6aa492b9b9b0e1f0cce6fc5bd056877",
+      "apps": ["canva", "chrome: Canva", "msedge: Canva", "firefox: Canva", "brave: Canva", "opera: Canva", "vivaldi: Canva"],
+      "icon": "tabler-filled:palette",
+      "tested": false,
+      "group": "Design and photos",
+      "kind": "app",
+      "source": "Canva Help Center",
+      "license": "MIT",
+      "logo": "https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHM0OYfiFeMI2p9MWie0CvL99U4GA1gf6_kayTt_kBblFwHwo8BW8JXlqfnYxKPmmBb8YkqrmoFjcMUJULGOJelCR90tAYHMSoZgl4SvMca1c11ZbSdWRWKmpW4bu1ZTnctmNR_L.31zj.1uNN3gpno0-&format=png&w=128&h=128"
     },
     {
       "id": "blender",
@@ -734,7 +1268,8 @@
       "group": "Design and photos",
       "kind": "app",
       "source": "Blender's default keymap, in its source",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://store-images.s-microsoft.com/image/apps.27183.14336626908214534.e29f6867-1c48-480c-8eb2-012435c10b57.030bdf9e-7c87-467b-b50e-91b99d6af225?w=128&h=128"
     },
     {
       "id": "fusion",
@@ -749,7 +1284,88 @@
       "group": "Design and photos",
       "kind": "app",
       "source": "Autodesk's Fusion help",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/18/9a/45189ad5-a905-4dc1-f3d6-7e2cc0aa69a6/AppIcon-Fusino360_new-0-0-1x_U007emarketing-0-11-0-0-0-85-220.png/128x128bb.png"
+    },
+    {
+      "id": "cadcraft",
+      "name": "CADCraft",
+      "title": "CADCraft",
+      "about": "Line, polyline, circle, rectangle, move, copy, offset, trim and dimension, with snaps, ortho, grid, hatch and measure on page 2. The dial undoes and redoes.",
+      "file": "profiles/cadcraft.toml",
+      "sha256": "3e8244637311073ea6c0ed0ccfcddaa5df57cbdaa4024b0ec19b1a73b87965bd",
+      "apps": ["cadcraft"],
+      "icon": "tabler:ruler-measure",
+      "tested": false,
+      "group": "Design and photos",
+      "kind": "app",
+      "source": "CADCraft's own source code",
+      "license": "MIT",
+      "logo": "https://raw.githubusercontent.com/storytold/cadcraft/main/assets/app-icon/cadcraft.ico"
+    },
+    {
+      "id": "texturecraft",
+      "name": "TextureCraft",
+      "title": "TextureCraft",
+      "about": "Paint, erase, project, fill, smudge, clone and symmetry, with the material view, channels, baking, rendering and export on page 2. The dial sets the brush size.",
+      "file": "profiles/texturecraft.toml",
+      "sha256": "30eb55789a8b923b7d0ffd65d01958dfebf52f0864909d8888fb00287e0a98f3",
+      "apps": ["texturecraft"],
+      "icon": "tabler:brush",
+      "tested": false,
+      "group": "Design and photos",
+      "kind": "app",
+      "source": "TextureCraft's own source code",
+      "license": "MIT",
+      "logo": "https://raw.githubusercontent.com/storytold/texturecraft/main/assets/app-icon/texturecraft.ico"
+    },
+    {
+      "id": "materialcraft",
+      "name": "MaterialCraft",
+      "title": "MaterialCraft",
+      "about": "Add, find, duplicate, line up, swap and switch off nodes and export the maps, with the 3D view, big panel and saving on page 2. The dial undoes and redoes.",
+      "file": "profiles/materialcraft.toml",
+      "sha256": "43ccfd0becad6b3a5c25405bea107f8ea1147dbf80ea190739149b359a439659",
+      "apps": ["materialcraft"],
+      "icon": "tabler:circles-relation",
+      "tested": false,
+      "group": "Design and photos",
+      "kind": "app",
+      "source": "MaterialCraft's own source code",
+      "license": "MIT",
+      "logo": "https://raw.githubusercontent.com/storytold/materialcraft/main/assets/app-icon/materialcraft.ico"
+    },
+    {
+      "id": "stencilcraft",
+      "name": "StencilCraft",
+      "title": "StencilCraft",
+      "about": "Select, pen, shape, text, knife and trace tools, with import, join shapes, simplify, fill the page and the send window on page 2. The dial zooms.",
+      "file": "profiles/stencilcraft.toml",
+      "sha256": "b88eb4838cb53b2d766cb3dadaf89d11ca80a84d1e276eed89a8678167f7ea03",
+      "apps": ["stencilcraft"],
+      "icon": "cut",
+      "tested": false,
+      "group": "Design and photos",
+      "kind": "app",
+      "source": "StencilCraft's own source code",
+      "license": "MIT",
+      "logo": "https://raw.githubusercontent.com/storytold/stencilcraft/main/assets/app-icon/stencilcraft.ico"
+    },
+    {
+      "id": "autocad",
+      "name": "AutoCAD",
+      "title": "AutoCAD",
+      "about": "Line, circle, trim, offset, move and hatch, with rotate, mirror, fillet and more on page 2, and object snap, ortho, properties and layers on page 3. The dial undoes and redoes.",
+      "file": "profiles/autocad.toml",
+      "sha256": "9e83a0073420467a7a511bc87512c22a997645a0012d5f04e3bafb6cee7f10ac",
+      "apps": ["acad"],
+      "icon": "tabler:ruler-measure",
+      "tested": false,
+      "group": "Design and photos",
+      "kind": "app",
+      "source": "Autodesk's AutoCAD 2027 help, and current alias lists",
+      "license": "MIT",
+      "logo": "https://store-images.s-microsoft.com/image/apps.45398.9007199266251452.3c35b147-d321-4313-9a30-59f84be84178.42710d63-0abf-43fb-a148-bcfd5a4c5b2d?w=128&h=128"
     },
     {
       "id": "bambu-studio",
@@ -764,7 +1380,8 @@
       "group": "Design and photos",
       "kind": "app",
       "source": "Bambu Studio's own shortcut list",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/77/1d/ff/771dff45-14cb-8134-3090-247e7088d9b9/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/128x128bb.png"
     },
     {
       "id": "gaming",
@@ -779,7 +1396,8 @@
       "group": "Any game",
       "kind": "game",
       "source": "Microsoft's Xbox Game Bar keyboard shortcuts",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://store-images.s-microsoft.com/image/apps.46441.13798539581762600.88fd7c27-d10f-4d17-962b-b41b7409cbc1.f6b417a4-a3bf-4940-a30a-c47fa2d471f7?w=128&h=128"
     },
     {
       "id": "gaming-amd",
@@ -809,7 +1427,8 @@
       "group": "Shooters and action",
       "kind": "game",
       "source": "League of Legends Wiki, Controls and Hotkeys",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://store-images.s-microsoft.com/image/apps.53961.14127010465288187.f9de4a96-0ee4-4da3-bf66-d4132b38c599.61c79c7e-a183-4700-a48a-376d4f014a05?w=128&h=128"
     },
     {
       "id": "gta5",
@@ -824,7 +1443,8 @@
       "group": "Shooters and action",
       "kind": "game",
       "source": "bisecthosting.com GTA V controls guide",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3240220/06b52e09e284542dd99eea45f9f85f68440dbcaf.ico"
     },
     {
       "id": "warframe",
@@ -839,7 +1459,8 @@
       "group": "Shooters and action",
       "kind": "game",
       "source": "Warframe Wiki, Controls",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/230410/3b8ddd969a289cdf233fafe0a77ca70655b9b2e1.ico"
     },
     {
       "id": "tf2",
@@ -854,7 +1475,104 @@
       "group": "Shooters and action",
       "kind": "game",
       "source": "Official TF2 Wiki, List of default keys",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/440/f568912870a4684f9ec76277a1a404dda6bab213.ico"
+    },
+    {
+      "id": "counter-strike-2",
+      "name": "CS2",
+      "title": "Counter-Strike 2",
+      "about": "Scoreboard, team choice and chat, with Game Bar clips, your mic and how hot the PC runs. Nothing that moves, shoots or buys. The left knob is the game's volume.",
+      "file": "profiles/counter-strike-2.toml",
+      "sha256": "f4caca39fc39377653f6fe898ceb9b724fa72c4328d69f740675b7ade0d69246",
+      "apps": ["cs2"],
+      "icon": "tabler-filled:bomb",
+      "tested": false,
+      "group": "Shooters and action",
+      "kind": "game",
+      "source": "BisectHosting, keymap.io and keyboardista, which agree",
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/730/324b323045b09bace182f928f4104dfcd93cb7f3.ico"
+    },
+    {
+      "id": "overwatch",
+      "name": "Overwatch",
+      "title": "Overwatch",
+      "about": "Scoreboard, hero info, hero choice, social menu, voice mute and frame rate, with Game Bar clips. Nothing that moves, shoots or uses abilities. The left knob is the game's volume.",
+      "file": "profiles/overwatch.toml",
+      "sha256": "1baae6ef2433aea2ff95950f864df24227d97553bf17c3f4ac85497b534ed1fd",
+      "apps": ["Overwatch"],
+      "icon": "tabler-filled:shield-half",
+      "tested": false,
+      "group": "Shooters and action",
+      "kind": "game",
+      "source": "Shacknews, keymap.io, Tutorial Tactic and defkey",
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2357570/c05905cbf26020ffefcae9b39038d9ad523e2d68.ico"
+    },
+    {
+      "id": "apex-legends",
+      "name": "Apex Legends",
+      "title": "Apex Legends",
+      "about": "Map and inventory, with Game Bar clips, your mic and how hot the PC runs. Nothing that moves, shoots or uses abilities. The left knob is the game's volume.",
+      "file": "profiles/apex-legends.toml",
+      "sha256": "1a6bbac79a941ce721f17fd1db1bb6cc0ccefeb53c6f6910f2cea55c6d766203",
+      "apps": ["r5apex_dx12", "r5apex"],
+      "icon": "tabler-filled:triangle",
+      "tested": false,
+      "group": "Shooters and action",
+      "kind": "game",
+      "source": "keymap.io and keyboardista, which agree",
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1172470/8986dd626da56db5f3fe09bc1b8871739de8b00d.ico"
+    },
+    {
+      "id": "fortnite",
+      "name": "Fortnite",
+      "title": "Fortnite",
+      "about": "The map, Game Bar clips, your mic, a timer and how hot the PC runs. Nothing that moves, shoots or builds. The left knob is the game's volume.",
+      "file": "profiles/fortnite.toml",
+      "sha256": "4dbaed880287b10f2dffb1b3dcae62f9b653e512a079fdf246ddff7a6a028328",
+      "apps": ["FortniteClient-Win64-Shipping", "FortniteClient-Win64-Shipping_EAC_EOS"],
+      "icon": "tabler-filled:umbrella",
+      "tested": false,
+      "group": "Shooters and action",
+      "kind": "game",
+      "source": "keymap.io and GameWith, which agree",
+      "license": "MIT",
+      "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/b5/2f/1db52f02-53d4-722e-daa9-e5a80903f333/AppIcon-0-0-1x_U007epad-0-1-85-220.png/128x128bb.png"
+    },
+    {
+      "id": "valorant",
+      "name": "VALORANT",
+      "title": "VALORANT",
+      "about": "Game Bar clips, screenshots and recording, your mic, a timer and how hot the PC runs. No keys are sent to the game, because of its maker's rules.",
+      "file": "profiles/valorant.toml",
+      "sha256": "f7ddf10304cceb6a42f5e18fcd9da007bae57d5f5051422ad3c4af34bf19d733",
+      "apps": ["VALORANT-Win64-Shipping"],
+      "icon": "tabler:crosshair",
+      "tested": false,
+      "group": "Shooters and action",
+      "kind": "game",
+      "source": "Microsoft's Game Bar shortcuts",
+      "license": "MIT",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Valorant_logo_-_pink_color_version.svg/120px-Valorant_logo_-_pink_color_version.svg.png"
+    },
+    {
+      "id": "marvel-rivals",
+      "name": "Marvel Rivals",
+      "title": "Marvel Rivals",
+      "about": "Game Bar clips, screenshots and recording, your mic, a timer and how hot the PC runs. No keys are sent to the game, because of its maker's rules.",
+      "file": "profiles/marvel-rivals.toml",
+      "sha256": "5ce7fc9efcc995b7a34b79fae5ece59063d44e8fa285ed28bd598b25eb5b39ec",
+      "apps": ["Marvel-Win64-Shipping"],
+      "icon": "tabler-filled:bolt",
+      "tested": false,
+      "group": "Shooters and action",
+      "kind": "game",
+      "source": "Microsoft's Game Bar shortcuts",
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2767030/bd22e45404f4ed4f3c549b575e23ce76fe03fb07.ico"
     },
     {
       "id": "helldivers2",
@@ -869,7 +1587,24 @@
       "group": "Shooters and action",
       "kind": "game",
       "source": "switchbladegaming.com and magicgameworld.com Helldivers 2 guides",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/553850/5236dcc5d02b1f7aa199eef56253d20be87baef3.ico"
+    },
+    {
+      "id": "escape-from-tarkov",
+      "name": "Tarkov",
+      "title": "Escape from Tarkov",
+      "about": "Inventory, ammo and chamber check, inspect, raid time, lights and night vision, with Game Bar clips. The maker doesn't support macros, so each key is a single press.",
+      "file": "profiles/escape-from-tarkov.toml",
+      "sha256": "63823f505d069f780fba7f83325cc24b7f67d5f3bd1f56d5dcec091c2a166adc",
+      "apps": ["EscapeFromTarkov"],
+      "icon": "tabler-filled:lock",
+      "tested": false,
+      "group": "Shooters and action",
+      "kind": "game",
+      "source": "Prima Games, keyboardista, keymap.io and Magic Game World",
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3932890/807fdb2b66eacb5e550b9043197cb7fd2b11b505.ico"
     },
     {
       "id": "cyberpunk",
@@ -884,7 +1619,8 @@
       "group": "Shooters and action",
       "kind": "game",
       "source": "Cyberpunk 2077 Wiki (Fextralife), Controls",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1091500/6897c3848f3e0350d512f59d5bae174a1e3739f9.ico"
     },
     {
       "id": "rdr2",
@@ -899,7 +1635,8 @@
       "group": "Shooters and action",
       "kind": "game",
       "source": "mejoress.com RDR2 keyboard controls",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1174180/5bf6edd7efb1110b457da905e7ac696c6c619ed1.ico"
     },
     {
       "id": "world-of-tanks",
@@ -914,7 +1651,8 @@
       "group": "Shooters and action",
       "kind": "game",
       "source": "defkey.com World of Tanks shortcuts",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1407200/3ba3158e913a637a1fbe033db4f88fccc52f1ff4.ico"
     },
     {
       "id": "path-of-exile",
@@ -929,7 +1667,8 @@
       "group": "Role-playing and MMOs",
       "kind": "game",
       "source": "The game's own settings file and allthings.how",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2694490/c8d87031239ad99f9e50a970ed7e31d4ec0d3e04.ico"
     },
     {
       "id": "wow",
@@ -944,7 +1683,8 @@
       "group": "Role-playing and MMOs",
       "kind": "game",
       "source": "Warcraft Wiki and Engadget's shortcut list",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHM0OYfiFeMI2p9MWie0CvL99U4GA1gf6_kayTt_kBblFwHwo8BW8JXlqfnYxKPmmBQV2BNHh3ZPgnYYQqXPR237TKooaW5NSlR.Wf23dMLacURbrWKUxJLzmibB2jOXfQGN2sMNoi.ly2nLNn3mE..Y-&format=png&w=128&h=128"
     },
     {
       "id": "genshin",
@@ -959,7 +1699,8 @@
       "group": "Role-playing and MMOs",
       "kind": "game",
       "source": "magicgameworld.com Genshin Impact controls",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/61/14/5a/61145a81-aa5b-4976-ad4a-1e2c686f4925/AppIcon-0-0-1x_U007epad-0-1-85-220.png/128x128bb.png"
     },
     {
       "id": "star-rail",
@@ -974,7 +1715,8 @@
       "group": "Role-playing and MMOs",
       "kind": "game",
       "source": "magicgameworld.com Honkai: Star Rail controls",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ac/a1/68/aca16826-6fa8-ecca-3730-5ea4578e35b4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/128x128bb.png"
     },
     {
       "id": "zzz",
@@ -989,7 +1731,8 @@
       "group": "Role-playing and MMOs",
       "kind": "game",
       "source": "magicgameworld.com Zenless Zone Zero controls",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4162040/ff5f5a2eb168b2f1fa7c657f07af0871ba2fbf82.ico"
     },
     {
       "id": "wuthering-waves",
@@ -1004,7 +1747,8 @@
       "group": "Role-playing and MMOs",
       "kind": "game",
       "source": "magicgameworld.com Wuthering Waves controls",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3513350/79fe18fae8c065ffcfa08db28be5c1b60570f250.ico"
     },
     {
       "id": "witcher3",
@@ -1019,7 +1763,8 @@
       "group": "Role-playing and MMOs",
       "kind": "game",
       "source": "CD Projekt Red's PC manual, gosunoob.com and Witcher 3 Wiki (Fextralife)",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/292030/7b52d11edee478d652ef4e7103e00644bed2c74c.ico"
     },
     {
       "id": "skyrim",
@@ -1034,7 +1779,8 @@
       "group": "Role-playing and MMOs",
       "kind": "game",
       "source": "magicgameworld.com Skyrim controls",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/489830/88cb2e524522d50d1a9e0c4c40bdd8234c88f323.ico"
     },
     {
       "id": "bg3",
@@ -1049,7 +1795,8 @@
       "group": "Role-playing and MMOs",
       "kind": "game",
       "source": "bg3.wiki, Controls",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1086940/ea19a7ce2af83c0240e775d79d3b690751a062c1.ico"
     },
     {
       "id": "diablo4",
@@ -1064,7 +1811,8 @@
       "group": "Role-playing and MMOs",
       "kind": "game",
       "source": "segmentnext.com Diablo 4 keybinds",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2344520/8c5e04162b8710e58d21ea31bfecc0ad1a3f9196.ico"
     },
     {
       "id": "osrs",
@@ -1079,7 +1827,8 @@
       "group": "Role-playing and MMOs",
       "kind": "game",
       "source": "Old School RuneScape Wiki, Keyboard shortcuts",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1343370/b83e3bc2c54c5453ab467f89187389a6af25f93a.ico"
     },
     {
       "id": "ffxiv",
@@ -1094,7 +1843,8 @@
       "group": "Role-playing and MMOs",
       "kind": "game",
       "source": "Console Games Wiki, FFXIV Controls",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/39210/64f6eb43a40f22b7406f464f3a4b701f5f127f34.ico"
     },
     {
       "id": "gw2",
@@ -1109,7 +1859,8 @@
       "group": "Role-playing and MMOs",
       "kind": "game",
       "source": "defkey.com Guild Wars 2 shortcuts",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1284210/e0bc03e16270022778414e45d393119aa67c8fdc.ico"
     },
     {
       "id": "eso",
@@ -1124,7 +1875,8 @@
       "group": "Role-playing and MMOs",
       "kind": "game",
       "source": "defkey.com Elder Scrolls Online shortcuts (2020)",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/306130/b4db4b7b64705c53c7ab7a6ca651f4d5d07cfda8.ico"
     },
     {
       "id": "maplestory",
@@ -1139,7 +1891,24 @@
       "group": "Role-playing and MMOs",
       "kind": "game",
       "source": "defkey.com MapleStory shortcuts (Basic key preset)",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/216150/bc484d2d399c9679958ae461f8b974c34432e1d2.ico"
+    },
+    {
+      "id": "eve-online",
+      "name": "EVE Online",
+      "title": "EVE Online",
+      "about": "Inventory, fitting, market, assets, agency, scanners, skills and the map, with stop, autopilot, tactical overlay and drones on page 2.",
+      "file": "profiles/eve-online.toml",
+      "sha256": "2be9309c5c7a2a983d2c53aca80abc63756f30282ce32d9bd44df341db7fe8ac",
+      "apps": ["exefile"],
+      "icon": "tabler-filled:satellite",
+      "tested": false,
+      "group": "Role-playing and MMOs",
+      "kind": "game",
+      "source": "EVE University's wiki and Gamepressure, which agree",
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/8500/1bb5c9ef7a88d755abe129a84dd1b8790bd101ea.ico"
     },
     {
       "id": "factorio",
@@ -1154,7 +1923,8 @@
       "group": "Survival and building",
       "kind": "game",
       "source": "Factorio Wiki, Controls",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/427520/bcbf4ca8e6be3f0222e257396c8ba7dbc6caca29.ico"
     },
     {
       "id": "minecraft-java",
@@ -1169,7 +1939,8 @@
       "group": "Survival and building",
       "kind": "game",
       "source": "Minecraft Wiki, Controls",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://store-images.s-microsoft.com/image/apps.1815.14247769038588514.a7fa20d7-bc1c-464b-bf78-16dfcd742fe5.20b70e8c-ab2e-45b9-b8c3-2390ebb38f59?w=128&h=128"
     },
     {
       "id": "minecraft-bedrock",
@@ -1184,7 +1955,8 @@
       "group": "Survival and building",
       "kind": "game",
       "source": "Minecraft Wiki, Controls",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://store-images.s-microsoft.com/image/apps.2726.14492077886571533.be42f4bd-887b-4430-8ed0-622341b4d2b0.b7314828-2896-431a-b863-1e3de670a5b2?w=128&h=128"
     },
     {
       "id": "rust",
@@ -1199,7 +1971,24 @@
       "group": "Survival and building",
       "kind": "game",
       "source": "rustmates.com Rust keybinds",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/252490/acf87ad23570b3c81f8c9cfc19544a07edd8b632.ico"
+    },
+    {
+      "id": "dayz",
+      "name": "DayZ",
+      "title": "DayZ",
+      "about": "Inventory, map, light, view, fire mode, gestures, hello and surrender, with Game Bar clips. The dial sets the range of the sights.",
+      "file": "profiles/dayz.toml",
+      "sha256": "ddb4461d550054ba49c1512eb740ce07afb087cc053eb74f7ec8d8d592f0f794",
+      "apps": ["DayZ_x64"],
+      "icon": "tabler-filled:campfire",
+      "tested": false,
+      "group": "Survival and building",
+      "kind": "game",
+      "source": "dayz2.net, keymap.io, Shacknews and BisectHosting",
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/221100/f8c16699ed5ce1cc8aa9b15ed3fdd66553fce2bf.ico"
     },
     {
       "id": "terraria",
@@ -1214,7 +2003,8 @@
       "group": "Survival and building",
       "kind": "game",
       "source": "Official Terraria Wiki, Controls",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/105600/a4ce7b163832f35ffcbf560ca40974bccd5d4cd5.ico"
     },
     {
       "id": "palworld",
@@ -1229,7 +2019,8 @@
       "group": "Survival and building",
       "kind": "game",
       "source": "shacknews.com Palworld PC keybindings",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1623730/22a20bdaa6d782f60caa45eb7b02fc2411dcd988.ico"
     },
     {
       "id": "valheim",
@@ -1244,7 +2035,8 @@
       "group": "Survival and building",
       "kind": "game",
       "source": "bisecthosting.com Valheim controls guide",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://store-images.s-microsoft.com/image/apps.45431.13571084888216164.36662f68-6598-4726-a32e-049a0335e9dc.423ac20f-fb8c-4977-a41e-8f541a29692a?w=128&h=128"
     },
     {
       "id": "road-to-vostok",
@@ -1259,7 +2051,8 @@
       "group": "Survival and building",
       "kind": "game",
       "source": "roadtovostok.wiki controls",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1963610/d5b1e4db42257cf931e685ce71c2f79706e3c370.ico"
     },
     {
       "id": "surroundead",
@@ -1274,7 +2067,8 @@
       "group": "Survival and building",
       "kind": "game",
       "source": "surroundead.wiki.gg controls",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1645820/6d5c0ae9250bcdb68149afbc0b99d36010acf2b5.ico"
     },
     {
       "id": "project-zomboid",
@@ -1289,7 +2083,8 @@
       "group": "Survival and building",
       "kind": "game",
       "source": "keymap.io, pzfans.com and BisectHosting",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/108600/b8036444b2a8889663bc232c142ac888e8353415.ico"
     },
     {
       "id": "seven-days",
@@ -1304,7 +2099,8 @@
       "group": "Survival and building",
       "kind": "game",
       "source": "7 Days to Die Wiki, Controls",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/251570/01840052e8bc61931392423adcd4912262b2ce54.ico"
     },
     {
       "id": "ark",
@@ -1319,7 +2115,8 @@
       "group": "Survival and building",
       "kind": "game",
       "source": "ARK Wiki, Controls (written for Survival Evolved)",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://store-images.s-microsoft.com/image/apps.3955.14545480955348978.971a18b6-ebe3-437f-af65-4ba072de8964.7c7c9bba-d6fe-42e3-83fc-bb2f6aeff2cd?w=128&h=128"
     },
     {
       "id": "satisfactory",
@@ -1334,7 +2131,24 @@
       "group": "Survival and building",
       "kind": "game",
       "source": "Official Satisfactory Wiki, Controls",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/526870/b830a7fe1880ee85614322be91d9903078708945.ico"
+    },
+    {
+      "id": "no-mans-sky",
+      "name": "No Man's Sky",
+      "title": "No Man's Sky",
+      "about": "Inventory, quick menu, building, scanner, analysis visor, torch, tool mode and the galaxy map, with Game Bar clips and screenshots.",
+      "file": "profiles/no-mans-sky.toml",
+      "sha256": "71575a8fdaf19dab65621dd50b4a841c79ec4647872afb65b3642fabcd9113d5",
+      "apps": ["NMS"],
+      "icon": "tabler:planet",
+      "tested": false,
+      "group": "Survival and building",
+      "kind": "game",
+      "source": "Gamepressure, Shacknews and nomansskygame.wiki",
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/275850/46266eaec5fdccb672f5fd8728268bb19d53876d.ico"
     },
     {
       "id": "dont-starve",
@@ -1349,7 +2163,8 @@
       "group": "Survival and building",
       "kind": "game",
       "source": "Don't Starve Wiki, Controls (single-player)",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/322330/5176d189ff929acc8d29a2e5f0466e18798db436.ico"
     },
     {
       "id": "tft",
@@ -1364,7 +2179,8 @@
       "group": "Strategy and management",
       "kind": "game",
       "source": "tentonhammer.com TFT shortcuts (old)",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2e/a4/1a/2ea41a63-9a2d-4452-72cb-b4a29ab135a9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/128x128bb.png"
     },
     {
       "id": "hoi4",
@@ -1379,7 +2195,8 @@
       "group": "Strategy and management",
       "kind": "game",
       "source": "defkey.com Hearts of Iron IV shortcuts",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/394360/1a13011c8363b5160781d9bb16bcb392b07b69be.ico"
     },
     {
       "id": "ck3",
@@ -1394,7 +2211,8 @@
       "group": "Strategy and management",
       "kind": "game",
       "source": "defkey.com Crusader Kings III shortcuts",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1158310/3d31b9b8d7ffb8512e546fc4ffb987273066ef0a.ico"
     },
     {
       "id": "stellaris",
@@ -1409,7 +2227,8 @@
       "group": "Strategy and management",
       "kind": "game",
       "source": "defkey.com Stellaris shortcuts (2020)",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/281990/bdd12fd12fb9b08bd6b27f37a88dad919de726b4.ico"
     },
     {
       "id": "civ6",
@@ -1424,7 +2243,8 @@
       "group": "Strategy and management",
       "kind": "game",
       "source": "keyboardista.pages.dev Civilization VI shortcuts",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/289070/c142bb71440effac911eb3c18e4ba775c9c8e7ef.ico"
     },
     {
       "id": "aoe2",
@@ -1439,7 +2259,8 @@
       "group": "Strategy and management",
       "kind": "game",
       "source": "ageofempires.com and diamondlobby.com hotkey guide",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/813780/7559e80083c6d4bd482aa61242300d0b32c65652.ico"
     },
     {
       "id": "warhammer3",
@@ -1454,7 +2275,8 @@
       "group": "Strategy and management",
       "kind": "game",
       "source": "Xbox Wire, Total War: WARHAMMER III hot keys (official)",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1142710/3d3363e4b7dacf3d42ccdafba3a716e1e05bf465.ico"
     },
     {
       "id": "rimworld",
@@ -1469,7 +2291,8 @@
       "group": "Strategy and management",
       "kind": "game",
       "source": "RimWorld Wiki, Controls",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/294100/ee34f46fcb66c94757a6c07ff2d73b0a7d113974.ico"
     },
     {
       "id": "cities-skylines-2",
@@ -1484,7 +2307,8 @@
       "group": "Strategy and management",
       "kind": "game",
       "source": "shacknews.com Cities: Skylines 2 controls",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/949230/a183d04770e4cc9e6d615ad0f3301609fd23ac9c.ico"
     },
     {
       "id": "football-manager",
@@ -1499,7 +2323,8 @@
       "group": "Strategy and management",
       "kind": "game",
       "source": "magicgameworld.com Football Manager 27 shortcuts",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://store-images.s-microsoft.com/image/apps.42947.13984136076613493.b5146129-a992-4e04-8b43-ffa40460c569.6390f687-f25c-4a24-93dd-f0e725d4b231?w=128&h=128"
     },
     {
       "id": "bannerlord",
@@ -1514,7 +2339,8 @@
       "group": "Strategy and management",
       "kind": "game",
       "source": "bisecthosting.com Bannerlord controls guide",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/261550/67c469bce70b110fc0d2247dc1402695cc55175a.ico"
     },
     {
       "id": "beamng",
@@ -1529,7 +2355,24 @@
       "group": "Driving and sims",
       "kind": "game",
       "source": "BeamNG documentation, default keyboard bindings",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/284160/72037f753bb4f49cd9e7d5c18bc6431551177597.ico"
+    },
+    {
+      "id": "rocket-league",
+      "name": "Rocket League",
+      "title": "Rocket League",
+      "about": "Scoreboard and chat, with Game Bar clips, your mic and how hot the PC runs. Nothing that drives. The left knob is the game's volume.",
+      "file": "profiles/rocket-league.toml",
+      "sha256": "fa660cf6ba1723b6fe231a1deca6c4052953d7d73728def88759334e2743a9b8",
+      "apps": ["RocketLeague"],
+      "icon": "tabler:ball-football",
+      "tested": false,
+      "group": "Driving and sims",
+      "kind": "game",
+      "source": "keymap.io and defkey, which agree",
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/252950/3ea06e4358d60a692914fd961298de33ad4073b2.ico"
     },
     {
       "id": "truck-sim",
@@ -1544,7 +2387,88 @@
       "group": "Driving and sims",
       "kind": "game",
       "source": "Truck Simulator Wiki, Getting Started (ETS2)",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/227300/5daee883eed0789df7a96d8ffe89def35edc1431.ico"
+    },
+    {
+      "id": "iracing",
+      "name": "iRacing",
+      "title": "iRacing",
+      "about": "Relative, fuel, tires, pit stop and in-car black boxes, pit limiter, wipers, ignition and starter, with standings, weather and cameras on page 2. The dial changes the picked setting and a knob the brake bias.",
+      "file": "profiles/iracing.toml",
+      "sha256": "16350aad8e80292155588f5b1f3e5d6bcf0be6f3329ab83536c9bdaf65ea45cc",
+      "apps": ["iRacingSim64DX11"],
+      "icon": "tabler-filled:steering-wheel",
+      "tested": false,
+      "group": "Driving and sims",
+      "kind": "game",
+      "source": "iRacing's support article and keyboard page",
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/266410/bd3b34b608b98040344ba2b51b6bd20197b177ba.ico"
+    },
+    {
+      "id": "le-mans-ultimate",
+      "name": "Le Mans Ultimate",
+      "title": "Le Mans Ultimate",
+      "about": "HUD, track map, mirror, driver names, cockpit and trackside cameras, instant replay and launch control. The dial and a knob work the pit menu.",
+      "file": "profiles/le-mans-ultimate.toml",
+      "sha256": "bebbb6156dbd20bc08c990fdea2e9887e057f9edde4961a0232dfb290e084aa8",
+      "apps": ["Le Mans Ultimate"],
+      "icon": "tabler-filled:trophy",
+      "tested": false,
+      "group": "Driving and sims",
+      "kind": "game",
+      "source": "The game's own keyboard preset",
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2399420/5464fece9c8ce0d0fbd99aedeb8b536521aa1f29.ico"
+    },
+    {
+      "id": "forza-horizon-6",
+      "name": "Forza Horizon 6",
+      "title": "Forza Horizon 6",
+      "about": "Map, camera, rewind, ANNA, Forza LINK, photo mode, look back and horn, with the answers, roof and leaderboard on page 2. The dial changes the radio station.",
+      "file": "profiles/forza-horizon-6.toml",
+      "sha256": "f001322218bf22b22d57fd121787bf17ce08c2eca47b2ce9ca1f88e21215c866",
+      "apps": ["ForzaHorizon6"],
+      "icon": "tabler-filled:car-suv",
+      "tested": false,
+      "group": "Driving and sims",
+      "kind": "game",
+      "source": "TechWiser's and Magic Game World's lists, which agree",
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2483190/02c0e7513039c6cfe6459a32e916b0db92c0091c.ico"
+    },
+    {
+      "id": "f1-25",
+      "name": "F1 25",
+      "title": "F1 25",
+      "about": "The MFD and its setup, pit, damage, engine and temperature panels, pit limiter, overtake and camera, with radio, look back and flashback on page 2. The dial and a knob work the MFD.",
+      "file": "profiles/f1-25.toml",
+      "sha256": "77abf95f4a10e0cc02560a97564cba71fdde40f218c5a19928de8ea1151e71e8",
+      "apps": ["F1_25"],
+      "icon": "tabler-filled:flag-2",
+      "tested": false,
+      "group": "Driving and sims",
+      "kind": "game",
+      "source": "EA's own F1 25 controls pages",
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3059520/acf774ad92979047362e1be3ca6bad2b6b090ac4.ico"
+    },
+    {
+      "id": "assetto-corsa-competizione",
+      "name": "ACC",
+      "title": "Assetto Corsa Competizione",
+      "about": "Pit limiter, MFD, lights, wipers, ignition, starter and camera, with HUD, dash pages, indicators and more cameras on page 2. The knobs set brake bias, traction control and ABS.",
+      "file": "profiles/assetto-corsa-competizione.toml",
+      "sha256": "4f9ba8daab78dd036f02ad1d7fe7ca40bdd96314c91125d177a03e920cecf2a5",
+      "apps": ["AC2-Win64-Shipping"],
+      "icon": "tabler:helmet",
+      "tested": false,
+      "group": "Driving and sims",
+      "kind": "game",
+      "source": "Two copies of the game's own list, which agree",
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/805550/b37fb9f7534d471eb5e8e40fcd99a2a31003104f.ico"
     },
     {
       "id": "kerbal",
@@ -1559,7 +2483,8 @@
       "group": "Driving and sims",
       "kind": "game",
       "source": "Steam guide 2158532486",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/220200/12cfda2a83a4b676dedc3dd5b97639b43f41dd75.ico"
     },
     {
       "id": "flight-simulator",
@@ -1574,7 +2499,24 @@
       "group": "Driving and sims",
       "kind": "game",
       "source": "ways4.eu and the official release notes",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://store-images.s-microsoft.com/image/apps.41228.14550648823552491.458517e5-6b50-4124-b28b-b87004bdb3d1.42ca20c6-2317-4651-afaa-4330c076c856?w=128&h=128"
+    },
+    {
+      "id": "x-plane-12",
+      "name": "X-Plane 12",
+      "title": "X-Plane 12",
+      "about": "Pause, gear, flaps, brakes, map, ATC and views, with engine start, reverse, ground service, replay and speed on page 2. The dial trims, and the knobs work the speedbrakes and zoom.",
+      "file": "profiles/x-plane-12.toml",
+      "sha256": "3d75806f315cba9b2aae306943b655daceffbc4bb9778eddd0b43bf2c0ea6cc8",
+      "apps": ["X-Plane"],
+      "icon": "tabler-filled:plane-departure",
+      "tested": false,
+      "group": "Driving and sims",
+      "kind": "game",
+      "source": "X-Plane 12's manual and its own key list",
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2014780/1227a95dcffdcd7ac71b93c3c7d9022b3284362c.ico"
     },
     {
       "id": "farming-sim-25",
@@ -1589,7 +2531,8 @@
       "group": "Driving and sims",
       "kind": "game",
       "source": "Farming Simulator Wiki, FS25 manual transcription",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2300320/eed36670b4a48ff1517255277bdae1830b17b8d6.ico"
     },
     {
       "id": "star-citizen",
@@ -1619,7 +2562,8 @@
       "group": "Driving and sims",
       "kind": "game",
       "source": "The game's own key file",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/359320/a9a0ab456790afb831c7246e1be5aa69642a19c8.ico"
     },
     {
       "id": "roblox",
@@ -1634,7 +2578,8 @@
       "group": "Sandbox and family",
       "kind": "game",
       "source": "techdows.com Roblox controls guide",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://store-images.s-microsoft.com/image/apps.64577.14294982842551334.b7187202-d3a5-4d28-b184-10f299fc8103.3af950d5-3c87-4695-9948-a0b320062045?w=128&h=128"
     },
     {
       "id": "sims4",
@@ -1649,7 +2594,8 @@
       "group": "Sandbox and family",
       "kind": "game",
       "source": "tutorialtactic.com Sims 4 shortcuts",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1222670/f972f7624b8e98135c71fe4b04cd87cf22329ec9.ico"
     },
     {
       "id": "stardew",
@@ -1664,7 +2610,8 @@
       "group": "Sandbox and family",
       "kind": "game",
       "source": "Stardew Valley Wiki, Controls",
-      "license": "MIT"
+      "license": "MIT",
+      "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0e/df/12/0edf1230-3f6e-fbb3-7f72-f2aa844d100a/AppIcons-0-0-1x_U007emarketing-0-8-0-85-220.png/128x128bb.png"
     }
   ]
 }

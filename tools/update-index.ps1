@@ -30,11 +30,12 @@ function Format-Value($v) {
     $s = $s.Replace('\', '\\').Replace('"', '\"')
     return '"' + $s + '"'
 }
-$fields = 'id', 'name', 'title', 'about', 'file', 'sha256', 'apps', 'icon', 'tested', 'group', 'kind', 'source', 'license'
+$fields = 'id', 'name', 'title', 'about', 'file', 'sha256', 'apps', 'icon', 'tested', 'group', 'kind', 'source', 'license', 'logo'
 $entries = foreach ($e in $index.profiles) {
     $lines = foreach ($k in $fields) {
         $v = $e.$k
         if ($k -eq 'apps') { $v = @($v) }
+        if ($k -eq 'logo' -and -not $v) { continue }
         "      `"$k`": $(Format-Value $v)"
     }
     "    {`n" + ($lines -join ",`n") + "`n    }"

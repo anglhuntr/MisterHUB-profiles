@@ -1,0 +1,38 @@
+# Counter-Strike 2: menus and clips only, nothing that moves, shoots or buys. Valve kicks for several
+# actions from one key press; each key here is one.
+# Scores stays down for as long as you hold the key: that needs MisterHUB 0.4.0 or later.
+# The game's own keys are game hotkeys: each pressed by its place on the keyboard and held a moment.
+# Save clip, Shot and Record are Windows' own (Game Bar) and work in any game.
+# Sources: BisectHosting, keymap.io and keyboardista, which agree on these.
+[[profiles]]
+name = "CS2"
+icon = "tabler-filled:bomb"
+base = "Base"
+apps = ["cs2"]
+
+[profiles.keypad]
+key_color = "#17130C"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#E39A2D"
+effect = "static"
+
+[[profiles.pages]]
+name = "CS2"
+keys = [
+  { key = 0, color = "#A76200", icon = "tabler:list-numbers", icon_color = "#FFFFFF", label = "Scores", action = { hold_keys = "tab" } },
+  { key = 1, color = "#AA5B00", icon = "tabler:users", icon_color = "#FFFFFF", label = "Teams", action = { game_keys = "m" } },
+  { key = 2, color = "#AB5300", icon = "chat", icon_color = "#FFFFFF", label = "All chat", action = { game_keys = "y" } },
+  { key = 3, color = "#AC4C00", icon = "tabler-filled:messages", icon_color = "#FFFFFF", label = "Team chat", action = { game_keys = "u" } },
+  { key = 4, color = "#AB4518", icon = "mic", icon_color = "#FFFFFF", label = "Mute mic", action = { mic = "mute" } },
+  { key = 5, color = "#AA5900", icon = "tabler:history", icon_color = "#FFFFFF", label = "Save clip", action = { keys = "win+alt+g" } },
+  { key = 6, color = "#AC5200", icon = "tabler-filled:camera", icon_color = "#FFFFFF", label = "Shot", action = { keys = "win+alt+prtsc" } },
+  { key = 7, color = "#AC4B02", icon = "record", icon_color = "#FFFFFF", label = "Record", action = { keys = "win+alt+r" } },
+  { key = 8, color = "#AB441C", show = "gpu" },
+  { key = 9, color = "#A93E2B", show = "gpu_temp" },
+]
+
+[profiles.knobs.left]
+label = "Game"
+turn = { app_volume = 2 }

@@ -1,0 +1,38 @@
+# Fortnite: the map and clips only, nothing that moves, shoots, builds or edits. Epic counts every macro
+# as cheating, and means one press that does a series of things; the map is one key. It says nothing of
+# single menu keys: your own risk.
+# The game's own keys are game hotkeys: each pressed by its place on the keyboard and held a moment.
+# Save clip, Shot and Record are Windows' own (Game Bar) and work in any game.
+# Sources: keymap.io and GameWith, which agree on the map.
+[[profiles]]
+name = "Fortnite"
+icon = "tabler-filled:umbrella"
+base = "Base"
+apps = ["FortniteClient-Win64-Shipping", "FortniteClient-Win64-Shipping_EAC_EOS"]
+
+[profiles.keypad]
+key_color = "#120F1E"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#7B4DE0"
+effect = "static"
+
+[[profiles.pages]]
+name = "Fortnite"
+keys = [
+  { key = 0, color = "#7A5BCE", icon = "tabler-filled:map", icon_color = "#FFFFFF", label = "Map", action = { game_keys = "m" } },
+  { key = 1, color = "#8354C4", icon = "mic", icon_color = "#FFFFFF", label = "Mute mic", action = { mic = "mute" } },
+  { key = 2, color = "#8A4DBA", icon = "tabler:history", icon_color = "#FFFFFF", label = "Save clip", action = { keys = "win+alt+g" } },
+  { key = 3, color = "#9046AE", icon = "tabler-filled:camera", icon_color = "#FFFFFF", label = "Shot", action = { keys = "win+alt+prtsc" } },
+  { key = 4, color = "#963FA1", icon = "record", icon_color = "#FFFFFF", label = "Record", action = { keys = "win+alt+r" } },
+  { key = 5, color = "#8452C2", show = "timer", action = { timer = 25 }, hold = { timer = "stop" } },
+  { key = 6, color = "#8B4BB7", show = "gpu" },
+  { key = 7, color = "#9244AB", show = "gpu_temp" },
+  { key = 8, color = "#973D9E", show = "cpu" },
+  { key = 9, color = "#9B3791", show = "cpu_temp" },
+]
+
+[profiles.knobs.left]
+label = "Game"
+turn = { app_volume = 2 }

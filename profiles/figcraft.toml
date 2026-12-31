@@ -1,0 +1,59 @@
+# FigCraft's default shortcuts, for design files. Click the canvas first: in a text box, letters type.
+# Test builds of FigCraft change often: these keys are from version 0.21, late December 2026.
+# Source: FigCraft's own source code (keymap.rs).
+[[profiles]]
+name = "FigCraft"
+icon = "tabler-filled:layout-board"
+base = "Base"
+apps = ["figcraft"]
+
+[profiles.keypad]
+key_color = "#081C16"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#02DA96"
+effect = "static"
+
+[[profiles.pages]]
+name = "Design"
+keys = [
+  { key = 0, color = "#009154", icon = "tabler-filled:pointer", icon_color = "#FFFFFF", label = "Move", action = { keys = "v" } },
+  { key = 1, color = "#008F61", icon = "tabler:frame", icon_color = "#FFFFFF", label = "Frame", action = { keys = "f" } },
+  { key = 2, color = "#008C6D", icon = "tabler-filled:rectangle", icon_color = "#FFFFFF", label = "Rectangle", action = { keys = "r" } },
+  { key = 3, color = "#008979", icon = "tabler:vector-bezier", icon_color = "#FFFFFF", label = "Pen", action = { keys = "p" } },
+  { key = 4, color = "#008583", icon = "tabler:typography", icon_color = "#FFFFFF", label = "Text", action = { keys = "t" } },
+  { key = 5, color = "#008E63", icon = "tabler-filled:message", icon_color = "#FFFFFF", label = "Comment", action = { keys = "c" } },
+  { key = 6, color = "#008C70", icon = "tabler-filled:layout-distribute-horizontal", icon_color = "#FFFFFF", label = "Layout", action = { keys = "shift+a" } },
+  { key = 7, color = "#00887B", icon = "tabler-filled:components", icon_color = "#FFFFFF", label = "Component", action = { keys = "ctrl+alt+k" } },
+  { key = 8, color = "#008485", icon = "tabler-filled:zoom-scan", icon_color = "#FFFFFF", label = "Zoom fit", action = { keys = "shift+1" } },
+  { key = 9, color = "#007F8F", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Build"
+keys = [
+  { key = 0, color = "#009154", icon = "tabler-filled:box-multiple", icon_color = "#FFFFFF", label = "Group", action = { keys = "ctrl+g" } },
+  { key = 1, color = "#008F61", icon = "tabler-filled:layers-union", icon_color = "#FFFFFF", label = "Union", action = { keys = "alt+shift+u" } },
+  { key = 2, color = "#008C6D", icon = "tabler:layers-subtract", icon_color = "#FFFFFF", label = "Subtract", action = { keys = "alt+shift+s" } },
+  { key = 3, color = "#008979", icon = "tabler:stack-pop", icon_color = "#FFFFFF", label = "Flatten", action = { keys = "alt+shift+f" } },
+  { key = 4, color = "#008583", icon = "copy", icon_color = "#FFFFFF", label = "Copy look", action = { keys = "ctrl+alt+c" } },
+  { key = 5, color = "#008E63", icon = "tabler-filled:clipboard", icon_color = "#FFFFFF", label = "Paste look", action = { keys = "ctrl+alt+v" } },
+  { key = 6, color = "#008C70", icon = "code", icon_color = "#FFFFFF", label = "Dev mode", action = { keys = "shift+d" } },
+  { key = 7, color = "#00887B", icon = "play", icon_color = "#FFFFFF", label = "Preview", action = { keys = "shift+space" } },
+  { key = 8, color = "#008485", icon = "tabler:file-export", icon_color = "#FFFFFF", label = "Export", action = { keys = "ctrl+shift+e" } },
+  { key = 9, color = "#007F8F", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Zoom"
+turn = { clockwise = { keys = "ctrl+=" }, anticlockwise = { keys = "ctrl+-" } }
+press = { keys = "shift+2" }
+
+[profiles.knobs.left]
+label = "Frames"
+turn = { clockwise = { keys = "n" }, anticlockwise = { keys = "shift+n" } }
+
+[profiles.knobs.right]
+label = "Undo"
+turn = { clockwise = { keys = "ctrl+shift+z" }, anticlockwise = { keys = "ctrl+z" } }

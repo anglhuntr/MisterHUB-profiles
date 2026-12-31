@@ -1,0 +1,66 @@
+# Assetto Corsa Competizione, with its built-in keyboard shortcuts; the game lists them itself when you
+# press F2 while driving. The dial moves in the MFD and its press goes to the next page. The knobs set
+# brake bias, traction control and ABS, on cars that have them.
+# The game's own keys are game hotkeys: each pressed by its place on the keyboard and held a moment.
+# Sources: a player's copy of the game's own list (Steam, January 2020) and Magic Game World's (2019),
+# which agree. They are old, so check with F2.
+[[profiles]]
+name = "ACC"
+icon = "tabler:helmet"
+base = "Base"
+apps = ["AC2-Win64-Shipping"]
+
+[profiles.keypad]
+key_color = "#1B120A"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#F0802A"
+effect = "static"
+
+[[profiles.pages]]
+name = "Race"
+keys = [
+  { key = 0, color = "#BB5000", icon = "tabler-filled:gauge", icon_color = "#FFFFFF", label = "Limiter", action = { game_keys = "alt+l" } },
+  { key = 1, color = "#BC4800", icon = "tabler-filled:layout-dashboard", icon_color = "#FFFFFF", label = "MFD", action = { game_keys = "insert" } },
+  { key = 2, color = "#BB4117", icon = "tabler-filled:bulb", icon_color = "#FFFFFF", label = "Lights", action = { game_keys = "l" } },
+  { key = 3, color = "#B93A2C", icon = "tabler-filled:bolt", icon_color = "#FFFFFF", label = "Flash", action = { game_keys = "shift+l" } },
+  { key = 4, color = "#B5343B", icon = "tabler:mist", icon_color = "#FFFFFF", label = "Rain light", action = { game_keys = "ctrl+l" } },
+  { key = 5, color = "#BB4700", icon = "tabler:wiper", icon_color = "#FFFFFF", label = "Wipers", action = { game_keys = "alt+r" } },
+  { key = 6, color = "#BA3F1C", icon = "tabler-filled:key", icon_color = "#FFFFFF", label = "Ignition", action = { game_keys = "shift+i" } },
+  { key = 7, color = "#B8392F", icon = "tabler-filled:engine", icon_color = "#FFFFFF", label = "Starter", action = { game_keys = "s" } },
+  { key = 8, color = "#B5333E", icon = "tabler-filled:camera-rotate", icon_color = "#FFFFFF", label = "Camera", action = { game_keys = "f1" } },
+  { key = 9, color = "#B02F4A", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "More"
+keys = [
+  { key = 0, color = "#BB5000", icon = "tabler-filled:eye", icon_color = "#FFFFFF", label = "HUD", action = { game_keys = "f2" } },
+  { key = 1, color = "#BC4800", icon = "tabler-filled:tag", icon_color = "#FFFFFF", label = "Names", action = { game_keys = "v" } },
+  { key = 2, color = "#BB4117", icon = "tabler-filled:dashboard", icon_color = "#FFFFFF", label = "Dash page", action = { game_keys = "shift+d" } },
+  { key = 3, color = "#B93A2C", icon = "tabler-filled:arrow-big-left", icon_color = "#FFFFFF", label = "Left", action = { game_keys = "alt+left" } },
+  { key = 4, color = "#B5343B", icon = "tabler-filled:arrow-big-right", icon_color = "#FFFFFF", label = "Right", action = { game_keys = "alt+right" } },
+  { key = 5, color = "#BB4700", icon = "tabler-filled:steering-wheel", icon_color = "#FFFFFF", label = "Cockpit", action = { game_keys = "1" } },
+  { key = 6, color = "#BA3F1C", icon = "video", icon_color = "#FFFFFF", label = "Onboard", action = { game_keys = "f6" } },
+  { key = 7, color = "#B8392F", icon = "tabler-filled:device-tv", icon_color = "#FFFFFF", label = "TV camera", action = { game_keys = "f3" } },
+  { key = 8, color = "#B5333E", icon = "tabler-filled:camera", icon_color = "#FFFFFF", label = "Shot", action = { game_keys = "f8" } },
+  { key = 9, color = "#B02F4A", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "MFD"
+turn = { clockwise = { game_keys = "down" }, anticlockwise = { game_keys = "up" } }
+press = { game_keys = "insert" }
+
+[profiles.knobs.left]
+label = "Brake bias"
+turn = { clockwise = { game_keys = "shift+b" }, anticlockwise = { game_keys = "ctrl+b" } }
+
+[profiles.knobs.middle]
+label = "Traction"
+turn = { clockwise = { game_keys = "shift+t" }, anticlockwise = { game_keys = "ctrl+t" } }
+
+[profiles.knobs.right]
+label = "ABS"
+turn = { clockwise = { game_keys = "shift+a" }, anticlockwise = { game_keys = "ctrl+a" } }

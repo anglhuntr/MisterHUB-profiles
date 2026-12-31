@@ -1,0 +1,58 @@
+# TradingView's charts: drawing and looking only. No key here buys, sells, places an order or sets an
+# alert. Snapshot is left out too, as its keys with Shift held place an order. Click the chart first.
+# It comes by itself for the desktop app. In a browser the tab is named after the symbol, so turn the
+# hub to this profile by hand; the keys are the same.
+# Source: TradingView's own documentation of its charts' shortcuts (Advanced Charts, December 2026);
+# other lists for the site agree on most.
+[[profiles]]
+name = "TradingView"
+icon = "tabler-filled:chart-candle"
+base = "Base"
+apps = ["tradingview"]
+
+[profiles.keypad]
+key_color = "#0D1220"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#2962FF"
+effect = "static"
+
+[[profiles.pages]]
+name = "Draw"
+keys = [
+  { key = 0, color = "#406DD7", icon = "tabler-filled:chart-dots", icon_color = "#FFFFFF", label = "Indicators", action = { keys = "/" } },
+  { key = 1, color = "#5165D3", icon = "tabler:trending-up", icon_color = "#FFFFFF", label = "Trend", action = { keys = "alt+t" } },
+  { key = 2, color = "#5F5DCE", icon = "tabler:separator", icon_color = "#FFFFFF", label = "Level", action = { keys = "alt+h" } },
+  { key = 3, color = "#6A56C7", icon = "tabler:separator-vertical", icon_color = "#FFFFFF", label = "Vertical", action = { keys = "alt+v" } },
+  { key = 4, color = "#734EBF", icon = "tabler:crosshair", icon_color = "#FFFFFF", label = "Cross", action = { keys = "alt+c" } },
+  { key = 5, color = "#5463D2", icon = "tabler:baseline-density-medium", icon_color = "#FFFFFF", label = "Fib", action = { keys = "alt+f" } },
+  { key = 6, color = "#615CCD", icon = "tabler:rectangle", icon_color = "#FFFFFF", label = "Rectangle", action = { keys = "alt+shift+r" } },
+  { key = 7, color = "#6C54C6", icon = "eye-off", icon_color = "#FFFFFF", label = "Hide all", action = { keys = "ctrl+alt+h" } },
+  { key = 8, color = "#754DBD", icon = "tabler:zoom-reset", icon_color = "#FFFFFF", label = "Reset", action = { keys = "alt+r" } },
+  { key = 9, color = "#7C45B4", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Chart"
+keys = [
+  { key = 0, color = "#406DD7", icon = "search", icon_color = "#FFFFFF", label = "Search", action = { keys = "ctrl+k" } },
+  { key = 1, color = "#5165D3", icon = "calendar", icon_color = "#FFFFFF", label = "Go to date", action = { keys = "alt+g" } },
+  { key = 2, color = "#5F5DCE", icon = "tabler:math-function", icon_color = "#FFFFFF", label = "Log", action = { keys = "alt+l" } },
+  { key = 3, color = "#6A56C7", icon = "tabler:percentage", icon_color = "#FFFFFF", label = "Percent", action = { keys = "alt+p" } },
+  { key = 4, color = "#734EBF", icon = "tabler:flip-vertical", icon_color = "#FFFFFF", label = "Invert", action = { keys = "alt+i" } },
+  { key = 5, color = "#5463D2", icon = "tabler:eye-plus", icon_color = "#FFFFFF", label = "Watch", action = { keys = "alt+w" } },
+  { key = 6, color = "#615CCD", icon = "undo", icon_color = "#FFFFFF", label = "Undo", action = { keys = "ctrl+z" } },
+  { key = 7, color = "#6C54C6", icon = "redo", icon_color = "#FFFFFF", label = "Redo", action = { keys = "ctrl+y" } },
+  { key = 8, color = "#754DBD", icon = "save", icon_color = "#FFFFFF", label = "Save", action = { keys = "ctrl+s" } },
+  { key = 9, color = "#7C45B4", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Bars"
+turn = { clockwise = { keys = "right" }, anticlockwise = { keys = "left" } }
+
+[profiles.knobs.right]
+label = "Zoom"
+turn = { clockwise = { keys = "ctrl+up" }, anticlockwise = { keys = "ctrl+down" } }
+press = { keys = "alt+r" }

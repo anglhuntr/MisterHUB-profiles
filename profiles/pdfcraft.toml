@@ -1,0 +1,56 @@
+# PdfCraft, ArtCraft's open-source PDF reader and editor. It comes as nightly test builds that change
+# often; made for version 0.24.0 (30 December 2026). Not tested in the app itself.
+# Select and Hand are single letters, so they work with the page in front, not while you type.
+# Source: PdfCraft's own source code (github.com/storytold/pdfcraft, commit 04ca55b).
+[[profiles]]
+name = "PdfCraft"
+icon = "tabler:file-type-pdf"
+base = "Base"
+apps = ["pdfcraft"]
+
+[profiles.keypad]
+key_color = "#1C0E12"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#D01C40"
+effect = "static"
+
+[[profiles.pages]]
+name = "Read"
+keys = [
+  { key = 0, color = "#C43E4C", icon = "search", icon_color = "#FFFFFF", label = "Find", action = { keys = "ctrl+f" } },
+  { key = 1, color = "#C13C39", icon = "tabler:hash", icon_color = "#FFFFFF", label = "Go to", action = { keys = "ctrl+shift+n" } },
+  { key = 2, color = "#BD3C21", icon = "tabler:arrow-bar-to-up", icon_color = "#FFFFFF", label = "First", action = { keys = "ctrl+shift+up" } },
+  { key = 3, color = "#B83D00", icon = "tabler:arrow-bar-to-down", icon_color = "#FFFFFF", label = "Last", action = { keys = "ctrl+shift+down" } },
+  { key = 4, color = "#B23F00", icon = "chat", icon_color = "#FFFFFF", label = "Comments", action = { keys = "ctrl+m" } },
+  { key = 5, color = "#C03C34", icon = "tabler-filled:arrow-autofit-width", icon_color = "#FFFFFF", label = "Fit width", action = { keys = "ctrl+2" } },
+  { key = 6, color = "#BC3C1B", icon = "tabler-filled:book", icon_color = "#FFFFFF", label = "Read mode", action = { keys = "ctrl+h" } },
+  { key = 7, color = "#B73E00", icon = "save", icon_color = "#FFFFFF", label = "Save", action = { keys = "ctrl+s" } },
+  { key = 8, color = "#B14000", icon = "print", icon_color = "#FFFFFF", label = "Print", action = { keys = "ctrl+p" } },
+  { key = 9, color = "#AA4300", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Tools"
+keys = [
+  { key = 0, color = "#C43E4C", icon = "tabler:command", icon_color = "#FFFFFF", label = "Tools", action = { keys = "ctrl+k" } },
+  { key = 1, color = "#C13C39", icon = "tabler-filled:replace", icon_color = "#FFFFFF", label = "Replace", action = { keys = "ctrl+shift+h" } },
+  { key = 2, color = "#BD3C21", icon = "tabler-filled:bookmark", icon_color = "#FFFFFF", label = "Bookmark", action = { keys = "ctrl+b" } },
+  { key = 3, color = "#B83D00", icon = "tabler-filled:layout-columns", icon_color = "#FFFFFF", label = "Split", action = { keys = "ctrl+\\" } },
+  { key = 4, color = "#B23F00", icon = "fullscreen", icon_color = "#FFFFFF", label = "Full view", action = { keys = "ctrl+l" } },
+  { key = 5, color = "#C03C34", icon = "tabler-filled:pointer", icon_color = "#FFFFFF", label = "Select", action = { keys = "v" } },
+  { key = 6, color = "#BC3C1B", icon = "tabler:hand-stop", icon_color = "#FFFFFF", label = "Hand", action = { keys = "h" } },
+  { key = 7, color = "#B73E00", icon = "tabler-filled:ruler-2", icon_color = "#FFFFFF", label = "Rulers", action = { keys = "ctrl+r" } },
+  { key = 8, color = "#B14000", icon = "tabler:arrow-back-up", icon_color = "#FFFFFF", label = "Last view", action = { keys = "alt+left" } },
+  { key = 9, color = "#AA4300", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Pages"
+turn = { clockwise = { keys = "ctrl+pagedown" }, anticlockwise = { keys = "ctrl+pageup" } }
+
+[profiles.knobs.right]
+label = "Zoom"
+turn = { clockwise = { keys = "ctrl+=" }, anticlockwise = { keys = "ctrl+-" } }
+press = { keys = "ctrl+0" }

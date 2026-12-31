@@ -1,0 +1,61 @@
+# X-Plane 12, with its default keyboard keys. Brakes is full brakes, on until pressed again. Start gets
+# the engines running by itself. X-Plane has no default keys for the lights or the autopilot, so they
+# aren't here. Speed is the ground speed: 2, 4, 6 times, then normal.
+# The game's own keys are game hotkeys: each pressed by its place on the keyboard and held a moment.
+# Sources: X-Plane 12's desktop manual for views, map, ATC, replay, speed and zoom; the rest from
+# a player's X-Plane 12 key file and the list in X-Plane 12.4's program, which agree.
+[[profiles]]
+name = "X-Plane 12"
+icon = "tabler-filled:plane-departure"
+base = "Base"
+apps = ["X-Plane"]
+
+[profiles.keypad]
+key_color = "#0B161D"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#38B0E8"
+effect = "static"
+
+[[profiles.pages]]
+name = "Fly"
+keys = [
+  { key = 0, color = "#007FB5", icon = "pause", icon_color = "#FFFFFF", label = "Pause", action = { game_keys = "p" } },
+  { key = 1, color = "#0079B6", icon = "tabler-filled:circle-arrow-down", icon_color = "#FFFFFF", label = "Gear", action = { game_keys = "g" } },
+  { key = 2, color = "#2173B7", icon = "tabler:trending-up", icon_color = "#FFFFFF", label = "Flaps up", action = { game_keys = "1" } },
+  { key = 3, color = "#346CB6", icon = "tabler:trending-down", icon_color = "#FFFFFF", label = "Flaps down", action = { game_keys = "2" } },
+  { key = 4, color = "#4266B5", icon = "tabler-filled:parking-circle", icon_color = "#FFFFFF", label = "Brakes", action = { game_keys = "v" } },
+  { key = 5, color = "#0378B7", icon = "tabler-filled:map", icon_color = "#FFFFFF", label = "Map", action = { game_keys = "m" } },
+  { key = 6, color = "#2671B7", icon = "headphones", icon_color = "#FFFFFF", label = "ATC", action = { game_keys = "enter" } },
+  { key = 7, color = "#376BB6", icon = "tabler-filled:gauge", icon_color = "#FFFFFF", label = "Cockpit", action = { game_keys = "w" } },
+  { key = 8, color = "#4464B4", icon = "tabler-filled:eye", icon_color = "#FFFFFF", label = "Chase", action = { game_keys = "shift+8" } },
+  { key = 9, color = "#4F5EB1", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "More"
+keys = [
+  { key = 0, color = "#007FB5", icon = "tabler-filled:engine", icon_color = "#FFFFFF", label = "Start", action = { game_keys = "ctrl+shift+e" } },
+  { key = 1, color = "#0079B6", icon = "tabler:arrow-back", icon_color = "#FFFFFF", label = "Reverse", action = { game_keys = "shift+/" } },
+  { key = 2, color = "#2173B7", icon = "tabler:focus-centered", icon_color = "#FFFFFF", label = "HUD view", action = { game_keys = "shift+w" } },
+  { key = 3, color = "#346CB6", icon = "tabler-filled:building-broadcast-tower", icon_color = "#FFFFFF", label = "Tower", action = { game_keys = "shift+5" } },
+  { key = 4, color = "#4266B5", icon = "video", icon_color = "#FFFFFF", label = "Free cam", action = { game_keys = "c" } },
+  { key = 5, color = "#0378B7", icon = "tabler-filled:truck", icon_color = "#FFFFFF", label = "Service", action = { game_keys = "ctrl+s" } },
+  { key = 6, color = "#2671B7", icon = "tabler:history", icon_color = "#FFFFFF", label = "Replay", action = { game_keys = "alt+r" } },
+  { key = 7, color = "#376BB6", icon = "tabler-filled:player-track-next", icon_color = "#FFFFFF", label = "Speed", action = { game_keys = "alt+t" } },
+  { key = 8, color = "#4464B4", icon = "tabler-filled:camera", icon_color = "#FFFFFF", label = "Shot", action = { game_keys = "shift+space" } },
+  { key = 9, color = "#4F5EB1", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Pitch trim"
+turn = { clockwise = { game_keys = "]" }, anticlockwise = { game_keys = "[" } }
+
+[profiles.knobs.left]
+label = "Speedbrake"
+turn = { clockwise = { game_keys = "4" }, anticlockwise = { game_keys = "3" } }
+
+[profiles.knobs.right]
+label = "Zoom"
+turn = { clockwise = { game_keys = "=" }, anticlockwise = { game_keys = "-" } }

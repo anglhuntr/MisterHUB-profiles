@@ -1,0 +1,55 @@
+# TextureCraft, ArtCraft's open-source painter for 3D models. It comes as nightly test builds that
+# change often; made for version 0.7.4 (30 December 2026). Not tested in the app itself.
+# Most keys are single letters and numbers, so they do nothing while you type in a box.
+# Source: TextureCraft's own source code (github.com/storytold/texturecraft, commit b9d93a4).
+[[profiles]]
+name = "TextureCraft"
+icon = "tabler:brush"
+base = "Base"
+apps = ["texturecraft"]
+
+[profiles.keypad]
+key_color = "#1A120C"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#C2672B"
+effect = "static"
+
+[[profiles.pages]]
+name = "Paint"
+keys = [
+  { key = 0, color = "#B15817", icon = "tabler:brush", icon_color = "#FFFFFF", label = "Paint", action = { keys = "1" } },
+  { key = 1, color = "#B15227", icon = "tabler:eraser", icon_color = "#FFFFFF", label = "Eraser", action = { keys = "2" } },
+  { key = 2, color = "#B04C33", icon = "tabler:stack-push", icon_color = "#FFFFFF", label = "Project", action = { keys = "3" } },
+  { key = 3, color = "#AD473E", icon = "tabler:bucket-droplet", icon_color = "#FFFFFF", label = "Fill", action = { keys = "4" } },
+  { key = 4, color = "#AA4248", icon = "tabler:hand-finger", icon_color = "#FFFFFF", label = "Smudge", action = { keys = "5" } },
+  { key = 5, color = "#B15029", icon = "tabler-filled:copy", icon_color = "#FFFFFF", label = "Clone", action = { keys = "6" } },
+  { key = 6, color = "#AF4B35", icon = "tabler:color-picker", icon_color = "#FFFFFF", label = "Picker", action = { keys = "p" } },
+  { key = 7, color = "#AD4640", icon = "tabler:flip-vertical", icon_color = "#FFFFFF", label = "Symmetry", action = { keys = "l" } },
+  { key = 8, color = "#A9414A", icon = "tabler:focus-centered", icon_color = "#FFFFFF", label = "Frame", action = { keys = "f" } },
+  { key = 9, color = "#A53E53", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "View"
+keys = [
+  { key = 0, color = "#B15817", icon = "tabler:cube", icon_color = "#FFFFFF", label = "Material", action = { keys = "m" } },
+  { key = 1, color = "#B15227", icon = "tabler-filled:stack-2", icon_color = "#FFFFFF", label = "Channel", action = { keys = "c" } },
+  { key = 2, color = "#B04C33", icon = "tabler-filled:world", icon_color = "#FFFFFF", label = "Mesh map", action = { keys = "b" } },
+  { key = 3, color = "#AD473E", icon = "tabler-filled:layout-columns", icon_color = "#FFFFFF", label = "3D and 2D", action = { keys = "f1" } },
+  { key = 4, color = "#AA4248", icon = "tabler-filled:flame", icon_color = "#FFFFFF", label = "Bake", action = { keys = "f8" } },
+  { key = 5, color = "#B15029", icon = "tabler-filled:paint", icon_color = "#FFFFFF", label = "Painting", action = { keys = "f9" } },
+  { key = 6, color = "#AF4B35", icon = "tabler-filled:photo", icon_color = "#FFFFFF", label = "Render", action = { keys = "f10" } },
+  { key = 7, color = "#AD4640", icon = "tabler:file-export", icon_color = "#FFFFFF", label = "Export", action = { keys = "ctrl+shift+e" } },
+  { key = 8, color = "#A9414A", icon = "save", icon_color = "#FFFFFF", label = "Save", action = { keys = "ctrl+s" } },
+  { key = 9, color = "#A53E53", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Brush size"
+turn = { clockwise = { keys = "]" }, anticlockwise = { keys = "[" } }
+
+[profiles.knobs.right]
+label = "Undo"
+turn = { clockwise = { keys = "ctrl+y" }, anticlockwise = { keys = "ctrl+z" } }

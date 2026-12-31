@@ -1,7 +1,7 @@
 # MisterHUB profiles
 
 Profiles for [MisterHUB](https://github.com/anglhuntr/MisterHUB), the open-source software for
-the Cooler Master MasterHUB: 51 for apps and 60 for games. Browse and add them from MisterHUB's
+the Cooler Master MasterHUB: 87 for apps and 77 for games. Browse and add them from MisterHUB's
 Settings: **Add → Apps from the gallery…** or **Add → Games from the gallery…**.
 
 Their icons are built into MisterHUB from 0.5.0 on. A profile you add takes the key style (soft
@@ -31,8 +31,9 @@ profile with the app yet. If you try one, open an issue to say how it went.
 2. Build it on `base = "Base"` (the base profile built into MisterHUB) or on another profile here, so the
    bottom row, dial and knobs match the rest.
 3. Use only MisterHUB's built-in icons or its icon pack, solid ones where there are: a built-in name
-   (`pause`), else `tabler-filled:`, else `tabler:`. No pictures, app logos or game logos: logos are
-   their owners' trademarks.
+   (`pause`), else `tabler-filled:`, else `tabler:`. No pictures, app logos or game logos on keys:
+   logos are their owners' trademarks. For the logo beside the profile's name in the gallery, see
+   [Logos](#logos).
 4. Leave out `style` and `gauge`, which an export from MisterHUB 0.3.5 or later can have. MisterHUB
    gives the profile the style of whoever adds it, and versions before 0.3.5 can't read a profile
    with either.
@@ -56,6 +57,16 @@ profile with the app yet. If you try one, open an issue to say how it went.
    ```
 
 GitHub runs all of these on every pull request.
+
+## Logos
+
+From 0.6.0 on, MisterHUB shows each app's or game's own logo in the gallery. None is kept here: `logo`
+in `index.json` is only the address where whoever publishes the app shows it, and MisterHUB loads it
+from there when you browse the gallery. It takes PNG, JPEG, WebP and ICO pictures from Steam, the
+Microsoft Store, the App Store, Google Play, Wikimedia Commons, and GitHub (for open-source apps).
+Leave `logo` out for a profile that isn't for one app. An app you have installed shows its own icon.
+
+If a logo is yours and you don't want it shown, open an issue.
 
 ## The plugin catalog
 
@@ -81,9 +92,15 @@ source isn't public. If you made one of these plugins and don't want it listed, 
 ## Games
 
 Game profiles use game hotkeys (`game_keys`): each presses one key by its place on the keyboard
-and holds it a moment, the way games read the keyboard. They never send a sequence, because many
-games' rules forbid macros. Games behind kernel anti-cheat that forbid all outside input are left
-out.
+and holds it a moment, the way games read the keyboard. A few use `hold_keys`, which keeps the key
+down for as long as yours is, and need MisterHUB 0.4.0 or later. They never send a sequence, because
+many games' rules forbid macros.
+
+Profiles for shooters played against others have nothing that moves, aims, fires or buys: only the
+map, the scoreboard, menus, clips and readings. Few of these games say what they think of a key like
+that, so read your game's own rules first: each file's top comment says what was found. Where the
+rules forbid outside input, the profile sends the game no keys at all (VALORANT, Marvel Rivals) or
+there is none (Battlefield 6).
 
 Some games run as administrator (the HoYoverse games, for one). Windows only lets keys reach those
 from a program that runs as administrator too.
