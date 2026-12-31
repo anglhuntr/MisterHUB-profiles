@@ -1,5 +1,6 @@
 # 7 Days to Die. Source: 7 Days to Die Wiki, Controls.
-# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+# The game's own keys are game hotkeys: each one key, pressed by its place on the keyboard and held a moment.
+# Save clip, Shot and Record are Windows' own (Game Bar) and work in any game.
 [[profiles]]
 name = "7 Days to Die"
 icon = "tabler-filled:skull"
@@ -17,12 +18,14 @@ effect = "static"
 [[profiles.pages]]
 name = "7 Days to Die"
 keys = [
-  { key = 0, icon = "tabler:hammer", icon_color = "#EF9A9A", label = "Crafting", action = { game_keys = "tab" } },
-  { key = 1, icon = "tabler-filled:map", icon_color = "#EF9A9A", label = "Map", action = { game_keys = "m" } },
-  { key = 2, icon = "tabler-filled:list-check", icon_color = "#EF9A9A", label = "Quests", action = { game_keys = "o" } },
-  { key = 3, icon = "tabler-filled:star", icon_color = "#EF9A9A", label = "Skills", action = { game_keys = "n" } },
-  { key = 4, icon = "tabler-filled:user", icon_color = "#EF9A9A", label = "Character", action = { game_keys = "b" } },
-  { key = 5, icon = "tabler-filled:bulb", icon_color = "#FFD54F", label = "Flashlight", action = { game_keys = "f" } },
-  { key = 6, icon = "tabler:hand-finger", icon_color = "#FFD54F", label = "Interact", action = { game_keys = "e" } },
-  { key = 7, icon = "refresh", icon_color = "#FFD54F", label = "Reload", action = { game_keys = "r" } },
+  { key = 0, color = "#C4403A", icon = "tabler:hammer", icon_color = "#FFFFFF", label = "Crafting", action = { game_keys = "tab" } },
+  { key = 1, color = "#C13A48", icon = "tabler-filled:map", icon_color = "#FFFFFF", label = "Map", action = { game_keys = "m" } },
+  { key = 2, color = "#BC3655", icon = "tabler-filled:list-check", icon_color = "#FFFFFF", label = "Quests", action = { game_keys = "o" } },
+  { key = 3, color = "#B63361", icon = "tabler-filled:star", icon_color = "#FFFFFF", label = "Skills", action = { game_keys = "n" } },
+  { key = 4, color = "#B0316C", icon = "tabler-filled:user", icon_color = "#FFFFFF", label = "Character", action = { game_keys = "b" } },
+  { key = 5, color = "#C03A4B", icon = "tabler-filled:bulb", icon_color = "#FFFFFF", label = "Flashlight", action = { game_keys = "f" } },
+  { key = 6, color = "#BB3658", icon = "tabler:history", icon_color = "#FFFFFF", label = "Save clip", action = { keys = "win+alt+g" } },
+  { key = 7, color = "#B53363", icon = "tabler-filled:camera", icon_color = "#FFFFFF", label = "Shot", action = { keys = "win+alt+prtsc" } },
+  { key = 8, color = "#AE316E", icon = "record", icon_color = "#FFFFFF", label = "Record", action = { keys = "win+alt+r" } },
+  { key = 9, color = "#A63079", show = "gpu" },
 ]

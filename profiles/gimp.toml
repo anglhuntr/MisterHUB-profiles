@@ -11,22 +11,22 @@ key_color = "#1A1712"
 text_color = "#EFEBE9"
 
 [profiles.lighting]
-color = "#B4A582"
+color = "#B86E14"
 effect = "static"
 
 [[profiles.pages]]
 name = "Tools"
 keys = [
-  { key = 0, icon = "tabler:arrows-move", icon_color = "#D7CCC8", label = "Move", action = { keys = "m" } },
-  { key = 1, icon = "tabler:marquee-2", icon_color = "#D7CCC8", label = "Rectangle", action = { keys = "r" } },
-  { key = 2, icon = "tabler:lasso", icon_color = "#D7CCC8", label = "Free select", action = { keys = "f" } },
-  { key = 3, icon = "tabler-filled:wand", icon_color = "#D7CCC8", label = "Fuzzy", action = { keys = "u" } },
-  { key = 4, icon = "tabler:crop", icon_color = "#D7CCC8", label = "Crop", action = { keys = "shift+c" } },
-  { key = 5, icon = "tabler:brush", icon_color = "#FFCC80", label = "Paint", action = { keys = "p" } },
-  { key = 6, icon = "tabler:eraser", icon_color = "#FFCC80", label = "Eraser", action = { keys = "shift+e" } },
-  { key = 7, icon = "tabler:color-picker", icon_color = "#FFCC80", label = "Picker", action = { keys = "o" } },
-  { key = 8, icon = "tabler:typography", icon_color = "#FFCC80", label = "Text", action = { keys = "t" } },
-  { key = 9, icon = "tabler:arrows-exchange", icon_color = "#FFCC80", label = "Swap", action = { keys = "x" } },
+  { key = 0, color = "#B86E14", icon = "tabler:arrows-move", icon_color = "#FFFFFF", label = "Move", action = { keys = "m" } },
+  { key = 1, color = "#AA7319", icon = "tabler:marquee-2", icon_color = "#FFFFFF", label = "Rectangle", action = { keys = "r" } },
+  { key = 2, color = "#9B781E", icon = "tabler:lasso", icon_color = "#FFFFFF", label = "Free select", action = { keys = "f" } },
+  { key = 3, color = "#8B7C22", icon = "tabler-filled:wand", icon_color = "#FFFFFF", label = "Fuzzy", action = { keys = "u" } },
+  { key = 4, color = "#7A7F25", icon = "tabler:crop", icon_color = "#FFFFFF", label = "Crop", action = { keys = "shift+c" } },
+  { key = 5, color = "#A7741A", icon = "tabler:brush", icon_color = "#FFFFFF", label = "Paint", action = { keys = "p" } },
+  { key = 6, color = "#98791F", icon = "tabler:eraser", icon_color = "#FFFFFF", label = "Eraser", action = { keys = "shift+e" } },
+  { key = 7, color = "#887C22", icon = "tabler:color-picker", icon_color = "#FFFFFF", label = "Picker", action = { keys = "o" } },
+  { key = 8, color = "#768025", icon = "tabler:typography", icon_color = "#FFFFFF", label = "Text", action = { keys = "t" } },
+  { key = 9, color = "#638228", icon = "tabler:arrows-exchange", icon_color = "#FFFFFF", label = "Swap", action = { keys = "x" } },
 ]
 
 [profiles.knobs.right]

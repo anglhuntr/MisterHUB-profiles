@@ -17,14 +17,14 @@ effect = "static"
 [[profiles.pages]]
 name = "Minecraft Bedrock"
 keys = [
-  { key = 0, icon = "tabler:backpack", icon_color = "#9CCC65", label = "Inventory", action = { game_keys = "e" } },
-  { key = 1, icon = "down", icon_color = "#9CCC65", label = "Drop", action = { game_keys = "q" } },
-  { key = 2, icon = "tabler:switch-horizontal", icon_color = "#9CCC65", label = "Offhand", action = { game_keys = "f" } },
-  { key = 3, icon = "tabler-filled:message", icon_color = "#9CCC65", label = "Chat", action = { game_keys = "t" } },
-  { key = 4, icon = "terminal", icon_color = "#9CCC65", label = "Command", action = { game_keys = "/" } },
-  { key = 5, icon = "people", icon_color = "#FFD54F", label = "Friends", action = { game_keys = "f4" } },
-  { key = 6, icon = "tabler-filled:camera-rotate", icon_color = "#FFD54F", label = "Perspective", action = { game_keys = "f5" } },
-  { key = 7, icon = "eye-off", icon_color = "#FFD54F", label = "Hide HUD", action = { game_keys = "f1" } },
-  { key = 8, icon = "tabler-filled:camera", icon_color = "#FFD54F", label = "Screenshot", action = { game_keys = "f2" } },
-  { key = 9, icon = "fullscreen", icon_color = "#FFD54F", label = "Fullscreen", action = { game_keys = "f11" } },
+  { key = 0, color = "#54842A", icon = "tabler:backpack", icon_color = "#FFFFFF", label = "Inventory", action = { game_keys = "e" } },
+  { key = 1, color = "#418435", icon = "down", icon_color = "#FFFFFF", label = "Drop", action = { game_keys = "q" } },
+  { key = 2, color = "#298340", icon = "tabler:switch-horizontal", icon_color = "#FFFFFF", label = "Offhand", action = { game_keys = "f" } },
+  { key = 3, color = "#00824A", icon = "tabler-filled:message", icon_color = "#FFFFFF", label = "Chat", action = { game_keys = "t" } },
+  { key = 4, color = "#008054", icon = "terminal", icon_color = "#FFFFFF", label = "Command", action = { game_keys = "/" } },
+  { key = 5, color = "#3C8438", icon = "people", icon_color = "#FFFFFF", label = "Friends", action = { game_keys = "f4" } },
+  { key = 6, color = "#228342", icon = "tabler-filled:camera-rotate", icon_color = "#FFFFFF", label = "Perspective", action = { game_keys = "f5" } },
+  { key = 7, color = "#00824C", icon = "eye-off", icon_color = "#FFFFFF", label = "Hide HUD", action = { game_keys = "f1" } },
+  { key = 8, color = "#008056", icon = "tabler-filled:camera", icon_color = "#FFFFFF", label = "Screenshot", action = { game_keys = "f2" } },
+  { key = 9, color = "#007D5F", icon = "fullscreen", icon_color = "#FFFFFF", label = "Fullscreen", action = { game_keys = "f11" } },
 ]

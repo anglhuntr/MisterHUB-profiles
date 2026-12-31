@@ -17,15 +17,15 @@ effect = "static"
 [[profiles.pages]]
 name = "Star Citizen"
 keys = [
-  { key = 0, icon = "tabler-filled:device-tablet", icon_color = "#90CAF9", label = "mobiGlas", action = { game_keys = "f1" } },
-  { key = 1, icon = "tabler-filled:map", icon_color = "#90CAF9", label = "Starmap", action = { game_keys = "f2" } },
-  { key = 2, icon = "tabler:address-book", icon_color = "#90CAF9", label = "Contacts", action = { game_keys = "f11" } },
-  { key = 3, icon = "tabler:rocket", icon_color = "#90CAF9", label = "Flight ready", action = { game_keys = "r" } },
-  { key = 4, icon = "power", icon_color = "#90CAF9", label = "Power", action = { game_keys = "u" } },
-  { key = 5, icon = "tabler-filled:bolt", icon_color = "#FFD54F", label = "Quantum", action = { game_keys = "b" } },
-  { key = 6, icon = "tabler-filled:plane-arrival", icon_color = "#FFD54F", label = "Landing", action = { game_keys = "alt+n" } },
-  { key = 7, icon = "tabler-filled:radar", icon_color = "#FFD54F", label = "Scanning", action = { game_keys = "v" } },
-  { key = 8, icon = "tabler-filled:gauge", icon_color = "#FFD54F", label = "Cruise", action = { game_keys = "c" } },
-  { key = 9, icon = "tabler:arrows-split", icon_color = "#FFD54F", label = "Decoupled", action = { game_keys = "alt+c" } },
-  { key = 10, icon = "tabler-filled:droplet", icon_color = "#80CBC4", label = "Wipe visor", action = { game_keys = "alt+x" } },
+  { key = 0, color = "#0076D1", icon = "tabler-filled:device-tablet", icon_color = "#FFFFFF", label = "mobiGlas", action = { game_keys = "f1" } },
+  { key = 1, color = "#2B6ED1", icon = "tabler-filled:map", icon_color = "#FFFFFF", label = "Starmap", action = { game_keys = "f2" } },
+  { key = 2, color = "#4166CF", icon = "tabler:address-book", icon_color = "#FFFFFF", label = "Contacts", action = { game_keys = "f11" } },
+  { key = 3, color = "#515FCB", icon = "tabler:rocket", icon_color = "#FFFFFF", label = "Flight ready", action = { game_keys = "r" } },
+  { key = 4, color = "#5D57C5", icon = "power", icon_color = "#FFFFFF", label = "Power", action = { game_keys = "u" } },
+  { key = 5, color = "#306DD1", icon = "tabler-filled:bolt", icon_color = "#FFFFFF", label = "Quantum", action = { game_keys = "b" } },
+  { key = 6, color = "#4465CE", icon = "tabler-filled:plane-arrival", icon_color = "#FFFFFF", label = "Landing", action = { game_keys = "alt+n" } },
+  { key = 7, color = "#535DCA", icon = "tabler-filled:radar", icon_color = "#FFFFFF", label = "Scanning", action = { game_keys = "v" } },
+  { key = 8, color = "#5F56C4", icon = "tabler-filled:gauge", icon_color = "#FFFFFF", label = "Cruise", action = { game_keys = "c" } },
+  { key = 9, color = "#694EBD", icon = "tabler:arrows-split", icon_color = "#FFFFFF", label = "Decoupled", action = { game_keys = "alt+c" } },
+  { key = 10, color = "#4863CD", icon = "tabler-filled:droplet", icon_color = "#FFFFFF", label = "Wipe visor", action = { game_keys = "alt+x" } },
 ]

@@ -17,31 +17,31 @@ effect = "static"
 [[profiles.pages]]
 name = "Edit"
 keys = [
-  { key = 0, icon = "tabler:command", icon_color = "#4FC3F7", label = "Commands", action = { keys = "ctrl+shift+p" } },
-  { key = 1, icon = "tabler:file-search", icon_color = "#4FC3F7", label = "Open file", action = { keys = "ctrl+p" } },
-  { key = 2, icon = "terminal", icon_color = "#4FC3F7", label = "Terminal", action = { keys = "ctrl+`" } },
-  { key = 3, icon = "tabler-filled:layout-sidebar", icon_color = "#4FC3F7", label = "Sidebar", action = { keys = "ctrl+b" } },
-  { key = 4, icon = "tabler:message-code", icon_color = "#4FC3F7", label = "Comment", action = { keys = "ctrl+/" } },
-  { key = 5, icon = "tabler:align-left", icon_color = "#AED581", label = "Format", action = { keys = "shift+alt+f" } },
-  { key = 6, icon = "search", icon_color = "#AED581", label = "Search all", action = { keys = "ctrl+shift+f" } },
-  { key = 7, icon = "tabler:forms", icon_color = "#AED581", label = "Rename", action = { keys = "f2" } },
-  { key = 8, icon = "tabler-filled:arrow-guide", icon_color = "#AED581", label = "Definition", action = { keys = "f12" } },
-  { key = 9, icon = "tabler-filled:dots", icon_color = "#AED581", label = "Debug", action = { page = "next" } },
+  { key = 0, color = "#007FBC", icon = "tabler:command", icon_color = "#FFFFFF", label = "Commands", action = { keys = "ctrl+shift+p" } },
+  { key = 1, color = "#0078BE", icon = "tabler:file-search", icon_color = "#FFFFFF", label = "Open file", action = { keys = "ctrl+p" } },
+  { key = 2, color = "#1372BF", icon = "terminal", icon_color = "#FFFFFF", label = "Terminal", action = { keys = "ctrl+`" } },
+  { key = 3, color = "#2F6BBE", icon = "tabler-filled:layout-sidebar", icon_color = "#FFFFFF", label = "Sidebar", action = { keys = "ctrl+b" } },
+  { key = 4, color = "#4064BC", icon = "tabler:message-code", icon_color = "#FFFFFF", label = "Comment", action = { keys = "ctrl+/" } },
+  { key = 5, color = "#0077BE", icon = "tabler:align-left", icon_color = "#FFFFFF", label = "Format", action = { keys = "shift+alt+f" } },
+  { key = 6, color = "#1B70BF", icon = "search", icon_color = "#FFFFFF", label = "Search all", action = { keys = "ctrl+shift+f" } },
+  { key = 7, color = "#3369BE", icon = "tabler:forms", icon_color = "#FFFFFF", label = "Rename", action = { keys = "f2" } },
+  { key = 8, color = "#4362BC", icon = "tabler-filled:arrow-guide", icon_color = "#FFFFFF", label = "Definition", action = { keys = "f12" } },
+  { key = 9, color = "#4F5CB8", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "Debug", action = { page = "next" } },
 ]
 
 [[profiles.pages]]
 name = "Debug"
 keys = [
-  { key = 0, icon = "play", icon_color = "#81C784", label = "Debug", action = { keys = "f5" } },
-  { key = 1, icon = "tabler-filled:circle-dot", icon_color = "#E57373", label = "Breakpoint", action = { keys = "f9" } },
-  { key = 2, icon = "tabler:arrow-forward", icon_color = "#4FC3F7", label = "Step over", action = { keys = "f10" } },
-  { key = 3, icon = "tabler:arrow-down-right", icon_color = "#4FC3F7", label = "Step into", action = { keys = "f11" } },
-  { key = 4, icon = "stop", icon_color = "#E57373", label = "Stop", action = { keys = "shift+f5" } },
-  { key = 5, icon = "tabler-filled:layout-columns", icon_color = "#AED581", label = "Split", action = { keys = "ctrl+\\" } },
-  { key = 6, icon = "tabler-filled:square-x", icon_color = "#AED581", label = "Close", action = { keys = "ctrl+f4" } },
-  { key = 7, icon = "save", icon_color = "#AED581", label = "Save all", action = { macro = [{ keys = "ctrl+k" }, { keys = "s" }] } },
-  { key = 8, icon = "tabler:focus-centered", icon_color = "#AED581", label = "Zen", action = { macro = [{ keys = "ctrl+k" }, { keys = "z" }] } },
-  { key = 9, icon = "undo", icon_color = "#AED581", label = "Back", action = { page = 1 } },
+  { key = 0, color = "#007FBC", icon = "play", icon_color = "#FFFFFF", label = "Debug", action = { keys = "f5" } },
+  { key = 1, color = "#0078BE", icon = "tabler-filled:circle-dot", icon_color = "#FFFFFF", label = "Breakpoint", action = { keys = "f9" } },
+  { key = 2, color = "#1372BF", icon = "tabler:arrow-forward", icon_color = "#FFFFFF", label = "Step over", action = { keys = "f10" } },
+  { key = 3, color = "#2F6BBE", icon = "tabler:arrow-down-right", icon_color = "#FFFFFF", label = "Step into", action = { keys = "f11" } },
+  { key = 4, color = "#4064BC", icon = "stop", icon_color = "#FFFFFF", label = "Stop", action = { keys = "shift+f5" } },
+  { key = 5, color = "#0077BE", icon = "tabler-filled:layout-columns", icon_color = "#FFFFFF", label = "Split", action = { keys = "ctrl+\\" } },
+  { key = 6, color = "#1B70BF", icon = "tabler-filled:square-x", icon_color = "#FFFFFF", label = "Close", action = { keys = "ctrl+f4" } },
+  { key = 7, color = "#3369BE", icon = "save", icon_color = "#FFFFFF", label = "Save all", action = { macro = [{ keys = "ctrl+k" }, { keys = "s" }] } },
+  { key = 8, color = "#4362BC", icon = "tabler:focus-centered", icon_color = "#FFFFFF", label = "Zen", action = { macro = [{ keys = "ctrl+k" }, { keys = "z" }] } },
+  { key = 9, color = "#4F5CB8", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
 ]
 
 [profiles.dial]

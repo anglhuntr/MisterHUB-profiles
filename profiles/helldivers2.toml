@@ -1,5 +1,6 @@
 # HELLDIVERS 2. Source: switchbladegaming.com and magicgameworld.com Helldivers 2 guides.
-# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+# The game's own keys are game hotkeys: each one key, pressed by its place on the keyboard and held a moment.
+# Save clip, Shot and Record are Windows' own (Game Bar) and work in any game.
 [[profiles]]
 name = "HELLDIVERS 2"
 icon = "tabler-filled:shield"
@@ -11,18 +12,20 @@ key_color = "#12120A"
 text_color = "#FFFDE7"
 
 [profiles.lighting]
-color = "#FFE710"
+color = "#A87C00"
 effect = "static"
 
 [[profiles.pages]]
 name = "HELLDIVERS 2"
 keys = [
-  { key = 0, icon = "tabler-filled:map", icon_color = "#FFF176", label = "Map", action = { game_keys = "tab" } },
-  { key = 1, icon = "tabler:first-aid-kit", icon_color = "#FFF176", label = "Stim", action = { game_keys = "v" } },
-  { key = 2, icon = "refresh", icon_color = "#FFF176", label = "Reload", action = { game_keys = "r" } },
-  { key = 3, icon = "tabler:hand-stop", icon_color = "#FFF176", label = "Melee", action = { game_keys = "f" } },
-  { key = 4, icon = "tabler:backpack", icon_color = "#FFF176", label = "Backpack", action = { game_keys = "5" } },
-  { key = 5, icon = "down", icon_color = "#81D4FA", label = "Crouch", action = { game_keys = "c" } },
-  { key = 6, icon = "tabler:arrow-bar-to-down", icon_color = "#81D4FA", label = "Prone", action = { game_keys = "z" } },
-  { key = 7, icon = "tabler:users-plus", icon_color = "#81D4FA", label = "Reinforce", action = { game_keys = "space" } },
+  { key = 0, color = "#A87C00", icon = "tabler-filled:map", icon_color = "#FFFFFF", label = "Map", action = { game_keys = "tab" } },
+  { key = 1, color = "#A97308", icon = "tabler:backpack", icon_color = "#FFFFFF", label = "Backpack", action = { game_keys = "5" } },
+  { key = 2, color = "#A96A0E", icon = "tabler:users-plus", icon_color = "#FFFFFF", label = "Reinforce", action = { game_keys = "space" } },
+  { key = 3, color = "#A96013", icon = "tabler:history", icon_color = "#FFFFFF", label = "Save clip", action = { keys = "win+alt+g" } },
+  { key = 4, color = "#A95616", icon = "tabler-filled:camera", icon_color = "#FFFFFF", label = "Shot", action = { keys = "win+alt+prtsc" } },
+  { key = 5, color = "#A97109", icon = "record", icon_color = "#FFFFFF", label = "Record", action = { keys = "win+alt+r" } },
+  { key = 6, color = "#A9680F", show = "gpu" },
+  { key = 7, color = "#A95E13", show = "cpu" },
+  { key = 8, color = "#A95416", show = "timer", action = { timer = 60 }, hold = { timer = "stop" } },
+  { key = 9, color = "#A84A19", show = "ram" },
 ]

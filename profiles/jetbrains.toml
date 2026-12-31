@@ -18,29 +18,29 @@ effect = "static"
 [[profiles.pages]]
 name = "Code"
 keys = [
-  { key = 0, icon = "search", icon_color = "#F48FB1", label = "Everywhere", action = { macro = [{ keys = "shift" }, { wait = 40 }, { keys = "shift" }] } },
-  { key = 1, icon = "tabler:command", icon_color = "#F48FB1", label = "Actions", action = { keys = "ctrl+shift+a" } },
-  { key = 2, icon = "tabler-filled:bulb", icon_color = "#F48FB1", label = "Fix", action = { keys = "alt+enter" } },
-  { key = 3, icon = "tabler:align-left", icon_color = "#F48FB1", label = "Reformat", action = { keys = "ctrl+alt+l" } },
-  { key = 4, icon = "tabler-filled:clock", icon_color = "#F48FB1", label = "Recent", action = { keys = "ctrl+e" } },
-  { key = 5, icon = "tabler-filled:arrow-guide", icon_color = "#FFB74D", label = "Declaration", action = { keys = "ctrl+b" } },
-  { key = 6, icon = "tabler:forms", icon_color = "#FFB74D", label = "Rename", action = { keys = "shift+f6" } },
-  { key = 7, icon = "tabler:file-search", icon_color = "#FFB74D", label = "Find in files", action = { keys = "ctrl+shift+f" } },
-  { key = 8, icon = "tabler:git-commit", icon_color = "#FFB74D", label = "Commit", action = { keys = "ctrl+k" } },
-  { key = 9, icon = "tabler-filled:dots", icon_color = "#FFB74D", label = "Run", action = { page = "next" } },
+  { key = 0, color = "#C43D50", icon = "search", icon_color = "#FFFFFF", label = "Everywhere", action = { macro = [{ keys = "shift" }, { wait = 40 }, { keys = "shift" }] } },
+  { key = 1, color = "#C13C3D", icon = "tabler:command", icon_color = "#FFFFFF", label = "Actions", action = { keys = "ctrl+shift+a" } },
+  { key = 2, color = "#BD3C26", icon = "tabler-filled:bulb", icon_color = "#FFFFFF", label = "Fix", action = { keys = "alt+enter" } },
+  { key = 3, color = "#B93C00", icon = "tabler:align-left", icon_color = "#FFFFFF", label = "Reformat", action = { keys = "ctrl+alt+l" } },
+  { key = 4, color = "#B33E00", icon = "tabler-filled:clock", icon_color = "#FFFFFF", label = "Recent", action = { keys = "ctrl+e" } },
+  { key = 5, color = "#C03C38", icon = "tabler-filled:arrow-guide", icon_color = "#FFFFFF", label = "Declaration", action = { keys = "ctrl+b" } },
+  { key = 6, color = "#BD3C21", icon = "tabler:forms", icon_color = "#FFFFFF", label = "Rename", action = { keys = "shift+f6" } },
+  { key = 7, color = "#B83D00", icon = "tabler:file-search", icon_color = "#FFFFFF", label = "Find in files", action = { keys = "ctrl+shift+f" } },
+  { key = 8, color = "#B23F00", icon = "tabler:git-commit", icon_color = "#FFFFFF", label = "Commit", action = { keys = "ctrl+k" } },
+  { key = 9, color = "#AB4200", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "Run", action = { page = "next" } },
 ]
 
 [[profiles.pages]]
 name = "Run"
 keys = [
-  { key = 0, icon = "play", icon_color = "#81C784", label = "Run", action = { keys = "shift+f10" } },
-  { key = 1, icon = "tabler-filled:bug", icon_color = "#81C784", label = "Debug", action = { keys = "shift+f9" } },
-  { key = 2, icon = "tabler-filled:circle-dot", icon_color = "#E57373", label = "Breakpoint", action = { keys = "ctrl+f8" } },
-  { key = 3, icon = "tabler:hammer", icon_color = "#F48FB1", label = "Build", action = { keys = "ctrl+f9" } },
-  { key = 4, icon = "tabler:git-pull-request", icon_color = "#F48FB1", label = "Update", action = { keys = "ctrl+t" } },
-  { key = 5 },
-  { key = 6 },
-  { key = 7 },
-  { key = 8 },
-  { key = 9, icon = "undo", icon_color = "#FFB74D", label = "Back", action = { page = 1 } },
+  { key = 0, color = "#C43D50", icon = "play", icon_color = "#FFFFFF", label = "Run", action = { keys = "shift+f10" } },
+  { key = 1, color = "#C13C3D", icon = "tabler-filled:bug", icon_color = "#FFFFFF", label = "Debug", action = { keys = "shift+f9" } },
+  { key = 2, color = "#BD3C26", icon = "tabler-filled:circle-dot", icon_color = "#FFFFFF", label = "Breakpoint", action = { keys = "ctrl+f8" } },
+  { key = 3, color = "#B93C00", icon = "tabler:hammer", icon_color = "#FFFFFF", label = "Build", action = { keys = "ctrl+f9" } },
+  { key = 4, color = "#B33E00", icon = "tabler:git-pull-request", icon_color = "#FFFFFF", label = "Update", action = { keys = "ctrl+t" } },
+  { key = 5, color = "#C03C38", icon = "tabler:arrow-forward", icon_color = "#FFFFFF", label = "Step over", action = { keys = "f8" } },
+  { key = 6, color = "#BD3C21", icon = "tabler:arrow-down-right", icon_color = "#FFFFFF", label = "Step into", action = { keys = "f7" } },
+  { key = 7, color = "#B83D00", icon = "forward", icon_color = "#FFFFFF", label = "Resume", action = { keys = "f9" } },
+  { key = 8, color = "#B23F00", icon = "stop", icon_color = "#FFFFFF", label = "Stop", action = { keys = "ctrl+f2" } },
+  { key = 9, color = "#AB4200", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
 ]

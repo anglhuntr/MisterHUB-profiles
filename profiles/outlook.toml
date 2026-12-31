@@ -1,9 +1,11 @@
-# Outlook (classic). Source: Microsoft's "Keyboard shortcuts for Outlook" article.
+# Outlook, the classic one and the new one: New and Send are the only keys that differ.
+# Source: Microsoft's "Keyboard shortcuts for Outlook" article. The new Outlook's program name,
+# olk, is believed right but not yet checked.
 [[profiles]]
 name = "Outlook"
 icon = "tabler-filled:mail"
 base = "Base"
-apps = ["outlook"]
+apps = ["outlook", "olk"]
 
 [profiles.keypad]
 key_color = "#0B1724"
@@ -16,14 +18,14 @@ effect = "static"
 [[profiles.pages]]
 name = "Mail"
 keys = [
-  { key = 0, icon = "tabler:mail-plus", icon_color = "#81D4FA", label = "New", action = { keys = "ctrl+shift+m" } },
-  { key = 1, icon = "undo", icon_color = "#81D4FA", label = "Reply", action = { keys = "ctrl+r" } },
-  { key = 2, icon = "tabler:arrow-back-up-double", icon_color = "#81D4FA", label = "Reply all", action = { keys = "ctrl+shift+r" } },
-  { key = 3, icon = "redo", icon_color = "#81D4FA", label = "Forward", action = { keys = "ctrl+f" } },
-  { key = 4, icon = "tabler-filled:send", icon_color = "#81D4FA", label = "Send", action = { keys = "alt+s" } },
-  { key = 5, icon = "tabler-filled:inbox", icon_color = "#FFCC80", label = "Mail", action = { keys = "ctrl+1" } },
-  { key = 6, icon = "tabler-filled:calendar", icon_color = "#FFCC80", label = "Calendar", action = { keys = "ctrl+2" } },
-  { key = 7, icon = "tabler-filled:mail-opened", icon_color = "#FFCC80", label = "Read", action = { keys = "ctrl+q" } },
-  { key = 8, icon = "tabler-filled:flag", icon_color = "#FFCC80", label = "Flag", action = { keys = "insert" } },
-  { key = 9, icon = "tabler:calendar-plus", icon_color = "#FFCC80", label = "Meeting", action = { keys = "ctrl+shift+q" } },
+  { key = 0, color = "#0875D1", icon = "tabler:mail-plus", icon_color = "#FFFFFF", label = "New", action = { by_app = { olk = { keys = "ctrl+n" }, "*" = { keys = "ctrl+shift+m" } } } },
+  { key = 1, color = "#316ED0", icon = "undo", icon_color = "#FFFFFF", label = "Reply", action = { keys = "ctrl+r" } },
+  { key = 2, color = "#4566CE", icon = "tabler:arrow-back-up-double", icon_color = "#FFFFFF", label = "Reply all", action = { keys = "ctrl+shift+r" } },
+  { key = 3, color = "#535ECA", icon = "redo", icon_color = "#FFFFFF", label = "Forward", action = { keys = "ctrl+f" } },
+  { key = 4, color = "#5F57C4", icon = "tabler-filled:send", icon_color = "#FFFFFF", label = "Send", action = { by_app = { olk = { keys = "ctrl+enter" }, "*" = { keys = "alt+s" } } } },
+  { key = 5, color = "#356CD0", icon = "tabler-filled:inbox", icon_color = "#FFFFFF", label = "Mail", action = { keys = "ctrl+1" } },
+  { key = 6, color = "#4864CD", icon = "tabler-filled:calendar", icon_color = "#FFFFFF", label = "Calendar", action = { keys = "ctrl+2" } },
+  { key = 7, color = "#565DC9", icon = "tabler-filled:mail-opened", icon_color = "#FFFFFF", label = "Read", action = { keys = "ctrl+q" } },
+  { key = 8, color = "#6155C3", icon = "tabler-filled:flag", icon_color = "#FFFFFF", label = "Flag", action = { keys = "insert" } },
+  { key = 9, color = "#6B4EBB", icon = "delete", icon_color = "#FFFFFF", label = "Delete", action = { keys = "delete" } },
 ]

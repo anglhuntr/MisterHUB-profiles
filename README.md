@@ -1,11 +1,11 @@
 # MisterHUB profiles
 
 Profiles for [MisterHUB](https://github.com/anglhuntr/MisterHUB), the open-source software for
-the Cooler Master MasterHUB. Browse and add them from MisterHUB's Settings: **Add → Apps from the
-gallery…** or **Add → Games from the gallery…**.
+the Cooler Master MasterHUB: 35 for apps and 53 for games. Browse and add them from MisterHUB's
+Settings: **Add → Apps from the gallery…** or **Add → Games from the gallery…**.
 
-From MisterHUB 0.3.5 on, a profile you add takes the key style (soft gradient, solid, glow or
-classic) of the profile you have open, so it matches the rest of your hub.
+Their icons are built into MisterHUB from 0.5.0 on. A profile you add takes the key style (soft
+gradient, solid, glow or classic) of the profile you have open, so it matches the rest of your hub.
 
 | Photoshop | Premiere Pro |
 |:---:|:---:|
@@ -36,11 +36,14 @@ profile with the app yet. If you try one, open an issue to say how it went.
 4. Leave out `style` and `gauge`, which an export from MisterHUB 0.3.5 or later can have. MisterHUB
    gives the profile the style of whoever adds it, and versions before 0.3.5 can't read a profile
    with either.
-5. Put where the shortcuts come from in a comment at the top, and in `source` in `index.json`.
-6. Add an entry to `index.json`, with `kind` set to `app` or `game` (which half of the gallery it's
+5. Let color run across the profile's own keys (their `color`), with white icons (`icon_color`), and
+   leave the shared bottom row dark. Keep red for keys that end or delete something. Fill all ten
+   keys above that row, with labels short enough to stay large.
+6. Put where the shortcuts come from in a comment at the top, and in `source` in `index.json`.
+7. Add an entry to `index.json`, with `kind` set to `app` or `game` (which half of the gallery it's
    listed in) and a `group`, then run `powershell -File tools\update-index.ps1` to fill in its
    SHA-256.
-7. Check it with MisterHUB's test, from a MisterHUB checkout:
+8. Check it with MisterHUB's test, from a MisterHUB checkout:
 
    ```powershell
    $env:MISTERHUB_GALLERY = 'C:\path\to\MisterHUB-profiles\'; cargo test -p misterhubd a_gallery_folder_checks_out -- --ignored

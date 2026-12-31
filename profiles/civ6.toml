@@ -17,16 +17,16 @@ effect = "static"
 [[profiles.pages]]
 name = "Civilization VI"
 keys = [
-  { key = 0, icon = "tabler-filled:player-skip-forward", icon_color = "#90CAF9", label = "End turn", action = { game_keys = "enter" } },
-  { key = 1, icon = "tabler-filled:flask", icon_color = "#90CAF9", label = "Tech tree", action = { game_keys = "t" } },
-  { key = 2, icon = "tabler:building-bank", icon_color = "#90CAF9", label = "Civics", action = { game_keys = "c" } },
-  { key = 3, icon = "tabler-filled:crown", icon_color = "#90CAF9", label = "Government", action = { game_keys = "f7" } },
-  { key = 4, icon = "tabler-filled:coin", icon_color = "#90CAF9", label = "Trade", action = { game_keys = "f4" } },
-  { key = 5, icon = "tabler-filled:star", icon_color = "#FFD54F", label = "Great People", action = { game_keys = "o" } },
-  { key = 6, icon = "tabler-filled:sparkles", icon_color = "#FFD54F", label = "Religion", action = { game_keys = "l" } },
-  { key = 7, icon = "tabler:building-community", icon_color = "#FFD54F", label = "City-States", action = { game_keys = "f2" } },
-  { key = 8, icon = "tabler-filled:book", icon_color = "#FFD54F", label = "Civilopedia", action = { game_keys = "f9" } },
-  { key = 9, icon = "tabler-filled:map", icon_color = "#FFD54F", label = "Strategy view", action = { game_keys = "=" } },
-  { key = 10, icon = "save", icon_color = "#A5D6A7", label = "Quick save", action = { game_keys = "f5" } },
-  { key = 11, icon = "upload", icon_color = "#A5D6A7", label = "Quick load", action = { game_keys = "f6" } },
+  { key = 0, color = "#2773D0", icon = "tabler-filled:player-skip-forward", icon_color = "#FFFFFF", label = "End turn", action = { game_keys = "enter" } },
+  { key = 1, color = "#3E6CCE", icon = "tabler-filled:flask", icon_color = "#FFFFFF", label = "Tech tree", action = { game_keys = "t" } },
+  { key = 2, color = "#4E64CB", icon = "tabler:building-bank", icon_color = "#FFFFFF", label = "Civics", action = { game_keys = "c" } },
+  { key = 3, color = "#5B5DC6", icon = "tabler-filled:crown", icon_color = "#FFFFFF", label = "Government", action = { game_keys = "f7" } },
+  { key = 4, color = "#6556C0", icon = "tabler-filled:coin", icon_color = "#FFFFFF", label = "Trade", action = { game_keys = "f4" } },
+  { key = 5, color = "#426ACE", icon = "tabler-filled:star", icon_color = "#FFFFFF", label = "People", action = { game_keys = "o" } },
+  { key = 6, color = "#5163CA", icon = "tabler-filled:sparkles", icon_color = "#FFFFFF", label = "Religion", action = { game_keys = "l" } },
+  { key = 7, color = "#5D5BC5", icon = "tabler:building-community", icon_color = "#FFFFFF", label = "City-States", action = { game_keys = "f2" } },
+  { key = 8, color = "#6754BE", icon = "tabler-filled:book", icon_color = "#FFFFFF", label = "Civilopedia", action = { game_keys = "f9" } },
+  { key = 9, color = "#704DB7", icon = "tabler-filled:map", icon_color = "#FFFFFF", label = "Strategy", action = { game_keys = "=" } },
+  { key = 10, color = "#5361C9", icon = "save", icon_color = "#FFFFFF", label = "Quick save", action = { game_keys = "f5" } },
+  { key = 11, color = "#5F5AC4", icon = "upload", icon_color = "#FFFFFF", label = "Quick load", action = { game_keys = "f6" } },
 ]

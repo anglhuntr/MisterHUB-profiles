@@ -1,7 +1,7 @@
-# File Explorer and the desktop. Both are explorer.exe, so the hub turns to
-# it whenever a folder window or the desktop is in front (the taskbar, Start and Task View don't
-# count). Page 1 works on files, page 2 has Windows' own tools. Windows' standard shortcuts.
-# Snip, Settings, Task Manager and Run show their own icons from Windows.
+# File Explorer and the desktop. Both are explorer.exe, so the hub turns to it whenever a folder
+# window or the desktop is in front (the taskbar, Start and Task View don't count). Page 1 works
+# on files, page 2 has Windows' own tools, and page 3 places windows and changes desktops.
+# Source: Windows' standard keyboard shortcuts.
 [[profiles]]
 name = "Windows"
 icon = "tabler-filled:folder"
@@ -10,158 +10,53 @@ apps = ["explorer"]
 
 [profiles.keypad]
 key_color = "#101820"
-text_color = "#E6F2FF"
+text_color = "#F1F3F7"
 
 [profiles.lighting]
 color = "#0078D4"
+effect = "static"
 
 [[profiles.pages]]
 name = "Files"
-
-[[profiles.pages.keys]]
-key = 0
-icon = "tabler:folder-plus"
-icon_color = "#4CC2FF"
-label = "New folder"
-action = { keys = "ctrl+shift+n" }
-
-[[profiles.pages.keys]]
-key = 1
-icon = "tabler-filled:pencil"
-icon_color = "#4CC2FF"
-label = "Rename"
-action = { keys = "f2" }
-
-[[profiles.pages.keys]]
-key = 2
-icon = "copy"
-icon_color = "#4CC2FF"
-label = "Copy"
-action = { keys = "ctrl+c" }
-
-[[profiles.pages.keys]]
-key = 3
-icon = "paste"
-icon_color = "#4CC2FF"
-label = "Paste"
-action = { keys = "ctrl+v" }
-
-[[profiles.pages.keys]]
-key = 4
-icon = "delete"
-icon_color = "#FF8A80"
-label = "Delete"
-action = { keys = "delete" }
-
-[[profiles.pages.keys]]
-key = 5
-icon = "back"
-icon_color = "#4CC2FF"
-label = "Back"
-action = { keys = "alt+left" }
-
-[[profiles.pages.keys]]
-key = 6
-icon = "up"
-icon_color = "#4CC2FF"
-label = "Up"
-action = { keys = "alt+up" }
-
-[[profiles.pages.keys]]
-key = 7
-icon = "search"
-icon_color = "#4CC2FF"
-label = "Search"
-action = { keys = "ctrl+e" }
-
-[[profiles.pages.keys]]
-key = 8
-icon = "tabler-filled:layout-sidebar-right"
-icon_color = "#4CC2FF"
-label = "Preview"
-action = { keys = "alt+p" }
-
-[[profiles.pages.keys]]
-key = 9
-icon = "tabler-filled:dots"
-icon_color = "#4CC2FF"
-label = "Tools"
-action = { page = "next" }
+keys = [
+  { key = 0, color = "#0076D1", icon = "tabler:folder-plus", icon_color = "#FFFFFF", label = "New folder", action = { keys = "ctrl+shift+n" } },
+  { key = 1, color = "#2D6ED1", icon = "tabler-filled:pencil", icon_color = "#FFFFFF", label = "Rename", action = { keys = "f2" } },
+  { key = 2, color = "#4266CF", icon = "copy", icon_color = "#FFFFFF", label = "Copy", action = { keys = "ctrl+c" } },
+  { key = 3, color = "#515ECB", icon = "paste", icon_color = "#FFFFFF", label = "Paste", action = { keys = "ctrl+v" } },
+  { key = 4, icon = "delete", icon_color = "#FFFFFF", label = "Delete", action = { keys = "delete" }, color = "#C62828" },
+  { key = 5, color = "#326CD0", icon = "back", icon_color = "#FFFFFF", label = "Back", action = { keys = "alt+left" } },
+  { key = 6, color = "#4665CE", icon = "up", icon_color = "#FFFFFF", label = "Up", action = { keys = "alt+up" } },
+  { key = 7, color = "#545DCA", icon = "search", icon_color = "#FFFFFF", label = "Search", action = { keys = "ctrl+e" } },
+  { key = 8, color = "#6055C4", icon = "tabler-filled:layout-sidebar-right", icon_color = "#FFFFFF", label = "Preview", action = { keys = "alt+p" } },
+  { key = 9, color = "#6A4EBD", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "Tools", action = { page = "next" } },
+]
 
 [[profiles.pages]]
 name = "Tools"
+keys = [
+  { key = 0, color = "#0076D1", icon = "home", icon_color = "#FFFFFF", label = "Desktop", action = { keys = "win+d" } },
+  { key = 1, color = "#2D6ED1", icon = "window", icon_color = "#FFFFFF", label = "Task view", action = { keys = "win+tab" } },
+  { key = 2, color = "#4266CF", icon = "screenshot", icon_color = "#FFFFFF", label = "Snip", action = { keys = "win+shift+s" } },
+  { key = 3, color = "#515ECB", icon = "tabler-filled:clipboard-list", icon_color = "#FFFFFF", label = "Clipboard", action = { keys = "win+v" } },
+  { key = 4, color = "#5E57C5", icon = "tabler-filled:mood-smile", icon_color = "#FFFFFF", label = "Emoji", action = { keys = "win+." } },
+  { key = 5, color = "#326CD0", icon = "settings", icon_color = "#FFFFFF", label = "Settings", action = { run = ["explorer.exe", "ms-settings:"] } },
+  { key = 6, color = "#4665CE", icon = "tabler:activity", icon_color = "#FFFFFF", label = "Task Mgr", action = { keys = "ctrl+shift+esc" } },
+  { key = 7, color = "#545DCA", icon = "terminal", icon_color = "#FFFFFF", label = "Run", action = { keys = "win+r" } },
+  { key = 8, color = "#6055C4", icon = "lock", icon_color = "#FFFFFF", label = "Lock", action = { keys = "win+l" } },
+  { key = 9, color = "#6A4EBD", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "Snap", action = { page = "next" } },
+]
 
-[[profiles.pages.keys]]
-key = 0
-icon = "home"
-icon_color = "#4CC2FF"
-label = "Desktop"
-action = { keys = "win+d" }
-
-[[profiles.pages.keys]]
-key = 1
-icon = "window"
-icon_color = "#4CC2FF"
-label = "Task view"
-action = { keys = "win+tab" }
-
-[[profiles.pages.keys]]
-key = 2
-icon = "screenshot"
-icon_color = "#4CC2FF"
-label = "Snip"
-app_icon = "Snipping Tool"
-action = { keys = "win+shift+s" }
-
-[[profiles.pages.keys]]
-key = 3
-icon = "tabler-filled:clipboard-list"
-icon_color = "#4CC2FF"
-label = "Clipboard"
-action = { keys = "win+v" }
-
-[[profiles.pages.keys]]
-key = 4
-icon = "tabler-filled:mood-smile"
-icon_color = "#4CC2FF"
-label = "Emoji"
-action = { keys = "win+." }
-
-[[profiles.pages.keys]]
-key = 5
-icon = "settings"
-icon_color = "#4CC2FF"
-label = "Settings"
-app_icon = "Settings"
-action = { run = ["explorer.exe", "ms-settings:"] }
-
-[[profiles.pages.keys]]
-key = 6
-icon = "tabler:activity"
-icon_color = "#4CC2FF"
-label = "Task Mgr"
-app_icon = "Task Manager"
-action = { keys = "ctrl+shift+esc" }
-
-[[profiles.pages.keys]]
-key = 7
-icon = "terminal"
-icon_color = "#4CC2FF"
-label = "Run"
-app_icon = "Run"
-action = { keys = "win+r" }
-
-[[profiles.pages.keys]]
-key = 8
-icon = "lock"
-label = "Lock"
-color = "#0078D4"
-action = { keys = "win+l" }
-
-[[profiles.pages.keys]]
-key = 9
-icon = "undo"
-icon_color = "#4CC2FF"
-label = "Files"
-action = { page = 1 }
-
+[[profiles.pages]]
+name = "Snap"
+keys = [
+  { key = 0, color = "#0076D1", icon = "tabler-filled:layout-sidebar", icon_color = "#FFFFFF", label = "Left half", action = { keys = "win+left" } },
+  { key = 1, color = "#2D6ED1", icon = "fullscreen", icon_color = "#FFFFFF", label = "Maximize", action = { keys = "win+up" } },
+  { key = 2, color = "#4266CF", icon = "tabler-filled:layout-sidebar-right", icon_color = "#FFFFFF", label = "Right half", action = { keys = "win+right" } },
+  { key = 3, color = "#515ECB", icon = "tabler:arrow-bar-down", icon_color = "#FFFFFF", label = "Minimize", action = { keys = "win+down" } },
+  { key = 4, color = "#5E57C5", icon = "tabler-filled:device-desktop", icon_color = "#FFFFFF", label = "Move over", action = { keys = "win+shift+right" } },
+  { key = 5, color = "#326CD0", icon = "tabler:layout-grid-add", icon_color = "#FFFFFF", label = "Add desk", action = { keys = "win+ctrl+d" } },
+  { key = 6, color = "#4665CE", icon = "tabler:arrow-left-bar", icon_color = "#FFFFFF", label = "Desk left", action = { keys = "win+ctrl+left" } },
+  { key = 7, color = "#545DCA", icon = "tabler:arrow-right-bar", icon_color = "#FFFFFF", label = "Desk right", action = { keys = "win+ctrl+right" } },
+  { key = 8, color = "#6055C4", icon = "tabler-filled:x", icon_color = "#FFFFFF", label = "End desk", action = { keys = "win+ctrl+f4" } },
+  { key = 9, color = "#6A4EBD", icon = "undo", icon_color = "#FFFFFF", label = "Files", action = { page = 1 } },
+]

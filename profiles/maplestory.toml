@@ -18,15 +18,15 @@ effect = "static"
 [[profiles.pages]]
 name = "MapleStory"
 keys = [
-  { key = 0, icon = "tabler:backpack", icon_color = "#FFCC80", label = "Inventory", action = { game_keys = "i" } },
-  { key = 1, icon = "tabler-filled:shield", icon_color = "#FFCC80", label = "Equipment", action = { game_keys = "u" } },
-  { key = 2, icon = "tabler-filled:sparkles", icon_color = "#FFCC80", label = "Skills", action = { game_keys = "k" } },
-  { key = 3, icon = "tabler:chart-bar", icon_color = "#FFCC80", label = "Stats", action = { game_keys = "c" } },
-  { key = 4, icon = "tabler-filled:list-check", icon_color = "#FFCC80", label = "Quests", action = { game_keys = "j" } },
-  { key = 5, icon = "tabler-filled:world", icon_color = "#A5D6A7", label = "World map", action = { game_keys = "n" } },
-  { key = 6, icon = "tabler-filled:map", icon_color = "#A5D6A7", label = "Minimap", action = { game_keys = "m" } },
-  { key = 7, icon = "people", icon_color = "#A5D6A7", label = "Party", action = { game_keys = "p" } },
-  { key = 8, icon = "tabler:users-group", icon_color = "#A5D6A7", label = "Guild", action = { game_keys = "g" } },
-  { key = 9, icon = "tabler-filled:shopping-cart", icon_color = "#A5D6A7", label = "Cash Shop", action = { game_keys = "`" } },
-  { key = 10, icon = "tabler-filled:camera", icon_color = "#90CAF9", label = "Screenshot", action = { game_keys = "scrolllock" } },
+  { key = 0, color = "#B95300", icon = "tabler:backpack", icon_color = "#FFFFFF", label = "Inventory", action = { game_keys = "i" } },
+  { key = 1, color = "#BA4B00", icon = "tabler-filled:shield", icon_color = "#FFFFFF", label = "Equipment", action = { game_keys = "u" } },
+  { key = 2, color = "#BA4300", icon = "tabler-filled:sparkles", icon_color = "#FFFFFF", label = "Skills", action = { game_keys = "k" } },
+  { key = 3, color = "#B93B0F", icon = "tabler:chart-bar", icon_color = "#FFFFFF", label = "Stats", action = { game_keys = "c" } },
+  { key = 4, color = "#B73428", icon = "tabler-filled:list-check", icon_color = "#FFFFFF", label = "Quests", action = { game_keys = "j" } },
+  { key = 5, color = "#BA4900", icon = "tabler-filled:world", icon_color = "#FFFFFF", label = "World map", action = { game_keys = "n" } },
+  { key = 6, color = "#BA4100", icon = "tabler-filled:map", icon_color = "#FFFFFF", label = "Minimap", action = { game_keys = "m" } },
+  { key = 7, color = "#B93916", icon = "people", icon_color = "#FFFFFF", label = "Party", action = { game_keys = "p" } },
+  { key = 8, color = "#B7332C", icon = "tabler:users-group", icon_color = "#FFFFFF", label = "Guild", action = { game_keys = "g" } },
+  { key = 9, color = "#B32D3B", icon = "tabler-filled:shopping-cart", icon_color = "#FFFFFF", label = "Cash Shop", action = { game_keys = "`" } },
+  { key = 10, color = "#BA3F00", icon = "tabler-filled:camera", icon_color = "#FFFFFF", label = "Screenshot", action = { game_keys = "scrolllock" } },
 ]

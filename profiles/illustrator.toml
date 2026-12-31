@@ -16,16 +16,16 @@ effect = "static"
 [[profiles.pages]]
 name = "Draw"
 keys = [
-  { key = 0, icon = "tabler-filled:pointer", icon_color = "#FFB74D", label = "Select", action = { keys = "v" } },
-  { key = 1, icon = "tabler:pointer-plus", icon_color = "#FFB74D", label = "Direct", action = { keys = "a" } },
-  { key = 2, icon = "tabler:vector-bezier", icon_color = "#FFB74D", label = "Pen", action = { keys = "p" } },
-  { key = 3, icon = "tabler:typography", icon_color = "#FFB74D", label = "Type", action = { keys = "t" } },
-  { key = 4, icon = "tabler-filled:rectangle", icon_color = "#FFB74D", label = "Rectangle", action = { keys = "m" } },
-  { key = 5, icon = "tabler-filled:artboard", icon_color = "#90CAF9", label = "Artboard", action = { keys = "shift+o" } },
-  { key = 6, icon = "tabler-filled:box-multiple", icon_color = "#90CAF9", label = "Group", action = { keys = "ctrl+g" } },
-  { key = 7, icon = "tabler-filled:lock", icon_color = "#90CAF9", label = "Lock", action = { keys = "ctrl+2" } },
-  { key = 8, icon = "eye-off", icon_color = "#90CAF9", label = "Hide", action = { keys = "ctrl+3" } },
-  { key = 9, icon = "tabler-filled:clipboard", icon_color = "#90CAF9", label = "In place", action = { keys = "shift+ctrl+v" } },
+  { key = 0, color = "#B55800", icon = "tabler-filled:pointer", icon_color = "#FFFFFF", label = "Select", action = { keys = "v" } },
+  { key = 1, color = "#B74F00", icon = "tabler:pointer-plus", icon_color = "#FFFFFF", label = "Direct", action = { keys = "a" } },
+  { key = 2, color = "#B84600", icon = "tabler:vector-bezier", icon_color = "#FFFFFF", label = "Pen", action = { keys = "p" } },
+  { key = 3, color = "#B83E00", icon = "tabler:typography", icon_color = "#FFFFFF", label = "Type", action = { keys = "t" } },
+  { key = 4, color = "#B73616", icon = "tabler-filled:rectangle", icon_color = "#FFFFFF", label = "Rectangle", action = { keys = "m" } },
+  { key = 5, color = "#B74D00", icon = "tabler-filled:artboard", icon_color = "#FFFFFF", label = "Artboard", action = { keys = "shift+o" } },
+  { key = 6, color = "#B84500", icon = "tabler-filled:box-multiple", icon_color = "#FFFFFF", label = "Group", action = { keys = "ctrl+g" } },
+  { key = 7, color = "#B83C00", icon = "tabler-filled:lock", icon_color = "#FFFFFF", label = "Lock", action = { keys = "ctrl+2" } },
+  { key = 8, color = "#B6351B", icon = "eye-off", icon_color = "#FFFFFF", label = "Hide", action = { keys = "ctrl+3" } },
+  { key = 9, color = "#B32E2F", icon = "tabler-filled:clipboard", icon_color = "#FFFFFF", label = "In place", action = { keys = "shift+ctrl+v" } },
 ]
 
 [profiles.dial]

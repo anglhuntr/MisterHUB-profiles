@@ -17,16 +17,16 @@ effect = "static"
 [[profiles.pages]]
 name = "Paint"
 keys = [
-  { key = 0, icon = "tabler:eraser", icon_color = "#90CAF9", label = "Eraser", action = { keys = "e" } },
-  { key = 1, icon = "tabler:flip-vertical", icon_color = "#90CAF9", label = "Mirror", action = { keys = "m" } },
-  { key = 2, icon = "tabler:rotate", icon_color = "#90CAF9", label = "Reset turn", action = { keys = "5" } },
-  { key = 3, icon = "search", icon_color = "#90CAF9", label = "Actions", action = { keys = "ctrl+enter" } },
-  { key = 4, icon = "undo", icon_color = "#FFCC80", label = "Undo", action = { keys = "ctrl+z" } },
-  { key = 5, icon = "redo", icon_color = "#FFCC80", label = "Redo", action = { keys = "ctrl+shift+z" } },
-  { key = 6, icon = "tabler:switch-horizontal", icon_color = "#A5D6A7", label = "Swap colors", action = { keys = "x" } },
-  { key = 7, icon = "tabler-filled:square-plus", icon_color = "#A5D6A7", label = "New layer", action = { keys = "insert" } },
-  { key = 8, icon = "tabler:maximize", icon_color = "#A5D6A7", label = "Canvas only", action = { keys = "tab" } },
-  { key = 9, icon = "tabler:deselect", icon_color = "#A5D6A7", label = "Deselect", action = { keys = "ctrl+shift+a" } },
+  { key = 0, color = "#0079CA", icon = "tabler:eraser", icon_color = "#FFFFFF", label = "Eraser", action = { keys = "e" } },
+  { key = 1, color = "#1A72CA", icon = "tabler:flip-vertical", icon_color = "#FFFFFF", label = "Mirror", action = { keys = "m" } },
+  { key = 2, color = "#356BC9", icon = "tabler:rotate", icon_color = "#FFFFFF", label = "Reset turn", action = { keys = "5" } },
+  { key = 3, color = "#4763C6", icon = "search", icon_color = "#FFFFFF", label = "Actions", action = { keys = "ctrl+enter" } },
+  { key = 4, color = "#545CC2", icon = "undo", icon_color = "#FFFFFF", label = "Undo", action = { keys = "ctrl+z" } },
+  { key = 5, color = "#2171CA", icon = "redo", icon_color = "#FFFFFF", label = "Redo", action = { keys = "ctrl+shift+z" } },
+  { key = 6, color = "#3969C9", icon = "tabler:switch-horizontal", icon_color = "#FFFFFF", label = "Swap colors", action = { keys = "x" } },
+  { key = 7, color = "#4962C6", icon = "tabler-filled:square-plus", icon_color = "#FFFFFF", label = "New layer", action = { keys = "insert" } },
+  { key = 8, color = "#565BC1", icon = "tabler:maximize", icon_color = "#FFFFFF", label = "Canvas only", action = { keys = "tab" } },
+  { key = 9, color = "#6153BB", icon = "tabler:deselect", icon_color = "#FFFFFF", label = "Deselect", action = { keys = "ctrl+shift+a" } },
 ]
 
 [profiles.dial]

@@ -17,16 +17,16 @@ effect = "static"
 [[profiles.pages]]
 name = "Hearts of Iron IV"
 keys = [
-  { key = 0, icon = "tabler:building-bank", icon_color = "#C5E1A5", label = "Government", action = { game_keys = "q" } },
-  { key = 1, icon = "tabler-filled:flask", icon_color = "#C5E1A5", label = "Research", action = { game_keys = "w" } },
-  { key = 2, icon = "people", icon_color = "#C5E1A5", label = "Diplomacy", action = { game_keys = "e" } },
-  { key = 3, icon = "tabler-filled:coin", icon_color = "#C5E1A5", label = "Trade", action = { game_keys = "r" } },
-  { key = 4, icon = "tabler:hammer", icon_color = "#C5E1A5", label = "Construction", action = { game_keys = "t" } },
-  { key = 5, icon = "tabler:building-factory", icon_color = "#FFD54F", label = "Production", action = { game_keys = "y" } },
-  { key = 6, icon = "tabler:user-plus", icon_color = "#FFD54F", label = "Recruitment", action = { game_keys = "u" } },
-  { key = 7, icon = "tabler-filled:truck", icon_color = "#FFD54F", label = "Logistics", action = { game_keys = "i" } },
-  { key = 8, icon = "pause", icon_color = "#FFD54F", label = "Pause", action = { game_keys = "space" } },
-  { key = 9, icon = "tabler-filled:map", icon_color = "#FFD54F", label = "Map mode", action = { game_keys = "f1" } },
-  { key = 10, icon = "tabler:packages", icon_color = "#90CAF9", label = "Supply", action = { game_keys = "f4" } },
-  { key = 11, icon = "search", icon_color = "#90CAF9", label = "Search", action = { game_keys = "f" } },
+  { key = 0, color = "#6E7C3B", icon = "tabler:building-bank", icon_color = "#FFFFFF", label = "Government", action = { game_keys = "q" } },
+  { key = 1, color = "#637C3F", icon = "tabler-filled:flask", icon_color = "#FFFFFF", label = "Research", action = { game_keys = "w" } },
+  { key = 2, color = "#577B43", icon = "people", icon_color = "#FFFFFF", label = "Diplomacy", action = { game_keys = "e" } },
+  { key = 3, color = "#4C7A48", icon = "tabler-filled:coin", icon_color = "#FFFFFF", label = "Trade", action = { game_keys = "r" } },
+  { key = 4, color = "#3F784D", icon = "tabler:hammer", icon_color = "#FFFFFF", label = "Build", action = { game_keys = "t" } },
+  { key = 5, color = "#617C40", icon = "tabler:building-factory", icon_color = "#FFFFFF", label = "Production", action = { game_keys = "y" } },
+  { key = 6, color = "#557B44", icon = "tabler:user-plus", icon_color = "#FFFFFF", label = "Recruit", action = { game_keys = "u" } },
+  { key = 7, color = "#497949", icon = "tabler-filled:truck", icon_color = "#FFFFFF", label = "Logistics", action = { game_keys = "i" } },
+  { key = 8, color = "#3C784E", icon = "pause", icon_color = "#FFFFFF", label = "Pause", action = { game_keys = "space" } },
+  { key = 9, color = "#2F7654", icon = "tabler-filled:map", icon_color = "#FFFFFF", label = "Map mode", action = { game_keys = "f1" } },
+  { key = 10, color = "#537A45", icon = "tabler:packages", icon_color = "#FFFFFF", label = "Supply", action = { game_keys = "f4" } },
+  { key = 11, color = "#47794A", icon = "search", icon_color = "#FFFFFF", label = "Search", action = { game_keys = "f" } },
 ]

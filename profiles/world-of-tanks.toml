@@ -11,24 +11,21 @@ key_color = "#12140C"
 text_color = "#F1F8E9"
 
 [profiles.lighting]
-color = "#8D6E63"
+color = "#6F8518"
 effect = "static"
 
 [[profiles.pages]]
 name = "World of Tanks"
 keys = [
-  { key = 0, icon = "tabler:circle-dashed", icon_color = "#C5E1A5", label = "Commands", action = { game_keys = "z" } },
-  { key = 1, icon = "tabler-filled:target", icon_color = "#C5E1A5", label = "Attack", action = { game_keys = "f2" } },
-  { key = 2, icon = "tabler-filled:home", icon_color = "#C5E1A5", label = "To base", action = { game_keys = "f3" } },
-  { key = 3, icon = "tabler:walk", icon_color = "#C5E1A5", label = "Follow me", action = { game_keys = "f4" } },
-  { key = 4, icon = "tabler-filled:thumb-up", icon_color = "#C5E1A5", label = "Yes", action = { game_keys = "f5" } },
-  { key = 5, icon = "tabler-filled:thumb-down", icon_color = "#FFD54F", label = "No", action = { game_keys = "f6" } },
-  { key = 6, icon = "tabler:sos", icon_color = "#FFD54F", label = "Help", action = { game_keys = "f7" } },
-  { key = 7, icon = "refresh", icon_color = "#FFD54F", label = "Reloading", action = { game_keys = "f8" } },
-  { key = 8, icon = "tabler:crosshair", icon_color = "#FFD54F", label = "Target", action = { game_keys = "t" } },
-  { key = 9, icon = "tabler-filled:circle-number-4", icon_color = "#FFD54F", label = "Item 1", action = { game_keys = "4" } },
-  { key = 10, icon = "tabler-filled:circle-number-5", icon_color = "#EF9A9A", label = "Item 2", action = { game_keys = "5" } },
-  { key = 11, icon = "tabler-filled:circle-number-6", icon_color = "#EF9A9A", label = "Item 3", action = { game_keys = "6" } },
-  { key = 12, icon = "tabler-filled:map", icon_color = "#EF9A9A", label = "Minimap", action = { game_keys = "m" } },
-  { key = 13, icon = "tabler-filled:message", icon_color = "#EF9A9A", label = "Chat", action = { game_keys = "enter" } },
+  { key = 0, color = "#6F8518", icon = "tabler:circle-dashed", icon_color = "#FFFFFF", label = "Commands", action = { game_keys = "z" } },
+  { key = 1, color = "#65852D", icon = "tabler-filled:target", icon_color = "#FFFFFF", label = "Attack", action = { game_keys = "f2" } },
+  { key = 2, color = "#5B863B", icon = "tabler-filled:home", icon_color = "#FFFFFF", label = "To base", action = { game_keys = "f3" } },
+  { key = 3, color = "#4F8647", icon = "tabler:walk", icon_color = "#FFFFFF", label = "Follow me", action = { game_keys = "f4" } },
+  { key = 4, color = "#428651", icon = "tabler-filled:thumb-up", icon_color = "#FFFFFF", label = "Yes", action = { game_keys = "f5" } },
+  { key = 5, color = "#638530", icon = "tabler-filled:thumb-down", icon_color = "#FFFFFF", label = "No", action = { game_keys = "f6" } },
+  { key = 6, color = "#59863E", icon = "tabler:sos", icon_color = "#FFFFFF", label = "Help", action = { game_keys = "f7" } },
+  { key = 7, color = "#4D8649", icon = "refresh", icon_color = "#FFFFFF", label = "Reloading", action = { game_keys = "f8" } },
+  { key = 8, color = "#3F8553", icon = "tabler:crosshair", icon_color = "#FFFFFF", label = "Target", action = { game_keys = "t" } },
+  { key = 9, color = "#2F855D", icon = "tabler-filled:map", icon_color = "#FFFFFF", label = "Minimap", action = { game_keys = "m" } },
+  { key = 10, color = "#568640", icon = "tabler-filled:message", icon_color = "#FFFFFF", label = "Chat", action = { game_keys = "enter" } },
 ]

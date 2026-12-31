@@ -18,31 +18,31 @@ effect = "static"
 [[profiles.pages]]
 name = "Browse"
 keys = [
-  { key = 0, icon = "back", icon_color = "#FF9E40", label = "Back", action = { keys = "alt+left" } },
-  { key = 1, icon = "forward", icon_color = "#FF9E40", label = "Forward", action = { keys = "alt+right" } },
-  { key = 2, icon = "refresh", icon_color = "#FF9E40", label = "Reload", action = { keys = "ctrl+r" } },
-  { key = 3, icon = "tabler-filled:square-plus", icon_color = "#FF9E40", label = "New tab", action = { keys = "ctrl+t" } },
-  { key = 4, icon = "tabler-filled:square-x", icon_color = "#FF9E40", label = "Close tab", action = { keys = "ctrl+w" } },
-  { key = 5, icon = "tabler:restore", icon_color = "#CE93D8", label = "Reopen", action = { keys = "ctrl+shift+t" } },
-  { key = 6, icon = "tabler:spy", icon_color = "#CE93D8", label = "Private", action = { keys = "ctrl+shift+p" } },
-  { key = 7, icon = "tabler-filled:bookmark", icon_color = "#CE93D8", label = "Bookmark", action = { keys = "ctrl+d" } },
-  { key = 8, icon = "download", icon_color = "#CE93D8", label = "Downloads", action = { keys = "ctrl+j" } },
-  { key = 9, icon = "tabler-filled:dots", icon_color = "#CE93D8", label = "More", action = { page = "next" } },
+  { key = 0, color = "#C34518", icon = "back", icon_color = "#FFFFFF", label = "Back", action = { keys = "alt+left" } },
+  { key = 1, color = "#C13E2E", icon = "forward", icon_color = "#FFFFFF", label = "Forward", action = { keys = "alt+right" } },
+  { key = 2, color = "#BE383E", icon = "refresh", icon_color = "#FFFFFF", label = "Reload", action = { keys = "ctrl+r" } },
+  { key = 3, color = "#BA334C", icon = "tabler-filled:square-plus", icon_color = "#FFFFFF", label = "New tab", action = { keys = "ctrl+t" } },
+  { key = 4, color = "#B43058", icon = "tabler-filled:square-x", icon_color = "#FFFFFF", label = "Close tab", action = { keys = "ctrl+w" } },
+  { key = 5, color = "#C03D32", icon = "tabler:restore", icon_color = "#FFFFFF", label = "Reopen", action = { keys = "ctrl+shift+t" } },
+  { key = 6, color = "#BD3741", icon = "tabler:spy", icon_color = "#FFFFFF", label = "Private", action = { keys = "ctrl+shift+p" } },
+  { key = 7, color = "#B9334E", icon = "tabler-filled:bookmark", icon_color = "#FFFFFF", label = "Bookmark", action = { keys = "ctrl+d" } },
+  { key = 8, color = "#B32F5A", icon = "download", icon_color = "#FFFFFF", label = "Downloads", action = { keys = "ctrl+j" } },
+  { key = 9, color = "#AD2D66", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
 ]
 
 [[profiles.pages]]
 name = "Tools"
 keys = [
-  { key = 0, icon = "search", icon_color = "#FF9E40", label = "Find", action = { keys = "ctrl+f" } },
-  { key = 1, icon = "tabler:history", icon_color = "#FF9E40", label = "History", action = { keys = "ctrl+h" } },
-  { key = 2, icon = "fullscreen", icon_color = "#FF9E40", label = "Full screen", action = { keys = "f11" } },
-  { key = 3, icon = "tabler:zoom-reset", icon_color = "#FF9E40", label = "Zoom 100%", action = { keys = "ctrl+0" } },
-  { key = 4, icon = "tabler-filled:app-window", icon_color = "#FF9E40", label = "New window", action = { keys = "ctrl+n" } },
-  { key = 5, icon = "mute", icon_color = "#CE93D8", label = "Mute tab", action = { keys = "ctrl+m" } },
-  { key = 6, icon = "print", icon_color = "#CE93D8", label = "Print", action = { keys = "ctrl+p" } },
-  { key = 7, icon = "code", icon_color = "#CE93D8", label = "Dev tools", action = { keys = "f12" } },
-  { key = 8, icon = "tabler-filled:link", icon_color = "#CE93D8", label = "Address", action = { keys = "ctrl+l" } },
-  { key = 9, icon = "undo", icon_color = "#CE93D8", label = "Back", action = { page = 1 } },
+  { key = 0, color = "#C34518", icon = "search", icon_color = "#FFFFFF", label = "Find", action = { keys = "ctrl+f" } },
+  { key = 1, color = "#C13E2E", icon = "tabler:history", icon_color = "#FFFFFF", label = "History", action = { keys = "ctrl+h" } },
+  { key = 2, color = "#BE383E", icon = "fullscreen", icon_color = "#FFFFFF", label = "Full screen", action = { keys = "f11" } },
+  { key = 3, color = "#BA334C", icon = "tabler:zoom-reset", icon_color = "#FFFFFF", label = "Zoom 100%", action = { keys = "ctrl+0" } },
+  { key = 4, color = "#B43058", icon = "tabler-filled:app-window", icon_color = "#FFFFFF", label = "Window", action = { keys = "ctrl+n" } },
+  { key = 5, color = "#C03D32", icon = "mute", icon_color = "#FFFFFF", label = "Mute tab", action = { keys = "ctrl+m" } },
+  { key = 6, color = "#BD3741", icon = "print", icon_color = "#FFFFFF", label = "Print", action = { keys = "ctrl+p" } },
+  { key = 7, color = "#B9334E", icon = "code", icon_color = "#FFFFFF", label = "Dev tools", action = { keys = "f12" } },
+  { key = 8, color = "#B32F5A", icon = "tabler-filled:link", icon_color = "#FFFFFF", label = "Address", action = { keys = "ctrl+l" } },
+  { key = 9, color = "#AD2D66", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
 ]
 
 [profiles.dial]

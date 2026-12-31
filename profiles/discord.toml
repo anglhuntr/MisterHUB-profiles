@@ -21,14 +21,14 @@ effect = "static"
 [[profiles.pages]]
 name = "Voice"
 keys = [
-  { key = 0, icon = "mic-off", icon_color = "#9FA8DA", label = "Mute", action = { app_keys = { app = "discord", keys = "ctrl+shift+m" } } },
-  { key = 1, icon = "tabler:headphones-off", icon_color = "#9FA8DA", label = "Deafen", action = { app_keys = { app = "discord", keys = "ctrl+shift+d" } } },
-  { key = 2, icon = "search", icon_color = "#9FA8DA", label = "Find", action = { keys = "ctrl+k" } },
-  { key = 3, icon = "tabler:message-2-down", icon_color = "#FFD54F", label = "Next unread", action = { keys = "alt+shift+down" } },
-  { key = 4, icon = "tabler:at", icon_color = "#FFD54F", label = "Mentions", action = { keys = "ctrl+i" } },
-  { key = 5, icon = "tabler-filled:pin", icon_color = "#FFD54F", label = "Pins", action = { keys = "ctrl+p" } },
-  { key = 6, icon = "tabler-filled:mood-happy", icon_color = "#FFD54F", label = "Emoji", action = { keys = "ctrl+e" } },
-  { key = 7, icon = "upload", icon_color = "#FFD54F", label = "Upload", action = { keys = "ctrl+shift+u" } },
-  { key = 8, icon = "people", icon_color = "#FFD54F", label = "Members", action = { keys = "ctrl+u" } },
-  { key = 9, icon = "tabler-filled:keyboard", icon_color = "#FFD54F", label = "Shortcuts", action = { keys = "ctrl+/" } },
+  { key = 0, color = "#5867D6", icon = "mic-off", icon_color = "#FFFFFF", label = "Mute", action = { app_keys = { app = "discord", keys = "ctrl+shift+m" } } },
+  { key = 1, color = "#655FD1", icon = "tabler:headphones-off", icon_color = "#FFFFFF", label = "Deafen", action = { app_keys = { app = "discord", keys = "ctrl+shift+d" } } },
+  { key = 2, color = "#6F57CA", icon = "search", icon_color = "#FFFFFF", label = "Find", action = { keys = "ctrl+k" } },
+  { key = 3, color = "#7850C1", icon = "tabler:message-2-down", icon_color = "#FFFFFF", label = "Unread", action = { keys = "alt+shift+down" } },
+  { key = 4, color = "#8049B7", icon = "tabler:at", icon_color = "#FFFFFF", label = "Mentions", action = { keys = "ctrl+i" } },
+  { key = 5, color = "#675DCF", icon = "tabler-filled:pin", icon_color = "#FFFFFF", label = "Pins", action = { keys = "ctrl+p" } },
+  { key = 6, color = "#7156C8", icon = "tabler-filled:mood-happy", icon_color = "#FFFFFF", label = "Emoji", action = { keys = "ctrl+e" } },
+  { key = 7, color = "#7A4EBF", icon = "upload", icon_color = "#FFFFFF", label = "Upload", action = { keys = "ctrl+shift+u" } },
+  { key = 8, color = "#8247B5", icon = "people", icon_color = "#FFFFFF", label = "Members", action = { keys = "ctrl+u" } },
+  { key = 9, color = "#8840A9", icon = "tabler-filled:keyboard", icon_color = "#FFFFFF", label = "Shortcuts", action = { keys = "ctrl+/" } },
 ]

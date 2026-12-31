@@ -23,17 +23,18 @@ name = "Player"
 
 [[profiles.pages.keys]]
 key = 0
+color = "#C13D64"
 icon = "previous"
-icon_color = "#FF5C8A"
+icon_color = "#FFFFFF"
 label = "Previous"
 action = { media = "previous" }
 
 [[profiles.pages.keys]]
 key = 1
+color = "#C03A52"
 icon = "play"
+icon_color = "#FFFFFF"
 label = "Play"
-color = "#FF5C8A"
-text_color = "#1E1428"
 action = { media = "play_pause" }
 
 [[profiles.pages.keys.looks]]
@@ -43,57 +44,65 @@ label = "Pause"
 
 [[profiles.pages.keys]]
 key = 2
+color = "#BE3840"
 icon = "next"
-icon_color = "#FF5C8A"
+icon_color = "#FFFFFF"
 label = "Next"
 action = { media = "next" }
 
 [[profiles.pages.keys]]
 key = 3
+color = "#BA372A"
 icon = "heart"
-icon_color = "#FFB86B"
+icon_color = "#FFFFFF"
 label = "Like"
 action = { by_app = { spotify = { keys = "alt+shift+b" } } }
 
 [[profiles.pages.keys]]
 key = 4
+color = "#B63808"
 icon = "search"
-icon_color = "#FFB86B"
+icon_color = "#FFFFFF"
 label = "Search"
 action = { by_app = { spotify = { keys = "ctrl+k" } } }
 
 [[profiles.pages.keys]]
 key = 5
+color = "#C0394F"
 icon = "tabler:rewind-backward-10"
-icon_color = "#FF5C8A"
+icon_color = "#FFFFFF"
 label = "Back 10 s"
 action = { seek = -10 }
 
 [[profiles.pages.keys]]
 key = 6
+color = "#BD383C"
 icon = "shuffle"
-icon_color = "#FFB86B"
+icon_color = "#FFFFFF"
 label = "Shuffle"
 action = { by_app = { spotify = { keys = "ctrl+s" } } }
 
 [[profiles.pages.keys]]
 key = 7
+color = "#BA3725"
 icon = "tabler:rewind-forward-10"
-icon_color = "#FF5C8A"
+icon_color = "#FFFFFF"
 label = "On 10 s"
 action = { seek = 10 }
 
 [[profiles.pages.keys]]
 key = 8
+color = "#B53800"
 icon = "repeat"
-icon_color = "#FFB86B"
+icon_color = "#FFFFFF"
 label = "Repeat"
 action = { by_app = { spotify = { keys = "ctrl+r" } } }
 
 [[profiles.pages.keys]]
 key = 9
+color = "#AF3A00"
 icon = "tabler-filled:dots"
-icon_color = "#FFB86B"
+icon_color = "#FFFFFF"
 label = "More"
 action = { page = "next" }
 
@@ -102,71 +111,81 @@ name = "More"
 
 [[profiles.pages.keys]]
 key = 0
+color = "#C13D64"
 icon = "tabler-filled:playlist"
-icon_color = "#FFB86B"
+icon_color = "#FFFFFF"
 label = "This song"
 action = { by_app = { spotify = { keys = "alt+shift+j" }, applemusic = { keys = "ctrl+l" } } }
 
 [[profiles.pages.keys]]
 key = 1
+color = "#C03A52"
 icon = "home"
-icon_color = "#FFB86B"
+icon_color = "#FFFFFF"
 label = "Home"
 action = { by_app = { spotify = { keys = "alt+shift+h" } } }
 
 [[profiles.pages.keys]]
 key = 2
+color = "#BE3840"
 icon = "tabler:books"
-icon_color = "#FFB86B"
+icon_color = "#FFFFFF"
 label = "Library"
 action = { by_app = { spotify = { keys = "alt+shift+0" } } }
 
 [[profiles.pages.keys]]
 key = 3
+color = "#BA372A"
 icon = "heart"
-icon_color = "#FFB86B"
+icon_color = "#FFFFFF"
 label = "Liked"
 action = { by_app = { spotify = { keys = "alt+shift+s" } } }
 
 [[profiles.pages.keys]]
 key = 4
+color = "#B63808"
 icon = "tabler:list-numbers"
-icon_color = "#FFB86B"
+icon_color = "#FFFFFF"
 label = "Queue"
 action = { by_app = { spotify = { keys = "alt+shift+q" } } }
 
 [[profiles.pages.keys]]
 key = 5
+color = "#C0394F"
 icon = "tabler-filled:picture-in-picture"
-icon_color = "#FF5C8A"
+icon_color = "#FFFFFF"
 label = "Mini"
 action = { by_app = { applemusic = { keys = "shift+ctrl+m" } } }
 
 [[profiles.pages.keys]]
 key = 6
+color = "#BD383C"
 icon = "fullscreen"
-icon_color = "#FF5C8A"
+icon_color = "#FFFFFF"
 label = "Full screen"
 action = { by_app = { applemusic = { keys = "shift+ctrl+f" } } }
 
 [[profiles.pages.keys]]
 key = 7
+color = "#BA3725"
 icon = "tabler-filled:adjustments-horizontal"
-icon_color = "#FF5C8A"
+icon_color = "#FFFFFF"
 label = "Equalizer"
 action = { by_app = { applemusic = { keys = "ctrl+shift+e" } } }
 
 [[profiles.pages.keys]]
 key = 8
+color = "#B53800"
 icon = "stop"
-icon_color = "#FF5C8A"
+icon_color = "#FFFFFF"
 label = "Stop"
 action = { media = "stop" }
 
 [[profiles.pages.keys]]
 key = 9
+color = "#AF3A00"
 icon = "undo"
-icon_color = "#FFB86B"
+icon_color = "#FFFFFF"
 label = "Back"
 action = { page = 1 }
 

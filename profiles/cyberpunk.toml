@@ -1,5 +1,6 @@
 # Cyberpunk 2077. Source: Cyberpunk 2077 Wiki (Fextralife), Controls.
-# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+# The game's own keys are game hotkeys: each one key, pressed by its place on the keyboard and held a moment.
+# Save clip, Shot and Record are Windows' own (Game Bar) and work in any game.
 [[profiles]]
 name = "Cyberpunk 2077"
 icon = "tabler:cpu"
@@ -11,17 +12,20 @@ key_color = "#14140A"
 text_color = "#FFFDE7"
 
 [profiles.lighting]
-color = "#FCEE0A"
+color = "#B07800"
 effect = "static"
 
 [[profiles.pages]]
 name = "Cyberpunk 2077"
 keys = [
-  { key = 0, icon = "tabler-filled:device-mobile", icon_color = "#FFF176", label = "Phone", action = { game_keys = "t" } },
-  { key = 1, icon = "tabler-filled:car", icon_color = "#FFF176", label = "Vehicle", action = { game_keys = "v" } },
-  { key = 2, icon = "tabler:sword", icon_color = "#FFF176", label = "Weapon", action = { game_keys = "b" } },
-  { key = 3, icon = "tabler-filled:map", icon_color = "#FFF176", label = "Map", action = { game_keys = "m" } },
-  { key = 4, icon = "tabler:notebook", icon_color = "#FFF176", label = "Journal", action = { game_keys = "j" } },
-  { key = 5, icon = "tabler-filled:bell", icon_color = "#4DD0E1", label = "Notices", action = { game_keys = "z" } },
-  { key = 6, icon = "tabler-filled:camera", icon_color = "#4DD0E1", label = "Photo mode", action = { game_keys = "n" } },
+  { key = 0, color = "#B07800", icon = "tabler-filled:device-mobile", icon_color = "#FFFFFF", label = "Phone", action = { game_keys = "t" } },
+  { key = 1, color = "#B46E20", icon = "tabler-filled:car", icon_color = "#FFFFFF", label = "Vehicle", action = { game_keys = "v" } },
+  { key = 2, color = "#B8642E", icon = "tabler-filled:map", icon_color = "#FFFFFF", label = "Map", action = { game_keys = "m" } },
+  { key = 3, color = "#BB5939", icon = "tabler:notebook", icon_color = "#FFFFFF", label = "Journal", action = { game_keys = "j" } },
+  { key = 4, color = "#BE4D42", icon = "tabler-filled:bell", icon_color = "#FFFFFF", label = "Notices", action = { game_keys = "z" } },
+  { key = 5, color = "#B56C23", icon = "tabler-filled:camera", icon_color = "#FFFFFF", label = "Photo", action = { game_keys = "n" } },
+  { key = 6, color = "#B86231", icon = "tabler:history", icon_color = "#FFFFFF", label = "Save clip", action = { keys = "win+alt+g" } },
+  { key = 7, color = "#BB573B", icon = "tabler-filled:camera", icon_color = "#FFFFFF", label = "Shot", action = { keys = "win+alt+prtsc" } },
+  { key = 8, color = "#BE4A43", icon = "record", icon_color = "#FFFFFF", label = "Record", action = { keys = "win+alt+r" } },
+  { key = 9, color = "#C13B4A", show = "gpu" },
 ]

@@ -17,14 +17,14 @@ effect = "static"
 [[profiles.pages]]
 name = "Farming Simulator 25"
 keys = [
-  { key = 0, icon = "tabler:switch-horizontal", icon_color = "#A5D6A7", label = "Switch vehicle", action = { game_keys = "tab" } },
-  { key = 1, icon = "tabler:door", icon_color = "#A5D6A7", label = "Enter / exit", action = { game_keys = "e" } },
-  { key = 2, icon = "tabler-filled:link", icon_color = "#A5D6A7", label = "Attach", action = { game_keys = "q" } },
-  { key = 3, icon = "tabler:arrows-vertical", icon_color = "#A5D6A7", label = "Lift / lower", action = { game_keys = "v" } },
-  { key = 4, icon = "robot", icon_color = "#A5D6A7", label = "AI worker", action = { game_keys = "h" } },
-  { key = 5, icon = "tabler-filled:map", icon_color = "#FFD54F", label = "Map", action = { game_keys = "9" } },
-  { key = 6, icon = "tabler-filled:shopping-cart", icon_color = "#FFD54F", label = "Shop", action = { game_keys = "p" } },
-  { key = 7, icon = "tabler-filled:camera", icon_color = "#FFD54F", label = "Camera", action = { game_keys = "c" } },
-  { key = 8, icon = "tabler-filled:gauge", icon_color = "#FFD54F", label = "Cruise", action = { game_keys = "3" } },
-  { key = 9, icon = "tabler-filled:menu-2", icon_color = "#FFD54F", label = "Menu", action = { game_keys = "esc" } },
+  { key = 0, color = "#2B8A32", icon = "tabler:switch-horizontal", icon_color = "#FFFFFF", label = "Switch", action = { game_keys = "tab" } },
+  { key = 1, color = "#008A40", icon = "tabler:door", icon_color = "#FFFFFF", label = "Enter / exit", action = { game_keys = "e" } },
+  { key = 2, color = "#00894D", icon = "tabler-filled:link", icon_color = "#FFFFFF", label = "Attach", action = { game_keys = "q" } },
+  { key = 3, color = "#008759", icon = "tabler:arrows-vertical", icon_color = "#FFFFFF", label = "Lift / lower", action = { game_keys = "v" } },
+  { key = 4, color = "#008464", icon = "robot", icon_color = "#FFFFFF", label = "AI worker", action = { game_keys = "h" } },
+  { key = 5, color = "#008A43", icon = "tabler-filled:map", icon_color = "#FFFFFF", label = "Map", action = { game_keys = "9" } },
+  { key = 6, color = "#00884F", icon = "tabler-filled:shopping-cart", icon_color = "#FFFFFF", label = "Shop", action = { game_keys = "p" } },
+  { key = 7, color = "#00865B", icon = "tabler-filled:camera", icon_color = "#FFFFFF", label = "Camera", action = { game_keys = "c" } },
+  { key = 8, color = "#008466", icon = "tabler-filled:gauge", icon_color = "#FFFFFF", label = "Cruise", action = { game_keys = "3" } },
+  { key = 9, color = "#008070", icon = "tabler-filled:menu-2", icon_color = "#FFFFFF", label = "Menu", action = { game_keys = "esc" } },
 ]

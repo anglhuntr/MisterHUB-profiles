@@ -18,16 +18,16 @@ effect = "static"
 [[profiles.pages]]
 name = "Slack"
 keys = [
-  { key = 0, icon = "tabler-filled:arrow-right-circle", icon_color = "#CE93D8", label = "Jump to", action = { keys = "ctrl+k" } },
-  { key = 1, icon = "tabler-filled:pencil", icon_color = "#CE93D8", label = "New", action = { keys = "ctrl+n" } },
-  { key = 2, icon = "search", icon_color = "#CE93D8", label = "Search", action = { keys = "ctrl+g" } },
-  { key = 3, icon = "tabler-filled:mail", icon_color = "#CE93D8", label = "Unreads", action = { keys = "ctrl+shift+a" } },
-  { key = 4, icon = "tabler-filled:messages", icon_color = "#CE93D8", label = "Threads", action = { keys = "ctrl+shift+t" } },
-  { key = 5, icon = "tabler:at", icon_color = "#4DD0E1", label = "Activity", action = { keys = "ctrl+shift+m" } },
-  { key = 6, icon = "tabler-filled:mood-smile", icon_color = "#4DD0E1", label = "Status", action = { keys = "ctrl+shift+y" } },
-  { key = 7, icon = "tabler:checks", icon_color = "#4DD0E1", label = "All read", action = { keys = "shift+esc" } },
-  { key = 8, icon = "tabler-filled:headset", icon_color = "#81C784", label = "Huddle", action = { app_keys = { app = "slack", keys = "ctrl+shift+h" } } },
-  { key = 9, icon = "mic-off", icon_color = "#81C784", label = "Huddle mute", action = { app_keys = { app = "slack", keys = "ctrl+shift+space" } } },
+  { key = 0, color = "#C33D5A", icon = "tabler-filled:arrow-right-circle", icon_color = "#FFFFFF", label = "Jump to", action = { keys = "ctrl+k" } },
+  { key = 1, color = "#C13A48", icon = "tabler-filled:pencil", icon_color = "#FFFFFF", label = "New", action = { keys = "ctrl+n" } },
+  { key = 2, color = "#BE3934", icon = "search", icon_color = "#FFFFFF", label = "Search", action = { keys = "ctrl+g" } },
+  { key = 3, color = "#BA391B", icon = "tabler-filled:mail", icon_color = "#FFFFFF", label = "Unreads", action = { keys = "ctrl+shift+a" } },
+  { key = 4, color = "#B53B00", icon = "tabler-filled:messages", icon_color = "#FFFFFF", label = "Threads", action = { keys = "ctrl+shift+t" } },
+  { key = 5, color = "#C03A44", icon = "tabler:at", icon_color = "#FFFFFF", label = "Activity", action = { keys = "ctrl+shift+m" } },
+  { key = 6, color = "#BD3930", icon = "tabler-filled:mood-smile", icon_color = "#FFFFFF", label = "Status", action = { keys = "ctrl+shift+y" } },
+  { key = 7, color = "#B93A14", icon = "tabler:checks", icon_color = "#FFFFFF", label = "All read", action = { keys = "shift+esc" } },
+  { key = 8, color = "#B43B00", icon = "tabler-filled:headset", icon_color = "#FFFFFF", label = "Huddle", action = { app_keys = { app = "slack", keys = "ctrl+shift+h" } } },
+  { key = 9, color = "#AD3D00", icon = "mic-off", icon_color = "#FFFFFF", label = "Mute", action = { app_keys = { app = "slack", keys = "ctrl+shift+space" } } },
 ]
 
 [profiles.dial]

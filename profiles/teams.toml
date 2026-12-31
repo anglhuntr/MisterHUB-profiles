@@ -20,14 +20,14 @@ effect = "static"
 [[profiles.pages]]
 name = "Call"
 keys = [
-  { key = 0, icon = "mic-off", icon_color = "#9FA8DA", label = "Mute", action = { app_keys = { app = "ms-teams", keys = "ctrl+shift+m" } } },
-  { key = 1, icon = "tabler:video-off", icon_color = "#9FA8DA", label = "Camera", action = { app_keys = { app = "ms-teams", keys = "ctrl+shift+o" } } },
-  { key = 2, icon = "tabler:hand-stop", icon_color = "#FFD54F", label = "Hand", action = { app_keys = { app = "ms-teams", keys = "ctrl+shift+k" } } },
-  { key = 3, icon = "tabler:screen-share", icon_color = "#9FA8DA", label = "Share", action = { app_keys = { app = "ms-teams", keys = "ctrl+shift+e" } } },
-  { key = 4, icon = "tabler:phone-off", label = "Leave", color = "#C62828", text_color = "#FFFFFF", action = { app_keys = { app = "ms-teams", keys = "ctrl+shift+h" } } },
-  { key = 5, icon = "tabler-filled:video", icon_color = "#81C784", label = "Answer video", action = { app_keys = { app = "ms-teams", keys = "ctrl+shift+a" } } },
-  { key = 6, icon = "tabler-filled:phone", icon_color = "#81C784", label = "Answer", action = { app_keys = { app = "ms-teams", keys = "ctrl+shift+s" } } },
-  { key = 7, icon = "tabler-filled:phone-x", icon_color = "#E57373", label = "Decline", action = { app_keys = { app = "ms-teams", keys = "ctrl+shift+d" } } },
-  { key = 8, icon = "tabler:door-enter", icon_color = "#9FA8DA", label = "Admit", action = { app_keys = { app = "ms-teams", keys = "ctrl+shift+y" } } },
-  { key = 9, icon = "tabler-filled:calendar", icon_color = "#9FA8DA", label = "Calendar", action = { app_keys = { app = "ms-teams", keys = "ctrl+3" } } },
+  { key = 0, color = "#6267CC", icon = "mic-off", icon_color = "#FFFFFF", label = "Mute", action = { app_keys = { app = "ms-teams", keys = "ctrl+shift+m" } } },
+  { key = 1, color = "#6C60C6", icon = "tabler:video-off", icon_color = "#FFFFFF", label = "Camera", action = { app_keys = { app = "ms-teams", keys = "ctrl+shift+o" } } },
+  { key = 2, color = "#7559BF", icon = "tabler:hand-stop", icon_color = "#FFFFFF", label = "Hand", action = { app_keys = { app = "ms-teams", keys = "ctrl+shift+k" } } },
+  { key = 3, color = "#7C52B6", icon = "tabler:screen-share", icon_color = "#FFFFFF", label = "Share", action = { app_keys = { app = "ms-teams", keys = "ctrl+shift+e" } } },
+  { key = 4, icon = "tabler:phone-off", icon_color = "#FFFFFF", label = "Leave", color = "#C62828", text_color = "#FFFFFF", action = { app_keys = { app = "ms-teams", keys = "ctrl+shift+h" } } },
+  { key = 5, color = "#6E5EC5", icon = "tabler-filled:video", icon_color = "#FFFFFF", label = "Video", action = { app_keys = { app = "ms-teams", keys = "ctrl+shift+a" } } },
+  { key = 6, color = "#7657BD", icon = "tabler-filled:phone", icon_color = "#FFFFFF", label = "Answer", action = { app_keys = { app = "ms-teams", keys = "ctrl+shift+s" } } },
+  { key = 7, color = "#7E51B4", icon = "tabler-filled:phone-x", icon_color = "#FFFFFF", label = "Decline", action = { app_keys = { app = "ms-teams", keys = "ctrl+shift+d" } } },
+  { key = 8, color = "#844AAA", icon = "tabler:door-enter", icon_color = "#FFFFFF", label = "Admit", action = { app_keys = { app = "ms-teams", keys = "ctrl+shift+y" } } },
+  { key = 9, color = "#89449F", icon = "tabler-filled:calendar", icon_color = "#FFFFFF", label = "Calendar", action = { app_keys = { app = "ms-teams", keys = "ctrl+3" } } },
 ]

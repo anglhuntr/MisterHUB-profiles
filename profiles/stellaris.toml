@@ -18,18 +18,18 @@ effect = "static"
 [[profiles.pages]]
 name = "Stellaris"
 keys = [
-  { key = 0, icon = "pause", icon_color = "#80CBC4", label = "Pause", action = { game_keys = "space" } },
-  { key = 1, icon = "tabler:address-book", icon_color = "#80CBC4", label = "Contacts", action = { game_keys = "f1" } },
-  { key = 2, icon = "tabler-filled:list-details", icon_color = "#80CBC4", label = "Situations", action = { game_keys = "f2" } },
-  { key = 3, icon = "tabler-filled:coin", icon_color = "#80CBC4", label = "Market", action = { game_keys = "f3" } },
-  { key = 4, icon = "tabler:planet", icon_color = "#80CBC4", label = "Planets", action = { game_keys = "f4" } },
-  { key = 5, icon = "fullscreen", icon_color = "#FFD54F", label = "Expansion", action = { game_keys = "f5" } },
-  { key = 6, icon = "tabler-filled:file-text", icon_color = "#FFD54F", label = "Policies", action = { game_keys = "f6" } },
-  { key = 7, icon = "tabler:gavel", icon_color = "#FFD54F", label = "Edicts", action = { game_keys = "f7" } },
-  { key = 8, icon = "tabler:rocket", icon_color = "#FFD54F", label = "Fleets", action = { game_keys = "f10" } },
-  { key = 9, icon = "tabler-filled:list", icon_color = "#FFD54F", label = "Outliner", action = { game_keys = "o" } },
-  { key = 10, icon = "tabler:galaxy", icon_color = "#90CAF9", label = "Galaxy", action = { game_keys = "m" } },
-  { key = 11, icon = "tabler-filled:camera", icon_color = "#90CAF9", label = "Screenshot", action = { game_keys = "f11" } },
+  { key = 0, color = "#00887D", icon = "pause", icon_color = "#FFFFFF", label = "Pause", action = { game_keys = "space" } },
+  { key = 1, color = "#008583", icon = "tabler:address-book", icon_color = "#FFFFFF", label = "Contacts", action = { game_keys = "f1" } },
+  { key = 2, color = "#008188", icon = "tabler-filled:list-details", icon_color = "#FFFFFF", label = "Situations", action = { game_keys = "f2" } },
+  { key = 3, color = "#007D8D", icon = "tabler-filled:coin", icon_color = "#FFFFFF", label = "Market", action = { game_keys = "f3" } },
+  { key = 4, color = "#007891", icon = "tabler:planet", icon_color = "#FFFFFF", label = "Planets", action = { game_keys = "f4" } },
+  { key = 5, color = "#008484", icon = "fullscreen", icon_color = "#FFFFFF", label = "Expansion", action = { game_keys = "f5" } },
+  { key = 6, color = "#008089", icon = "tabler-filled:file-text", icon_color = "#FFFFFF", label = "Policies", action = { game_keys = "f6" } },
+  { key = 7, color = "#007C8D", icon = "tabler:gavel", icon_color = "#FFFFFF", label = "Edicts", action = { game_keys = "f7" } },
+  { key = 8, color = "#007791", icon = "tabler:rocket", icon_color = "#FFFFFF", label = "Fleets", action = { game_keys = "f10" } },
+  { key = 9, color = "#007294", icon = "tabler-filled:list", icon_color = "#FFFFFF", label = "Outliner", action = { game_keys = "o" } },
+  { key = 10, color = "#007F8A", icon = "tabler:galaxy", icon_color = "#FFFFFF", label = "Galaxy", action = { game_keys = "m" } },
+  { key = 11, color = "#007B8E", icon = "tabler-filled:camera", icon_color = "#FFFFFF", label = "Screenshot", action = { game_keys = "f11" } },
 ]
 
 [profiles.dial]
