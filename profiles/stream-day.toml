@@ -1,0 +1,70 @@
+# The start and the end of a stream, in order: page 1 takes you live, page 2 brings you down again.
+# It's for OBS and Twitch, both set up first in MisterHUB's Settings, Connections: OBS with its
+# WebSocket server on, and Twitch with a free application of your own and signed in. Change these
+# names to yours, by clicking each key in Settings: the OBS scenes Starting, Main, BRB and Ending,
+# the source Webcam, and Mic/Aux (OBS's own name for the microphone). Say hi and Say bye write in
+# your own Twitch chat: put your words in them. The first key counts down 10 minutes to the start;
+# hold it to clear it. Go live and End stream ask first, and start or clear the stopwatch, so the
+# dial shows how long you've been live. OBS has one switch for both: Go live pressed twice while
+# you're live ends the stream, and End stream while you aren't starts one. Clips work only while
+# you're live, and Followers lets only followers chat, on or off.
+# Source: MisterHUB's guide.
+[[profiles]]
+name = "Stream day"
+icon = "tabler:rocket"
+base = "Base"
+
+[profiles.keypad]
+key_color = "#1A0F1B"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#D6409F"
+effect = "static"
+
+[[profiles.pages]]
+name = "Start"
+keys = [
+  { key = 0, color = "#B94884", action = { timer = 10 }, show = "timer", hold = { timer = "stop" } },
+  { key = 1, color = "#B44A91", icon = "tabler-filled:hourglass", icon_color = "#FFFFFF", label = "Starting", action = { obs = { scene = "Starting" } } },
+  { key = 2, color = "#AE4C9C", icon = "camera", icon_color = "#FFFFFF", label = "Cam on", action = { obs = { source = "Webcam", show = true } } },
+  { key = 3, color = "#A74FA7", icon = "chat", icon_color = "#FFFFFF", label = "Say hi", action = { twitch = { say = "Hi all! We start in a few minutes." } } },
+  { key = 4, color = "#9F53B1", icon = "tabler:broadcast", icon_color = "#FFFFFF", label = "Go live", action = { macro = [{ obs = "stream" }, { stopwatch = "reset" }, { stopwatch = "start" }] }, confirm = true, looks = [{ when = "obs_streaming", label = "Live", color = "#6A1B9A" }] },
+  { key = 5, color = "#B44A91", icon = "tabler-filled:device-gamepad-2", icon_color = "#FFFFFF", label = "Main", action = { obs = { scene = "Main" } } },
+  { key = 6, color = "#AE4C9C", icon = "tabler:coffee", icon_color = "#FFFFFF", label = "BRB", action = { obs = { scene = "BRB" } } },
+  { key = 7, color = "#A74FA7", icon = "tabler-filled:player-record", icon_color = "#FFFFFF", label = "Record", action = { obs = "record" }, looks = [{ when = "obs_recording", label = "Recording", color = "#B71C1C" }] },
+  { key = 8, color = "#9F53B1", icon = "tabler:cut", icon_color = "#FFFFFF", label = "Clip", action = { twitch = "clip" } },
+  { key = 9, color = "#9656BA", icon = "tabler-filled:flag", icon_color = "#FFFFFF", label = "To the end", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "End"
+keys = [
+  { key = 0, color = "#B94884", icon = "tabler-filled:flag", icon_color = "#FFFFFF", label = "Ending", action = { obs = { scene = "Ending" } } },
+  { key = 1, color = "#B44A91", icon = "tabler-filled:heart", icon_color = "#FFFFFF", label = "Say bye", action = { twitch = { say = "That's it for today. Thanks for watching!" } } },
+  { key = 2, color = "#AE4C9C", icon = "mic-off", icon_color = "#FFFFFF", label = "Mic", action = { obs = { mute = "Mic/Aux" } } },
+  { key = 3, color = "#A74FA7", icon = "tabler:video-off", icon_color = "#FFFFFF", label = "Cam off", action = { obs = { source = "Webcam", show = false } } },
+  { key = 4, color = "#C62828", icon = "stop", icon_color = "#FFFFFF", label = "End stream", action = { macro = [{ obs = "stream" }, { stopwatch = "reset" }] }, confirm = true },
+  { key = 5, color = "#B44A91", icon = "tabler-filled:player-record", icon_color = "#FFFFFF", label = "Record", action = { obs = "record" }, looks = [{ when = "obs_recording", label = "Recording", color = "#B71C1C" }] },
+  { key = 6, color = "#AE4C9C", icon = "tabler:history", icon_color = "#FFFFFF", label = "Replay", action = { obs = "replay" } },
+  { key = 7, color = "#A74FA7", icon = "people", icon_color = "#FFFFFF", label = "Followers", action = { twitch = "followers_only" } },
+  { key = 8, color = "#C62828", icon = "close", icon_color = "#FFFFFF", label = "Close OBS", action = { close = "obs64" }, confirm = true },
+  { key = 9, color = "#9656BA", icon = "undo", icon_color = "#FFFFFF", label = "Start", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Time live"
+screen = "stopwatch"
+turn = { volume = 2 }
+press = { stopwatch = "start" }
+hold = { stopwatch = "reset" }
+
+[profiles.knobs.middle]
+label = "Music"
+turn = { app_volume = { app = "spotify", step = 2 } }
+press = { app_volume = { app = "spotify", step = "mute" } }
+
+[profiles.knobs.right]
+label = "Mic"
+turn = { mic = 2 }
+press = { mic = "mute" }

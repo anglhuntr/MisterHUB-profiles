@@ -1,0 +1,56 @@
+# QuickBooks Desktop for Windows (Pro, Premier and Enterprise), not QuickBooks Online. The dial works in
+# a date field: it goes a day on or back, and its press is today. In a number field it counts up or down.
+# Save new and Save close save the form you have open.
+# Source: QuickBooks Help, "Keyboard shortcuts in QuickBooks Desktop".
+[[profiles]]
+name = "QuickBooks"
+icon = "tabler-filled:receipt-dollar"
+base = "Base"
+apps = ["qbw", "qbw32"]
+
+[profiles.keypad]
+key_color = "#10190E"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#2CA01C"
+effect = "static"
+
+[[profiles.pages]]
+name = "Tasks"
+keys = [
+  { key = 0, color = "#35862B", icon = "tabler-filled:receipt-dollar", icon_color = "#FFFFFF", label = "Invoice", action = { keys = "ctrl+i" } },
+  { key = 1, color = "#14883B", icon = "tabler:writing-sign", icon_color = "#FFFFFF", label = "Check", action = { keys = "ctrl+w" } },
+  { key = 2, color = "#02884E", icon = "people", icon_color = "#FFFFFF", label = "Customers", action = { keys = "ctrl+j" } },
+  { key = 3, color = "#07865D", icon = "tabler:list-tree", icon_color = "#FFFFFF", label = "Accounts", action = { keys = "ctrl+a" } },
+  { key = 4, color = "#078567", icon = "tabler-filled:book", icon_color = "#FFFFFF", label = "Register", action = { keys = "ctrl+r" } },
+  { key = 5, color = "#14883B", icon = "tabler:file-search", icon_color = "#FFFFFF", label = "Find", action = { keys = "ctrl+f" } },
+  { key = 6, color = "#02884E", icon = "search", icon_color = "#FFFFFF", label = "Search", action = { keys = "f3" } },
+  { key = 7, color = "#07865D", icon = "tabler:device-floppy", icon_color = "#FFFFFF", label = "Save new", action = { keys = "alt+n" } },
+  { key = 8, color = "#078567", icon = "save", icon_color = "#FFFFFF", label = "Save close", action = { keys = "alt+s" } },
+  { key = 9, color = "#028570", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Forms"
+keys = [
+  { key = 0, color = "#35862B", icon = "tabler-filled:file-plus", icon_color = "#FFFFFF", label = "New", action = { keys = "ctrl+n" } },
+  { key = 1, color = "#14883B", icon = "edit", icon_color = "#FFFFFF", label = "Edit", action = { keys = "ctrl+e" } },
+  { key = 2, color = "#02884E", icon = "tabler:row-insert-bottom", icon_color = "#FFFFFF", label = "Add line", action = { keys = "ctrl+insert" } },
+  { key = 3, color = "#07865D", icon = "tabler-filled:bookmark", icon_color = "#FFFFFF", label = "Memorize", action = { keys = "ctrl+m" } },
+  { key = 4, color = "#078567", icon = "tabler-filled:bookmarks", icon_color = "#FFFFFF", label = "Memorized", action = { keys = "ctrl+t" } },
+  { key = 5, color = "#14883B", icon = "tabler:history", icon_color = "#FFFFFF", label = "History", action = { keys = "ctrl+h" } },
+  { key = 6, color = "#02884E", icon = "tabler:notebook", icon_color = "#FFFFFF", label = "Journal", action = { keys = "ctrl+y" } },
+  { key = 7, color = "#07865D", icon = "previous", icon_color = "#FFFFFF", label = "Last form", action = { keys = "alt+p" } },
+  { key = 8, color = "#078567", icon = "print", icon_color = "#FFFFFF", label = "Print", action = { keys = "ctrl+p" } },
+  { key = 9, color = "#028570", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Date"
+turn = { clockwise = { keys = "plus" }, anticlockwise = { keys = "-" } }
+press = { keys = "t" }
+
+[profiles.knobs.middle]
+label = "Lines"
+turn = { clockwise = { keys = "down" }, anticlockwise = { keys = "up" } }

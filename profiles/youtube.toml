@@ -1,0 +1,58 @@
+# YouTube in a browser. The keys are plain letters, so while you write a comment or search they type
+# instead. If they do nothing, click the video first: YouTube asks for that in its new layout. Ch.
+# back and Ch. next go by chapter, Frame works while the video is paused, and Previous only in a
+# playlist. The profile comes by itself while the tab's title says YouTube.
+# Source: YouTube Help, "Keyboard shortcuts for YouTube" (December 2026).
+[[profiles]]
+name = "YouTube"
+icon = "tabler:brand-youtube"
+base = "Base"
+apps = ["chrome: YouTube", "msedge: YouTube", "firefox: YouTube", "brave: YouTube", "opera: YouTube", "vivaldi: YouTube"]
+
+[profiles.keypad]
+key_color = "#1C0E12"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#FF0033"
+effect = "static"
+
+[[profiles.pages]]
+name = "Watch"
+keys = [
+  { key = 0, color = "#C0456C", icon = "tabler:rewind-backward-10", icon_color = "#FFFFFF", label = "Back 10 s", action = { keys = "j" } },
+  { key = 1, color = "#BC467A", icon = "play", icon_color = "#FFFFFF", label = "Play", action = { keys = "k" }, looks = [{ when = "playing", icon = "pause", label = "Pause" }] },
+  { key = 2, color = "#B84886", icon = "tabler:rewind-forward-10", icon_color = "#FFFFFF", label = "On 10 s", action = { keys = "l" } },
+  { key = 3, color = "#B34A93", icon = "next", icon_color = "#FFFFFF", label = "Next", action = { keys = "shift+n" } },
+  { key = 4, color = "#AD4D9E", icon = "fullscreen", icon_color = "#FFFFFF", label = "Full screen", action = { keys = "f" } },
+  { key = 5, color = "#BC467A", icon = "mute", icon_color = "#FFFFFF", label = "Mute", action = { keys = "m" } },
+  { key = 6, color = "#B84886", icon = "tabler:badge-cc", icon_color = "#FFFFFF", label = "Captions", action = { keys = "c" } },
+  { key = 7, color = "#B34A93", icon = "tabler-filled:picture-in-picture", icon_color = "#FFFFFF", label = "Mini", action = { keys = "i" } },
+  { key = 8, color = "#AD4D9E", icon = "search", icon_color = "#FFFFFF", label = "Search", action = { keys = "/" } },
+  { key = 9, color = "#A650A9", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Seek"
+keys = [
+  { key = 0, color = "#C0456C", icon = "tabler-filled:player-skip-back", icon_color = "#FFFFFF", label = "Ch. back", action = { keys = "ctrl+left" } },
+  { key = 1, color = "#BC467A", icon = "tabler-filled:player-skip-forward", icon_color = "#FFFFFF", label = "Ch. next", action = { keys = "ctrl+right" } },
+  { key = 2, color = "#B84886", icon = "tabler-filled:player-track-prev", icon_color = "#FFFFFF", label = "Frame back", action = { keys = "," } },
+  { key = 3, color = "#B34A93", icon = "tabler-filled:player-track-next", icon_color = "#FFFFFF", label = "Frame on", action = { keys = "." } },
+  { key = 4, color = "#AD4D9E", icon = "tabler:rotate", icon_color = "#FFFFFF", label = "From start", action = { keys = "0" } },
+  { key = 5, color = "#BC467A", icon = "previous", icon_color = "#FFFFFF", label = "Previous", action = { keys = "shift+p" } },
+  { key = 6, color = "#B84886", icon = "tabler:percentage-50", icon_color = "#FFFFFF", label = "Halfway", action = { keys = "5" } },
+  { key = 7, color = "#B34A93", icon = "tabler-filled:square-rounded-minus", icon_color = "#FFFFFF", label = "Slower", action = { keys = "<" } },
+  { key = 8, color = "#AD4D9E", icon = "tabler-filled:square-rounded-plus", icon_color = "#FFFFFF", label = "Faster", action = { keys = ">" } },
+  { key = 9, color = "#A650A9", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Jump 10 s"
+screen = "now_playing"
+turn = { clockwise = { keys = "l" }, anticlockwise = { keys = "j" } }
+press = { keys = "k" }
+
+[profiles.knobs.right]
+label = "Speed"
+turn = { clockwise = { keys = ">" }, anticlockwise = { keys = "<" } }

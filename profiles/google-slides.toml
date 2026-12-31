@@ -1,0 +1,62 @@
+# Google Slides in a browser: page 1 is for making slides, page 2 for showing them. Page 2's Laser,
+# Black, White, Notes and Audience are plain letters that only work while you present; at other
+# times they type. Press the dial to go to the list of slides, then turn it to move through them.
+# Front and Behind work on the shape that's selected. Find tool searches all of Slides' menus.
+# Source: Google Docs Editors Help, "Keyboard shortcuts for Google Slides" (December 2026).
+[[profiles]]
+name = "Google Slides"
+icon = "tabler-filled:presentation"
+base = "Base"
+apps = ["chrome: Google Slides", "msedge: Google Slides", "firefox: Google Slides", "brave: Google Slides", "opera: Google Slides", "vivaldi: Google Slides"]
+
+[profiles.keypad]
+key_color = "#1B150A"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#F4B400"
+effect = "static"
+
+[[profiles.pages]]
+name = "Make"
+keys = [
+  { key = 0, color = "#956F00", icon = "tabler-filled:square-rounded-plus", icon_color = "#FFFFFF", label = "New slide", action = { keys = "ctrl+m" } },
+  { key = 1, color = "#9B6C06", icon = "copy", icon_color = "#FFFFFF", label = "Duplicate", action = { keys = "ctrl+d" } },
+  { key = 2, color = "#A16804", icon = "tabler-filled:presentation", icon_color = "#FFFFFF", label = "Present", action = { keys = "ctrl+f5" } },
+  { key = 3, color = "#AA6500", icon = "link", icon_color = "#FFFFFF", label = "Link", action = { keys = "ctrl+k" } },
+  { key = 4, color = "#B15F00", icon = "tabler:message-plus", icon_color = "#FFFFFF", label = "Comment", action = { keys = "ctrl+alt+m" } },
+  { key = 5, color = "#9B6C06", icon = "tabler:box-multiple", icon_color = "#FFFFFF", label = "Group", action = { keys = "ctrl+alt+g" } },
+  { key = 6, color = "#A16804", icon = "tabler:stack-front", icon_color = "#FFFFFF", label = "Front", action = { keys = "ctrl+shift+up" } },
+  { key = 7, color = "#AA6500", icon = "tabler:stack-back", icon_color = "#FFFFFF", label = "Behind", action = { keys = "ctrl+shift+down" } },
+  { key = 8, color = "#B15F00", icon = "search", icon_color = "#FFFFFF", label = "Find tool", action = { keys = "alt+/" } },
+  { key = 9, color = "#B75A07", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Show"
+keys = [
+  { key = 0, color = "#956F00", icon = "previous", icon_color = "#FFFFFF", label = "Previous", action = { keys = "left" } },
+  { key = 1, color = "#9B6C06", icon = "next", icon_color = "#FFFFFF", label = "Next", action = { keys = "right" } },
+  { key = 2, color = "#A16804", icon = "tabler:pointer", icon_color = "#FFFFFF", label = "Laser", action = { keys = "l" } },
+  { key = 3, color = "#AA6500", icon = "tabler-filled:square", icon_color = "#FFFFFF", label = "Black", action = { keys = "b" } },
+  { key = 4, color = "#B15F00", icon = "tabler-filled:notes", icon_color = "#FFFFFF", label = "Notes", action = { keys = "s" } },
+  { key = 5, color = "#9B6C06", icon = "people", icon_color = "#FFFFFF", label = "Audience", action = { keys = "a" } },
+  { key = 6, color = "#A16804", icon = "tabler:badge-cc", icon_color = "#FFFFFF", label = "Captions", action = { keys = "ctrl+shift+c" } },
+  { key = 7, color = "#AA6500", icon = "tabler:square", icon_color = "#FFFFFF", label = "White", action = { keys = "w" } },
+  { key = 8, color = "#C62828", icon = "stop", icon_color = "#FFFFFF", label = "End show", action = { keys = "esc" } },
+  { key = 9, color = "#B75A07", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Slides"
+turn = { clockwise = { keys = "pagedown" }, anticlockwise = { keys = "pageup" } }
+press = { keys = "ctrl+alt+shift+f" }
+
+[profiles.knobs.middle]
+label = "Zoom"
+turn = { clockwise = { keys = "ctrl+plus" }, anticlockwise = { keys = "ctrl+-" } }
+press = { keys = "ctrl+0" }
+
+[profiles.knobs.right]
+label = "Undo"
+turn = { clockwise = { keys = "ctrl+y" }, anticlockwise = { keys = "ctrl+z" } }

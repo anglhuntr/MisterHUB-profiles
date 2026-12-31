@@ -1,4 +1,9 @@
-# Adobe Illustrator. Source: Adobe Help, "Default keyboard shortcuts for Illustrator".
+# Adobe Illustrator: tools and arranging on page 1, shapes, paths and masks on page 2. The dial
+# undoes, the knobs zoom and move the selection forward or back. Click the canvas first: in a text
+# box, letters type.
+# Sources: page 1 and the dial are from Adobe Help, "Default keyboard shortcuts for Illustrator". The
+# rest is from current shortcut lists that agree (Pixflow's for Illustrator 2026, Vagon, Tpoint
+# Tech, Hongkiat), as Adobe's page couldn't be opened: still to be checked against it.
 [[profiles]]
 name = "Illustrator"
 icon = "tabler:vector-bezier"
@@ -25,10 +30,34 @@ keys = [
   { key = 6, color = "#B84500", icon = "tabler-filled:box-multiple", icon_color = "#FFFFFF", label = "Group", action = { keys = "ctrl+g" } },
   { key = 7, color = "#B83C00", icon = "tabler-filled:lock", icon_color = "#FFFFFF", label = "Lock", action = { keys = "ctrl+2" } },
   { key = 8, color = "#B6351B", icon = "eye-off", icon_color = "#FFFFFF", label = "Hide", action = { keys = "ctrl+3" } },
-  { key = 9, color = "#B32E2F", icon = "tabler-filled:clipboard", icon_color = "#FFFFFF", label = "In place", action = { keys = "shift+ctrl+v" } },
+  { key = 9, color = "#B32E2F", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Shape"
+keys = [
+  { key = 0, color = "#B55800", icon = "tabler-filled:circle", icon_color = "#FFFFFF", label = "Ellipse", action = { keys = "l" } },
+  { key = 1, color = "#B74F00", icon = "tabler-filled:layers-union", icon_color = "#FFFFFF", label = "Builder", action = { keys = "shift+m" } },
+  { key = 2, color = "#B84600", icon = "tabler:color-picker", icon_color = "#FFFFFF", label = "Eyedropper", action = { keys = "i" } },
+  { key = 3, color = "#B83E00", icon = "tabler:arrows-exchange", icon_color = "#FFFFFF", label = "Swap fill", action = { keys = "shift+x" } },
+  { key = 4, color = "#B73616", icon = "tabler:line", icon_color = "#FFFFFF", label = "Join", action = { keys = "ctrl+j" } },
+  { key = 5, color = "#B74D00", icon = "tabler-filled:mask", icon_color = "#FFFFFF", label = "Clip mask", action = { keys = "ctrl+7" } },
+  { key = 6, color = "#B84500", icon = "tabler:text-resize", icon_color = "#FFFFFF", label = "Text shape", action = { keys = "shift+ctrl+o" } },
+  { key = 7, color = "#B83C00", icon = "tabler:square-dashed", icon_color = "#FFFFFF", label = "Outline", action = { keys = "ctrl+y" } },
+  { key = 8, color = "#B6351B", icon = "tabler-filled:clipboard", icon_color = "#FFFFFF", label = "In place", action = { keys = "shift+ctrl+v" } },
+  { key = 9, color = "#B32E2F", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
 ]
 
 [profiles.dial]
 label = "Undo"
 turn = { clockwise = { keys = "shift+ctrl+z" }, anticlockwise = { keys = "ctrl+z" } }
 press = { keys = "ctrl+alt+0" }
+
+[profiles.knobs.left]
+label = "Zoom"
+turn = { clockwise = { keys = "ctrl+=" }, anticlockwise = { keys = "ctrl+-" } }
+press = { keys = "ctrl+1" }
+
+[profiles.knobs.right]
+label = "Arrange"
+turn = { clockwise = { keys = "ctrl+]" }, anticlockwise = { keys = "ctrl+[" } }

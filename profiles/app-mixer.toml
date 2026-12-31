@@ -1,0 +1,93 @@
+# A mixer for the apps you use most, for calls, music and games. Page 1 turns single apps silent and
+# back, page 2 sets how loud they are and picks speakers or headphones. The dial has the app in
+# front (your game, say), the knobs have the browser, the music and Discord, and faders have a level
+# each. An app shows in Windows' mixer only once it has played something: until then its key shows a
+# "!". To put another app on a key, knob or fader, click it in Settings and pick the app, or change
+# the name after "app" here: it's the program's name without .exe, such as "vlc", or several in
+# brackets. Chat is Discord. Speakers and Headset pick the first device with "Speakers" or
+# "Headphones" in its name: change that to a word from yours (Windows Settings, System, Sound lists
+# them). Mixer is Windows 11's own, in its quick settings.
+# Source: MisterHUB's guide, and Microsoft Support, "Keyboard shortcuts in Windows".
+[[profiles]]
+name = "App mixer"
+icon = "mixer"
+base = "Base"
+
+[profiles.keypad]
+key_color = "#0C1A18"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#17A589"
+effect = "static"
+
+[[profiles.pages]]
+name = "Mute"
+keys = [
+  { key = 0, color = "#0D8557", action = { app_volume = "mute" }, show = "app_volume" },
+  { key = 1, color = "#03836A", icon = "tabler-filled:world", icon_color = "#FFFFFF", label = "Browser", action = { app_volume = { app = ["chrome", "msedge", "firefox", "brave", "opera", "vivaldi"], step = "mute" } } },
+  { key = 2, color = "#02837A", icon = "music", icon_color = "#FFFFFF", label = "Music", action = { app_volume = { app = ["spotify", "applemusic"], step = "mute" } } },
+  { key = 3, color = "#088186", icon = "tabler-filled:message-chatbot", icon_color = "#FFFFFF", label = "Discord", action = { app_volume = { app = "discord", step = "mute" } }, running = "Discord" },
+  { key = 4, color = "#008092", icon = "tabler-filled:movie", icon_color = "#FFFFFF", label = "VLC", action = { app_volume = { app = "vlc", step = "mute" } }, running = "VLC" },
+  { key = 5, color = "#03836A", icon = "tabler-filled:video", icon_color = "#FFFFFF", label = "Zoom", action = { app_volume = { app = "zoom", step = "mute" } }, running = "Zoom" },
+  { key = 6, color = "#02837A", icon = "mute", icon_color = "#FFFFFF", label = "All media", action = { app_volume = { app = ["chrome", "msedge", "firefox", "brave", "opera", "vivaldi", "spotify", "applemusic", "vlc"], step = "mute" } } },
+  { key = 7, color = "#088186", icon = "mic", icon_color = "#FFFFFF", label = "Next mic", action = { input = "next" } },
+  { key = 8, color = "#008092", icon = "mixer", icon_color = "#FFFFFF", label = "Mixer", action = { keys = "win+ctrl+v" } },
+  { key = 9, color = "#067FA1", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Levels"
+keys = [
+  { key = 0, color = "#0D8557", icon = "volume-low", icon_color = "#FFFFFF", label = "Web down", action = { app_volume = { app = ["chrome", "msedge", "firefox", "brave", "opera", "vivaldi"], step = -5 } } },
+  { key = 1, color = "#03836A", icon = "volume", icon_color = "#FFFFFF", label = "Web up", action = { app_volume = { app = ["chrome", "msedge", "firefox", "brave", "opera", "vivaldi"], step = 5 } } },
+  { key = 2, color = "#02837A", icon = "tabler-filled:square-rounded-minus", icon_color = "#FFFFFF", label = "Music down", action = { app_volume = { app = ["spotify", "applemusic"], step = -5 } } },
+  { key = 3, color = "#088186", icon = "tabler-filled:square-rounded-plus", icon_color = "#FFFFFF", label = "Music up", action = { app_volume = { app = ["spotify", "applemusic"], step = 5 } } },
+  { key = 4, color = "#008092", icon = "speaker", icon_color = "#FFFFFF", label = "Speakers", action = { output = "Speakers" } },
+  { key = 5, color = "#03836A", icon = "tabler-filled:circle-minus", icon_color = "#FFFFFF", label = "Chat down", action = { app_volume = { app = "discord", step = -5 } } },
+  { key = 6, color = "#02837A", icon = "tabler-filled:circle-plus", icon_color = "#FFFFFF", label = "Chat up", action = { app_volume = { app = "discord", step = 5 } } },
+  { key = 7, color = "#088186", icon = "settings", icon_color = "#FFFFFF", label = "Sound", action = { run = ["explorer.exe", "ms-settings:sound"] } },
+  { key = 8, color = "#008092", icon = "headphones", icon_color = "#FFFFFF", label = "Headset", action = { output = "Headphones" } },
+  { key = 9, color = "#067FA1", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "App in front"
+screen = "app_volume"
+turn = { app_volume = 2 }
+press = { app_volume = "mute" }
+
+[profiles.knobs.left]
+label = "Browser"
+turn = { app_volume = { app = ["chrome", "msedge", "firefox", "brave", "opera", "vivaldi"], step = 2 } }
+press = { app_volume = { app = ["chrome", "msedge", "firefox", "brave", "opera", "vivaldi"], step = "mute" } }
+
+[profiles.knobs.middle]
+label = "Music"
+turn = { app_volume = { app = ["spotify", "applemusic"], step = 2 } }
+press = { app_volume = { app = ["spotify", "applemusic"], step = "mute" } }
+
+[profiles.knobs.right]
+label = "Discord"
+turn = { app_volume = { app = "discord", step = 2 } }
+press = { app_volume = { app = "discord", step = "mute" } }
+
+[profiles.faders.1]
+label = "Volume"
+sets = "volume"
+
+[profiles.faders.2]
+label = "App in front"
+sets = "app_in_front"
+
+[profiles.faders.3]
+label = "Browser"
+sets = { app_volume = ["chrome", "msedge", "firefox", "brave", "opera", "vivaldi"] }
+
+[profiles.faders.4]
+label = "Music"
+sets = { app_volume = ["spotify", "applemusic"] }
+
+[profiles.faders.5]
+label = "Discord"
+sets = { app_volume = "discord" }

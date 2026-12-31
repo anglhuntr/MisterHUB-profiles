@@ -1,0 +1,60 @@
+# Pro Tools on Windows, in the Edit window, with its default shortcuts. New marker isn't here: it needs
+# the number pad's Enter key. The middle knob goes from clip to clip, or from transient to transient with
+# Tab to Transients on.
+# Source: Avid, "Pro Tools Shortcuts Guide" (2025.10).
+[[profiles]]
+name = "Pro Tools"
+icon = "tabler:waveform"
+base = "Base"
+apps = ["protools"]
+
+[profiles.keypad]
+key_color = "#161421"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#7A5CE0"
+effect = "static"
+
+[[profiles.pages]]
+name = "Record"
+keys = [
+  { key = 0, color = "#715EC2", icon = "play", icon_color = "#FFFFFF", label = "Play", action = { keys = "space" } },
+  { key = 1, color = "#7B5BBE", icon = "record", icon_color = "#FFFFFF", label = "Record", action = { keys = "ctrl+space" } },
+  { key = 2, color = "#8457B8", icon = "previous", icon_color = "#FFFFFF", label = "To start", action = { keys = "enter" } },
+  { key = 3, color = "#8D54B1", icon = "repeat", icon_color = "#FFFFFF", label = "Loop", action = { keys = "ctrl+shift+l" } },
+  { key = 4, color = "#9451AA", icon = "tabler-filled:square-plus", icon_color = "#FFFFFF", label = "New track", action = { keys = "ctrl+shift+n" } },
+  { key = 5, color = "#7B5BBE", icon = "tabler-filled:pointer", icon_color = "#FFFFFF", label = "Smart Tool", action = { keys = "ctrl+7" } },
+  { key = 6, color = "#8457B8", icon = "cut", icon_color = "#FFFFFF", label = "Separate", action = { keys = "ctrl+e" } },
+  { key = 7, color = "#8D54B1", icon = "tabler:wave-saw-tool", icon_color = "#FFFFFF", label = "Fades", action = { keys = "ctrl+f" } },
+  { key = 8, color = "#9451AA", icon = "tabler-filled:adjustments", icon_color = "#FFFFFF", label = "Mix or Edit", action = { keys = "ctrl+=" } },
+  { key = 9, color = "#9B4EA2", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Edit"
+keys = [
+  { key = 0, color = "#715EC2", icon = "tabler:arrows-horizontal", icon_color = "#FFFFFF", label = "Slip", action = { keys = "f2" } },
+  { key = 1, color = "#7B5BBE", icon = "tabler-filled:layout-grid", icon_color = "#FFFFFF", label = "Grid", action = { keys = "f4" } },
+  { key = 2, color = "#8457B8", icon = "copy", icon_color = "#FFFFFF", label = "Duplicate", action = { keys = "ctrl+d" } },
+  { key = 3, color = "#8D54B1", icon = "tabler:arrow-merge", icon_color = "#FFFFFF", label = "Merge clip", action = { keys = "alt+shift+3" } },
+  { key = 4, color = "#9451AA", icon = "mute", icon_color = "#FFFFFF", label = "Mute clip", action = { keys = "ctrl+m" } },
+  { key = 5, color = "#7B5BBE", icon = "tabler-filled:box-multiple", icon_color = "#FFFFFF", label = "Group", action = { keys = "ctrl+alt+g" } },
+  { key = 6, color = "#8457B8", icon = "tabler:file-import", icon_color = "#FFFFFF", label = "Import", action = { keys = "ctrl+shift+i" } },
+  { key = 7, color = "#8D54B1", icon = "tabler:file-export", icon_color = "#FFFFFF", label = "Bounce", action = { keys = "ctrl+alt+b" } },
+  { key = 8, color = "#9451AA", icon = "save", icon_color = "#FFFFFF", label = "Save", action = { keys = "ctrl+s" } },
+  { key = 9, color = "#9B4EA2", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Zoom"
+turn = { clockwise = { keys = "ctrl+]" }, anticlockwise = { keys = "ctrl+[" } }
+press = { keys = "alt+a" }
+
+[profiles.knobs.middle]
+label = "Clips"
+turn = { clockwise = { keys = "tab" }, anticlockwise = { keys = "ctrl+tab" } }
+
+[profiles.knobs.right]
+label = "Undo"
+turn = { clockwise = { keys = "ctrl+shift+z" }, anticlockwise = { keys = "ctrl+z" } }

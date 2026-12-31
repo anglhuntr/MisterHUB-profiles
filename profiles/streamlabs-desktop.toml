@@ -1,0 +1,61 @@
+# Streamlabs Desktop, while it's open on this PC. First turn on Streamlabs in MisterHUB's Settings,
+# Connections; there's nothing else to set up. Go live asks first, and pressed while you're live it
+# ends the stream, asking first too. On air puts studio mode's preview on air. Page 2 switches
+# scenes, by names you have to match: name your scenes Starting, Main, Chatting, BRB and Ending, or
+# click each key in Settings and pick your own. Alerts, Chat and Events show and hide Streamlabs'
+# widgets by the names it gives them (Alert Box, Chat Box, Event List), and Webcam a source called
+# Webcam. Mic/Aux and Desktop Audio are Streamlabs' own names for the sources it makes at first;
+# faders 1 and 2 have their volumes.
+# Source: MisterHUB's guide, and the source code of Streamlabs Desktop
+# (github.com/streamlabs/desktop) for the names.
+[[profiles]]
+name = "Streamlabs Desktop"
+icon = "tabler:broadcast"
+base = "Base"
+apps = ["Streamlabs OBS"]
+
+[profiles.keypad]
+key_color = "#0C1A1A"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#31C3A2"
+effect = "static"
+
+[[profiles.pages]]
+name = "Live"
+keys = [
+  { key = 0, color = "#088369", icon = "tabler:broadcast", icon_color = "#FFFFFF", label = "Go live", action = { streamlabs = "stream" }, confirm = true, looks = [{ when = "streamlabs_streaming", label = "Live", color = "#6A1B9A" }] },
+  { key = 1, color = "#108474", icon = "tabler-filled:player-record", icon_color = "#FFFFFF", label = "Record", action = { streamlabs = "record" }, looks = [{ when = "streamlabs_recording", label = "Recording", color = "#B71C1C" }] },
+  { key = 2, color = "#10827D", icon = "tabler:history", icon_color = "#FFFFFF", label = "Replay", action = { streamlabs = "replay" } },
+  { key = 3, color = "#098285", icon = "clock", icon_color = "#FFFFFF", label = "Buffer", action = { streamlabs = "replay_buffer" } },
+  { key = 4, color = "#0C808C", icon = "mic-off", icon_color = "#FFFFFF", label = "Mic", action = { streamlabs = { mute = "Mic/Aux" } } },
+  { key = 5, color = "#108474", icon = "mute", icon_color = "#FFFFFF", label = "Desktop", action = { streamlabs = { mute = "Desktop Audio" } } },
+  { key = 6, color = "#10827D", icon = "camera", icon_color = "#FFFFFF", label = "Webcam", action = { streamlabs = { source = "Webcam" } } },
+  { key = 7, color = "#098285", icon = "tabler-filled:layout-columns", icon_color = "#FFFFFF", label = "Studio", action = { streamlabs = "studio_mode" } },
+  { key = 8, color = "#0C808C", icon = "forward", icon_color = "#FFFFFF", label = "On air", action = { streamlabs = "transition" } },
+  { key = 9, color = "#067F94", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "Scenes", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Scenes"
+keys = [
+  { key = 0, color = "#088369", icon = "tabler-filled:hourglass", icon_color = "#FFFFFF", label = "Starting", action = { streamlabs = { scene = "Starting" } } },
+  { key = 1, color = "#108474", icon = "tabler-filled:device-gamepad-2", icon_color = "#FFFFFF", label = "Main", action = { streamlabs = { scene = "Main" } } },
+  { key = 2, color = "#10827D", icon = "chat", icon_color = "#FFFFFF", label = "Chatting", action = { streamlabs = { scene = "Chatting" } } },
+  { key = 3, color = "#098285", icon = "tabler:coffee", icon_color = "#FFFFFF", label = "BRB", action = { streamlabs = { scene = "BRB" } } },
+  { key = 4, color = "#0C808C", icon = "tabler-filled:flag", icon_color = "#FFFFFF", label = "Ending", action = { streamlabs = { scene = "Ending" } } },
+  { key = 5, color = "#108474", icon = "tabler-filled:bell-ringing", icon_color = "#FFFFFF", label = "Alerts", action = { streamlabs = { source = "Alert Box" } } },
+  { key = 6, color = "#10827D", icon = "tabler-filled:message", icon_color = "#FFFFFF", label = "Chat", action = { streamlabs = { source = "Chat Box" } } },
+  { key = 7, color = "#098285", icon = "tabler-filled:list", icon_color = "#FFFFFF", label = "Events", action = { streamlabs = { source = "Event List" } } },
+  { key = 8, color = "#0C808C", action = { stopwatch = "start" }, show = "stopwatch" },
+  { key = 9, color = "#067F94", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.faders.1]
+label = "Mic"
+sets = { streamlabs = "Mic/Aux" }
+
+[profiles.faders.2]
+label = "Desktop audio"
+sets = { streamlabs = "Desktop Audio" }

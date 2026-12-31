@@ -1,0 +1,65 @@
+# Opens the pages of Windows' Settings you'd otherwise look for, one key each. The dial has a menu
+# of 14 more: turn it to choose one and press to open it. Some pages show only on a PC that has what
+# they are for, such as Wi-Fi. To have another page, change the part after "ms-settings:" to one
+# from the source's list. Fix it opens Windows' troubleshooting page.
+# Source: Microsoft Learn, "Launch Windows Settings" (November 2026).
+[[profiles]]
+name = "Windows settings"
+icon = "settings"
+base = "Base"
+
+[profiles.keypad]
+key_color = "#0D1620"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#3A96DD"
+effect = "static"
+
+[[profiles.pages]]
+name = "Settings"
+keys = [
+  { key = 0, color = "#067FA1", icon = "tabler-filled:device-desktop", icon_color = "#FFFFFF", label = "Display", action = { run = ["explorer.exe", "ms-settings:display"] } },
+  { key = 1, color = "#0F7DAA", icon = "volume", icon_color = "#FFFFFF", label = "Sound", action = { run = ["explorer.exe", "ms-settings:sound"] } },
+  { key = 2, color = "#017AB9", icon = "bluetooth", icon_color = "#FFFFFF", label = "Bluetooth", action = { run = ["explorer.exe", "ms-settings:bluetooth"] } },
+  { key = 3, color = "#0676CE", icon = "tabler:network", icon_color = "#FFFFFF", label = "Network", action = { run = ["explorer.exe", "ms-settings:network-status"] } },
+  { key = 4, color = "#3773D2", icon = "refresh", icon_color = "#FFFFFF", label = "Updates", action = { run = ["explorer.exe", "ms-settings:windowsupdate"] } },
+  { key = 5, color = "#0F7DAA", icon = "tabler-filled:apps", icon_color = "#FFFFFF", label = "Apps", action = { run = ["explorer.exe", "ms-settings:appsfeatures"] } },
+  { key = 6, color = "#017AB9", icon = "tabler-filled:database", icon_color = "#FFFFFF", label = "Storage", action = { run = ["explorer.exe", "ms-settings:storagesense"] } },
+  { key = 7, color = "#0676CE", icon = "power", icon_color = "#FFFFFF", label = "Power", action = { run = ["explorer.exe", "ms-settings:powersleep"] } },
+  { key = 8, color = "#3773D2", icon = "tabler-filled:bell", icon_color = "#FFFFFF", label = "Alerts", action = { run = ["explorer.exe", "ms-settings:notifications"] } },
+  { key = 9, color = "#4F6FD5", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "More"
+keys = [
+  { key = 0, color = "#067FA1", icon = "tabler-filled:moon", icon_color = "#FFFFFF", label = "Night light", action = { run = ["explorer.exe", "ms-settings:nightlight"] } },
+  { key = 1, color = "#0F7DAA", icon = "tabler-filled:palette", icon_color = "#FFFFFF", label = "Colors", action = { run = ["explorer.exe", "ms-settings:personalization-colors"] } },
+  { key = 2, color = "#017AB9", icon = "photo", icon_color = "#FFFFFF", label = "Wallpaper", action = { run = ["explorer.exe", "ms-settings:personalization-background"] } },
+  { key = 3, color = "#0676CE", icon = "tabler-filled:layout-navbar", icon_color = "#FFFFFF", label = "Taskbar", action = { run = ["explorer.exe", "ms-settings:taskbar"] } },
+  { key = 4, color = "#3773D2", icon = "wifi", icon_color = "#FFFFFF", label = "Wi-Fi", action = { run = ["explorer.exe", "ms-settings:network-wifi"] } },
+  { key = 5, color = "#0F7DAA", icon = "tabler:rocket", icon_color = "#FFFFFF", label = "Startup", action = { run = ["explorer.exe", "ms-settings:startupapps"] } },
+  { key = 6, color = "#017AB9", icon = "tabler-filled:star", icon_color = "#FFFFFF", label = "Defaults", action = { run = ["explorer.exe", "ms-settings:defaultapps"] } },
+  { key = 7, color = "#0676CE", icon = "print", icon_color = "#FFFFFF", label = "Printers", action = { run = ["explorer.exe", "ms-settings:printers"] } },
+  { key = 8, color = "#3773D2", icon = "tabler:tool", icon_color = "#FFFFFF", label = "Fix it", action = { run = ["explorer.exe", "ms-settings:troubleshoot"] } },
+  { key = 9, color = "#4F6FD5", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+menu = [
+  { label = "Camera", icon = "camera", action = { run = ["explorer.exe", "ms-settings:camera"] } },
+  { label = "Mic access", icon = "mic", action = { run = ["explorer.exe", "ms-settings:privacy-microphone"] } },
+  { label = "Volume mixer", icon = "mixer", action = { run = ["explorer.exe", "ms-settings:apps-volume"] } },
+  { label = "Mouse", icon = "mouse", action = { run = ["explorer.exe", "ms-settings:mousetouchpad"] } },
+  { label = "Typing", icon = "keyboard", action = { run = ["explorer.exe", "ms-settings:typing"] } },
+  { label = "Date & time", icon = "clock", action = { run = ["explorer.exe", "ms-settings:dateandtime"] } },
+  { label = "Language", icon = "tabler:language", action = { run = ["explorer.exe", "ms-settings:regionlanguage"] } },
+  { label = "Themes", icon = "tabler:brush", action = { run = ["explorer.exe", "ms-settings:themes"] } },
+  { label = "Lock screen", icon = "lock", action = { run = ["explorer.exe", "ms-settings:lockscreen"] } },
+  { label = "Game Mode", icon = "game", action = { run = ["explorer.exe", "ms-settings:gaming-gamemode"] } },
+  { label = "Multitasking", icon = "window", action = { run = ["explorer.exe", "ms-settings:multitasking"] } },
+  { label = "Security", icon = "tabler-filled:shield", action = { run = ["explorer.exe", "ms-settings:windowsdefender"] } },
+  { label = "Recovery", icon = "tabler:history", action = { run = ["explorer.exe", "ms-settings:recovery"] } },
+  { label = "About this PC", icon = "info", action = { run = ["explorer.exe", "ms-settings:about"] } },
+]

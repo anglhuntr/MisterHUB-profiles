@@ -1,0 +1,52 @@
+# Todoist, the Windows app or in a browser. The keys are plain letters, so while you write a task they
+# type instead. Done, Date, Priority, Comment, Label, Move and Edit act on the task in focus: turn the
+# dial to it. Today, Upcoming, Inbox and Filters press two keys, one after the other.
+# Source: Todoist Help Center, "Use keyboard shortcuts in Todoist" (December 2026).
+[[profiles]]
+name = "Todoist"
+icon = "tabler:checkbox"
+base = "Base"
+apps = ["todoist", "chrome: Todoist", "msedge: Todoist", "firefox: Todoist", "brave: Todoist", "opera: Todoist", "vivaldi: Todoist"]
+
+[profiles.keypad]
+key_color = "#20120F"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#E44332"
+effect = "static"
+
+[[profiles.pages]]
+name = "Tasks"
+keys = [
+  { key = 0, color = "#B94739", icon = "tabler-filled:circle-plus", icon_color = "#FFFFFF", label = "Quick Add", action = { keys = "q" } },
+  { key = 1, color = "#B84A29", icon = "tabler-filled:calendar-event", icon_color = "#FFFFFF", label = "Today", action = { macro = [{ keys = "g" }, { wait = 60 }, { keys = "t" }] } },
+  { key = 2, color = "#B64D15", icon = "tabler-filled:calendar-week", icon_color = "#FFFFFF", label = "Upcoming", action = { macro = [{ keys = "g" }, { wait = 60 }, { keys = "u" }] } },
+  { key = 3, color = "#B05404", icon = "tabler-filled:inbox", icon_color = "#FFFFFF", label = "Inbox", action = { macro = [{ keys = "g" }, { wait = 60 }, { keys = "i" }] } },
+  { key = 4, color = "#A85B05", icon = "search", icon_color = "#FFFFFF", label = "Search", action = { keys = "ctrl+k" } },
+  { key = 5, color = "#B84A29", icon = "tabler-filled:circle-check", icon_color = "#FFFFFF", label = "Done", action = { keys = "e" } },
+  { key = 6, color = "#B64D15", icon = "calendar", icon_color = "#FFFFFF", label = "Date", action = { keys = "t" } },
+  { key = 7, color = "#B05404", icon = "flag", icon_color = "#FFFFFF", label = "Priority", action = { keys = "y" } },
+  { key = 8, color = "#A85B05", icon = "tabler-filled:message", icon_color = "#FFFFFF", label = "Comment", action = { keys = "c" } },
+  { key = 9, color = "#A16005", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Organize"
+keys = [
+  { key = 0, color = "#B94739", icon = "edit", icon_color = "#FFFFFF", label = "Edit", action = { keys = "ctrl+e" } },
+  { key = 1, color = "#B84A29", icon = "tabler-filled:tag", icon_color = "#FFFFFF", label = "Label", action = { keys = "l" } },
+  { key = 2, color = "#B64D15", icon = "tabler:folder-symlink", icon_color = "#FFFFFF", label = "Move to", action = { keys = "v" } },
+  { key = 3, color = "#B05404", icon = "tabler-filled:section", icon_color = "#FFFFFF", label = "Section", action = { keys = "s" } },
+  { key = 4, color = "#A85B05", icon = "tabler:folder-plus", icon_color = "#FFFFFF", label = "Project", action = { keys = "alt+p" } },
+  { key = 5, color = "#B84A29", icon = "tabler-filled:filter", icon_color = "#FFFFFF", label = "Filters", action = { macro = [{ keys = "g" }, { wait = 60 }, { keys = "v" }] } },
+  { key = 6, color = "#B64D15", icon = "tabler-filled:layout-board", icon_color = "#FFFFFF", label = "Layout", action = { keys = "shift+v" } },
+  { key = 7, color = "#B05404", icon = "tabler-filled:layout-sidebar", icon_color = "#FFFFFF", label = "Sidebar", action = { keys = "m" } },
+  { key = 8, color = "#A85B05", icon = "undo", icon_color = "#FFFFFF", label = "Undo", action = { keys = "ctrl+z" } },
+  { key = 9, color = "#A16005", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Tasks"
+turn = { clockwise = { keys = "j" }, anticlockwise = { keys = "k" } }
+press = { keys = "enter" }

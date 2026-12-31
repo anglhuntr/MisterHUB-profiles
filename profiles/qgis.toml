@@ -1,0 +1,55 @@
+# QGIS's default shortcuts (Settings, Keyboard Shortcuts changes them). The dial zooms where the mouse is,
+# so keep it over the map.
+# Source: QGIS User Guide, "QGIS GUI", and "Map view" for the wheel.
+[[profiles]]
+name = "QGIS"
+icon = "tabler-filled:map"
+base = "Base"
+apps = ["qgis-bin", "qgis-ltr-bin"]
+
+[profiles.keypad]
+key_color = "#11190D"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#589632"
+effect = "static"
+
+[[profiles.pages]]
+name = "Map"
+keys = [
+  { key = 0, color = "#46841C", icon = "info", icon_color = "#FFFFFF", label = "Identify", action = { keys = "ctrl+shift+i" } },
+  { key = 1, color = "#32862F", icon = "tabler-filled:table", icon_color = "#FFFFFF", label = "Table", action = { keys = "f6" } },
+  { key = 2, color = "#10883E", icon = "tabler:vector", icon_color = "#FFFFFF", label = "Vector", action = { keys = "ctrl+shift+v" } },
+  { key = 3, color = "#008851", icon = "photo", icon_color = "#FFFFFF", label = "Raster", action = { keys = "ctrl+shift+r" } },
+  { key = 4, color = "#00865E", icon = "tabler-filled:palette", icon_color = "#FFFFFF", label = "Styling", action = { keys = "ctrl+3" } },
+  { key = 5, color = "#32862F", icon = "tabler-filled:world", icon_color = "#FFFFFF", label = "Zoom all", action = { keys = "ctrl+shift+f" } },
+  { key = 6, color = "#10883E", icon = "tabler-filled:zoom-scan", icon_color = "#FFFFFF", label = "Zoom sel.", action = { keys = "ctrl+j" } },
+  { key = 7, color = "#008851", icon = "tabler:ruler-measure", icon_color = "#FFFFFF", label = "Measure", action = { keys = "ctrl+shift+m" } },
+  { key = 8, color = "#00865E", icon = "search", icon_color = "#FFFFFF", label = "Search", action = { keys = "ctrl+k" } },
+  { key = 9, color = "#028569", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Tools"
+keys = [
+  { key = 0, color = "#46841C", icon = "tabler-filled:filter", icon_color = "#FFFFFF", label = "Select by", action = { keys = "ctrl+f3" } },
+  { key = 1, color = "#32862F", icon = "tabler:deselect", icon_color = "#FFFFFF", label = "Deselect", action = { keys = "ctrl+alt+a" } },
+  { key = 2, color = "#10883E", icon = "tabler:database-search", icon_color = "#FFFFFF", label = "Filter", action = { keys = "ctrl+f" } },
+  { key = 3, color = "#008851", icon = "tabler:polygon", icon_color = "#FFFFFF", label = "Area", action = { keys = "ctrl+shift+j" } },
+  { key = 4, color = "#00865E", icon = "tabler-filled:bookmark", icon_color = "#FFFFFF", label = "Bookmark", action = { keys = "ctrl+b" } },
+  { key = 5, color = "#32862F", icon = "tabler:tools", icon_color = "#FFFFFF", label = "Toolbox", action = { keys = "ctrl+alt+t" } },
+  { key = 6, color = "#10883E", icon = "tabler:brand-python", icon_color = "#FFFFFF", label = "Python", action = { keys = "ctrl+alt+p" } },
+  { key = 7, color = "#008851", icon = "print", icon_color = "#FFFFFF", label = "Layout", action = { keys = "ctrl+p" } },
+  { key = 8, color = "#00865E", icon = "save", icon_color = "#FFFFFF", label = "Save", action = { keys = "ctrl+s" } },
+  { key = 9, color = "#028569", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Zoom"
+turn = { scroll = 1 }
+press = { keys = "ctrl+shift+f" }
+
+[profiles.knobs.right]
+label = "Undo"
+turn = { clockwise = { keys = "ctrl+shift+z" }, anticlockwise = { keys = "ctrl+z" } }

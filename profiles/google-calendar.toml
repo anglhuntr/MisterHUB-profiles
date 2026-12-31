@@ -1,0 +1,55 @@
+# Google Calendar in a browser. First turn on its keyboard shortcuts: in Calendar, Settings, check
+# "Enable keyboard shortcuts", Save. The keys are plain letters, so while you write in an event they
+# type instead. Edit and Delete work on the event that's selected. The profile comes by itself while
+# the tab's title says Google Calendar; a work account's may have the company's name instead, which
+# you can add to the profile's apps.
+# Source: Google Calendar Help, "Use keyboard shortcuts in Google Calendar" and "Use Google Calendar
+# with a screen reader" (December 2026).
+[[profiles]]
+name = "Google Calendar"
+icon = "calendar"
+base = "Base"
+apps = ["chrome: Google Calendar", "msedge: Google Calendar", "firefox: Google Calendar", "brave: Google Calendar", "opera: Google Calendar", "vivaldi: Google Calendar"]
+
+[profiles.keypad]
+key_color = "#0D1522"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#4285F4"
+effect = "static"
+
+[[profiles.pages]]
+name = "Calendar"
+keys = [
+  { key = 0, color = "#3F71D3", icon = "tabler:calendar-plus", icon_color = "#FFFFFF", label = "Create", action = { keys = "c" } },
+  { key = 1, color = "#1F74CF", icon = "tabler-filled:calendar-event", icon_color = "#FFFFFF", label = "Today", action = { keys = "t" } },
+  { key = 2, color = "#0079C3", icon = "previous", icon_color = "#FFFFFF", label = "Earlier", action = { keys = "p" } },
+  { key = 3, color = "#0C7BB0", icon = "next", icon_color = "#FFFFFF", label = "Later", action = { keys = "n" } },
+  { key = 4, color = "#0C7EA6", icon = "search", icon_color = "#FFFFFF", label = "Search", action = { keys = "/" } },
+  { key = 5, color = "#1F74CF", icon = "tabler:calendar-event", icon_color = "#FFFFFF", label = "Day", action = { keys = "d" } },
+  { key = 6, color = "#0079C3", icon = "tabler-filled:calendar-week", icon_color = "#FFFFFF", label = "Week", action = { keys = "w" } },
+  { key = 7, color = "#0C7BB0", icon = "tabler-filled:calendar-month", icon_color = "#FFFFFF", label = "Month", action = { keys = "m" } },
+  { key = 8, color = "#0C7EA6", icon = "tabler-filled:list", icon_color = "#FFFFFF", label = "Schedule", action = { keys = "a" } },
+  { key = 9, color = "#0D7F9D", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Events"
+keys = [
+  { key = 0, color = "#3F71D3", icon = "tabler:calendar-search", icon_color = "#FFFFFF", label = "Go to", action = { keys = "g" } },
+  { key = 1, color = "#1F74CF", icon = "calendar", icon_color = "#FFFFFF", label = "Year", action = { keys = "y" } },
+  { key = 2, color = "#0079C3", icon = "tabler:calendar-cog", icon_color = "#FFFFFF", label = "Custom", action = { keys = "x" } },
+  { key = 3, color = "#0C7BB0", icon = "tabler-filled:pencil", icon_color = "#FFFFFF", label = "Edit", action = { keys = "e" } },
+  { key = 4, color = "#0C7EA6", icon = "save", icon_color = "#FFFFFF", label = "Save", action = { keys = "ctrl+s" } },
+  { key = 5, color = "#1F74CF", icon = "undo", icon_color = "#FFFFFF", label = "Undo", action = { keys = "z" } },
+  { key = 6, color = "#0079C3", icon = "refresh", icon_color = "#FFFFFF", label = "Refresh", action = { keys = "r" } },
+  { key = 7, color = "#0C7BB0", icon = "settings", icon_color = "#FFFFFF", label = "Settings", action = { keys = "s" } },
+  { key = 8, color = "#C62828", icon = "delete", icon_color = "#FFFFFF", label = "Delete", action = { keys = "delete" } },
+  { key = 9, color = "#0D7F9D", icon = "tabler:arrow-back-up", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Dates"
+turn = { clockwise = { keys = "n" }, anticlockwise = { keys = "p" } }
+press = { keys = "t" }

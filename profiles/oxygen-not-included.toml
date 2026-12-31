@@ -1,0 +1,71 @@
+# Oxygen Not Included. Every key is a game hotkey: one key, pressed by its place on the keyboard and
+# held a moment. Dig, Sweep, Mop, Harvest and Deconstruct pick the tool; you still drag it yourself.
+# Some screens and overlays appear only after you've researched them.
+# Sources: the players' wiki, not the developer (oxygennotincluded.wiki.gg, Controls and Overlays),
+# with every key checked against Xianoth's keyboard layout on GamePretty, which agrees.
+# Klei's license agreement for the game says nothing about macros or other input devices, and it's
+# played alone.
+[[profiles]]
+name = "Oxygen Not Included"
+icon = "tabler:wind"
+base = "Base"
+apps = ["OxygenNotIncluded"]
+
+[profiles.keypad]
+key_color = "#0B1A1C"
+text_color = "#E4F6F7"
+
+[profiles.lighting]
+color = "#2BB3C0"
+effect = "static"
+
+[[profiles.pages]]
+name = "Orders"
+keys = [
+  { key = 0, color = "#097974", icon = "pause", icon_color = "#FFFFFF", label = "Pause", action = { game_keys = "space" } },
+  { key = 1, color = "#02787C", icon = "tabler-filled:player-track-next", icon_color = "#FFFFFF", label = "Speed", action = { game_keys = "tab" } },
+  { key = 2, color = "#087684", icon = "tabler:shovel", icon_color = "#FFFFFF", label = "Dig", action = { game_keys = "g" } },
+  { key = 3, color = "#16758B", icon = "tabler:brush", icon_color = "#FFFFFF", label = "Sweep", action = { game_keys = "k" } },
+  { key = 4, color = "#237291", icon = "tabler-filled:droplet", icon_color = "#FFFFFF", label = "Mop", action = { game_keys = "m" } },
+  { key = 5, color = "#02787E", icon = "tabler-filled:flag", icon_color = "#FFFFFF", label = "Priority", action = { game_keys = "p" } },
+  { key = 6, color = "#0B7686", icon = "tabler:plant-2", icon_color = "#FFFFFF", label = "Harvest", action = { game_keys = "y" } },
+  { key = 7, color = "#19748C", icon = "tabler:hammer-off", icon_color = "#FFFFFF", label = "Deconstruct", action = { game_keys = "x" } },
+  { key = 8, color = "#267292", icon = "copy", icon_color = "#FFFFFF", label = "Copy", action = { game_keys = "b" } },
+  { key = 9, color = "#336F96", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Manage"
+keys = [
+  { key = 0, color = "#097974", icon = "tabler:sort-descending-numbers", icon_color = "#FFFFFF", label = "Priorities", action = { game_keys = "l" } },
+  { key = 1, color = "#02787C", icon = "tabler-filled:apple", icon_color = "#FFFFFF", label = "Food", action = { game_keys = "f" } },
+  { key = 2, color = "#087684", icon = "tabler:heartbeat", icon_color = "#FFFFFF", label = "Vitals", action = { game_keys = "v" } },
+  { key = 3, color = "#16758B", icon = "tabler-filled:flask", icon_color = "#FFFFFF", label = "Research", action = { game_keys = "r" } },
+  { key = 4, color = "#237291", icon = "tabler-filled:school", icon_color = "#FFFFFF", label = "Skills", action = { game_keys = "j" } },
+  { key = 5, color = "#02787E", icon = "tabler-filled:calendar", icon_color = "#FFFFFF", label = "Schedule", action = { game_keys = "." } },
+  { key = 6, color = "#0B7686", icon = "tabler:chart-bar", icon_color = "#FFFFFF", label = "Report", action = { game_keys = "e" } },
+  { key = 7, color = "#19748C", icon = "tabler-filled:book", icon_color = "#FFFFFF", label = "Database", action = { game_keys = "u" } },
+  { key = 8, color = "#267292", icon = "tabler:planet", icon_color = "#FFFFFF", label = "Starmap", action = { game_keys = "z" } },
+  { key = 9, color = "#336F96", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "Overlays", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Overlays"
+keys = [
+  { key = 0, color = "#097974", icon = "tabler:wind", icon_color = "#FFFFFF", label = "Oxygen", action = { game_keys = "f1" } },
+  { key = 1, color = "#02787C", icon = "tabler-filled:bolt", icon_color = "#FFFFFF", label = "Power", action = { game_keys = "f2" } },
+  { key = 2, color = "#087684", icon = "tabler-filled:temperature", icon_color = "#FFFFFF", label = "Heat", action = { game_keys = "f3" } },
+  { key = 3, color = "#16758B", icon = "tabler:pipeline", icon_color = "#FFFFFF", label = "Plumbing", action = { game_keys = "f6" } },
+  { key = 4, color = "#237291", icon = "tabler:car-fan", icon_color = "#FFFFFF", label = "Vents", action = { game_keys = "f7" } },
+  { key = 5, color = "#02787E", icon = "tabler:armchair", icon_color = "#FFFFFF", label = "Decor", action = { game_keys = "f8" } },
+  { key = 6, color = "#0B7686", icon = "tabler:virus", icon_color = "#FFFFFF", label = "Germs", action = { game_keys = "f9" } },
+  { key = 7, color = "#19748C", icon = "tabler-filled:leaf", icon_color = "#FFFFFF", label = "Farming", action = { game_keys = "f10" } },
+  { key = 8, color = "#267292", icon = "tabler:door", icon_color = "#FFFFFF", label = "Rooms", action = { game_keys = "f11" } },
+  { key = 9, color = "#336F96", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Zoom"
+screen = "cpu"
+turn = { scroll = 1 }
+press = { game_keys = "h" }
