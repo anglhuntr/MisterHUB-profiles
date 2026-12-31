@@ -1,0 +1,54 @@
+# Foxit PDF Reader.
+# Sources: defkey.com's list for Reader 2025.2 and Foxit's own list for PDF Editor, which agree on
+# these, but for Go to page, which only the first has.
+[[profiles]]
+name = "Foxit"
+icon = "tabler:file-type-pdf"
+base = "Base"
+apps = ["FoxitPDFReader"]
+
+[profiles.keypad]
+key_color = "#1B130D"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#E0762A"
+effect = "static"
+
+[[profiles.pages]]
+name = "Read"
+keys = [
+  { key = 0, color = "#B95200", icon = "search", icon_color = "#FFFFFF", label = "Find", action = { keys = "ctrl+f" } },
+  { key = 1, color = "#B94B0A", icon = "tabler:file-search", icon_color = "#FFFFFF", label = "Search", action = { keys = "ctrl+shift+f" } },
+  { key = 2, color = "#B74423", icon = "tabler-filled:highlight", icon_color = "#FFFFFF", label = "Highlight", action = { keys = "shift+h" } },
+  { key = 3, color = "#B53E33", icon = "tabler:note", icon_color = "#FFFFFF", label = "Note", action = { keys = "ctrl+shift+n" } },
+  { key = 4, color = "#B23940", icon = "tabler:typography", icon_color = "#FFFFFF", label = "Type text", action = { keys = "shift+t" } },
+  { key = 5, color = "#B84911", icon = "tabler:hand-stop", icon_color = "#FFFFFF", label = "Hand", action = { keys = "alt+3" } },
+  { key = 6, color = "#B74327", icon = "tabler:cursor-text", icon_color = "#FFFFFF", label = "Select", action = { keys = "alt+6" } },
+  { key = 7, color = "#B53D36", icon = "screenshot", icon_color = "#FFFFFF", label = "Snapshot", action = { keys = "alt+7" } },
+  { key = 8, color = "#B13843", icon = "tabler-filled:zoom-scan", icon_color = "#FFFFFF", label = "Fit page", action = { keys = "ctrl+0" } },
+  { key = 9, color = "#AD344E", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Document"
+keys = [
+  { key = 0, color = "#B95200", icon = "tabler-filled:arrow-autofit-width", icon_color = "#FFFFFF", label = "Fit width", action = { keys = "ctrl+2" } },
+  { key = 1, color = "#B94B0A", icon = "tabler:rotate-clockwise", icon_color = "#FFFFFF", label = "Rotate", action = { keys = "ctrl+shift+=" } },
+  { key = 2, color = "#B74423", icon = "tabler-filled:book", icon_color = "#FFFFFF", label = "Read mode", action = { keys = "ctrl+h" } },
+  { key = 3, color = "#B53E33", icon = "fullscreen", icon_color = "#FFFFFF", label = "Full screen", action = { keys = "f11" } },
+  { key = 4, color = "#B23940", icon = "tabler:hash", icon_color = "#FFFFFF", label = "Go to page", action = { keys = "ctrl+g" } },
+  { key = 5, color = "#B84911", icon = "tabler:underline", icon_color = "#FFFFFF", label = "Underline", action = { keys = "ctrl+u" } },
+  { key = 6, color = "#B74327", icon = "save", icon_color = "#FFFFFF", label = "Save", action = { keys = "ctrl+s" } },
+  { key = 7, color = "#B53D36", icon = "print", icon_color = "#FFFFFF", label = "Print", action = { keys = "ctrl+p" } },
+  { key = 8, color = "#B13843", icon = "copy", icon_color = "#FFFFFF", label = "Copy", action = { keys = "ctrl+c" } },
+  { key = 9, color = "#AD344E", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Pages"
+turn = { clockwise = { keys = "pagedown" }, anticlockwise = { keys = "pageup" } }
+
+[profiles.knobs.right]
+label = "Zoom"
+turn = { clockwise = { keys = "ctrl+=" }, anticlockwise = { keys = "ctrl+-" } }

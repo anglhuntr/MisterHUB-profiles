@@ -1,0 +1,55 @@
+# Inkscape's default shortcuts. The tools are single letters, so they work with the drawing in
+# front, not while you type.
+# Source: Inkscape 1.4.4's own share/keys/inkscape.xml.
+[[profiles]]
+name = "Inkscape"
+icon = "tabler-filled:ballpen"
+base = "Base"
+apps = ["inkscape"]
+
+[profiles.keypad]
+key_color = "#10151F"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#5B8DEF"
+effect = "static"
+
+[[profiles.pages]]
+name = "Tools"
+keys = [
+  { key = 0, color = "#4070CF", icon = "tabler-filled:pointer", icon_color = "#FFFFFF", label = "Select", action = { keys = "s" } },
+  { key = 1, color = "#4F68CC", icon = "tabler:vector-spline", icon_color = "#FFFFFF", label = "Nodes", action = { keys = "n" } },
+  { key = 2, color = "#5C61C7", icon = "tabler:vector-bezier", icon_color = "#FFFFFF", label = "Pen", action = { keys = "b" } },
+  { key = 3, color = "#665AC1", icon = "tabler-filled:pencil", icon_color = "#FFFFFF", label = "Pencil", action = { keys = "p" } },
+  { key = 4, color = "#6F53BA", icon = "tabler:typography", icon_color = "#FFFFFF", label = "Text", action = { keys = "t" } },
+  { key = 5, color = "#5267CB", icon = "tabler-filled:rectangle", icon_color = "#FFFFFF", label = "Rectangle", action = { keys = "r" } },
+  { key = 6, color = "#5E5FC6", icon = "tabler-filled:circle", icon_color = "#FFFFFF", label = "Ellipse", action = { keys = "e" } },
+  { key = 7, color = "#6858C0", icon = "tabler:color-filter", icon_color = "#FFFFFF", label = "Gradient", action = { keys = "g" } },
+  { key = 8, color = "#7151B8", icon = "tabler:color-picker", icon_color = "#FFFFFF", label = "Dropper", action = { keys = "d" } },
+  { key = 9, color = "#784BAF", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Objects"
+keys = [
+  { key = 0, color = "#4070CF", icon = "tabler-filled:droplet", icon_color = "#FFFFFF", label = "Fill", action = { keys = "ctrl+shift+f" } },
+  { key = 1, color = "#4F68CC", icon = "tabler-filled:layout-align-center", icon_color = "#FFFFFF", label = "Align", action = { keys = "ctrl+shift+a" } },
+  { key = 2, color = "#5C61C7", icon = "tabler-filled:stack-2", icon_color = "#FFFFFF", label = "Layers", action = { keys = "ctrl+shift+l" } },
+  { key = 3, color = "#665AC1", icon = "tabler-filled:box-multiple", icon_color = "#FFFFFF", label = "Group", action = { keys = "ctrl+g" } },
+  { key = 4, color = "#6F53BA", icon = "tabler-filled:copy", icon_color = "#FFFFFF", label = "Duplicate", action = { keys = "ctrl+d" } },
+  { key = 5, color = "#5267CB", icon = "tabler-filled:layers-union", icon_color = "#FFFFFF", label = "Union", action = { keys = "ctrl+plus" } },
+  { key = 6, color = "#5E5FC6", icon = "tabler:route", icon_color = "#FFFFFF", label = "To path", action = { keys = "ctrl+shift+c" } },
+  { key = 7, color = "#6858C0", icon = "tabler:flip-vertical", icon_color = "#FFFFFF", label = "Flip", action = { keys = "h" } },
+  { key = 8, color = "#7151B8", icon = "tabler:file-export", icon_color = "#FFFFFF", label = "Export", action = { keys = "ctrl+shift+e" } },
+  { key = 9, color = "#784BAF", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Zoom"
+turn = { clockwise = { keys = "=" }, anticlockwise = { keys = "-" } }
+press = { keys = "5" }
+
+[profiles.knobs.right]
+label = "Undo"
+turn = { clockwise = { keys = "ctrl+y" }, anticlockwise = { keys = "ctrl+z" } }

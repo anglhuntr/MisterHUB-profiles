@@ -1,0 +1,47 @@
+# Microsoft Flight Simulator 2024, with its standard "Keyboard 2024" keys. The 2020 game uses others.
+# The game's own keys are game hotkeys: each pressed by its place on the keyboard and held a moment.
+# Sources: ways4.eu's list (Sim Update 7.2), which other lists agree with on most of these; the
+# ribbons are from the official release notes of Sim Update 5.
+[[profiles]]
+name = "Flight Sim 2024"
+icon = "plane"
+base = "Base"
+apps = ["FlightSimulator2024"]
+
+[profiles.keypad]
+key_color = "#0D1520"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#3F8FE0"
+effect = "static"
+
+[[profiles.pages]]
+name = "Fly"
+keys = [
+  { key = 0, color = "#2377C6", icon = "pause", icon_color = "#FFFFFF", label = "Pause", action = { game_keys = "p" } },
+  { key = 1, color = "#3970C5", icon = "tabler-filled:circle-arrow-down", icon_color = "#FFFFFF", label = "Gear", action = { game_keys = "/" } },
+  { key = 2, color = "#4869C2", icon = "tabler:trending-up", icon_color = "#FFFFFF", label = "Flaps up", action = { game_keys = "v" } },
+  { key = 3, color = "#5462BF", icon = "tabler:trending-down", icon_color = "#FFFFFF", label = "Flaps down", action = { game_keys = "b" } },
+  { key = 4, color = "#5E5BBA", icon = "tabler-filled:parking-circle", icon_color = "#FFFFFF", label = "Park brake", action = { game_keys = "ctrl+space" } },
+  { key = 5, color = "#3C6EC4", icon = "robot", icon_color = "#FFFFFF", label = "Autopilot", action = { game_keys = "ctrl+1" } },
+  { key = 6, color = "#4B67C2", icon = "tabler-filled:bulb", icon_color = "#FFFFFF", label = "Lights", action = { game_keys = ";" } },
+  { key = 7, color = "#5660BE", icon = "headphones", icon_color = "#FFFFFF", label = "Radio", action = { game_keys = "\\" } },
+  { key = 8, color = "#605AB8", icon = "tabler-filled:device-ipad", icon_color = "#FFFFFF", label = "Tablet", action = { game_keys = "tab" } },
+  { key = 9, color = "#6953B2", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Views"
+keys = [
+  { key = 0, color = "#2377C6", icon = "tabler-filled:eye", icon_color = "#FFFFFF", label = "Outside", action = { game_keys = "backspace" } },
+  { key = 1, color = "#3970C5", icon = "tabler:drone", icon_color = "#FFFFFF", label = "Drone", action = { game_keys = "shift+x" } },
+  { key = 2, color = "#4869C2", icon = "video", icon_color = "#FFFFFF", label = "Smart cam", action = { game_keys = "ctrl+b" } },
+  { key = 3, color = "#5462BF", icon = "tabler-filled:camera", icon_color = "#FFFFFF", label = "Photo", action = { game_keys = "shift+v" } },
+  { key = 4, color = "#5E5BBA", icon = "tabler:route", icon_color = "#FFFFFF", label = "Taxi path", action = { game_keys = "alt+2" } },
+  { key = 5, color = "#3C6EC4", icon = "tabler-filled:plane-arrival", icon_color = "#FFFFFF", label = "Land path", action = { game_keys = "alt+3" } },
+  { key = 6, color = "#4B67C2", icon = "tabler:arrow-back", icon_color = "#FFFFFF", label = "Pushback", action = { game_keys = "alt+p" } },
+  { key = 7, color = "#5660BE", icon = "power", icon_color = "#FFFFFF", label = "Start", action = { game_keys = "ctrl+e" } },
+  { key = 8, color = "#C62828", icon = "tabler:engine-off", icon_color = "#FFFFFF", label = "Shut down", action = { game_keys = "ctrl+shift+e" } },
+  { key = 9, color = "#6953B2", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]

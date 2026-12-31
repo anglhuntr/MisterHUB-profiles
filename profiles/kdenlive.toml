@@ -1,0 +1,54 @@
+# Kdenlive's default shortcuts. They act on the active track, with the timeline in front.
+# Source: Kdenlive 26.12's own source (mainwindow_actions.cpp) and its handbook.
+[[profiles]]
+name = "Kdenlive"
+icon = "tabler-filled:movie"
+base = "Base"
+apps = ["kdenlive"]
+
+[profiles.keypad]
+key_color = "#0E1820"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#3DAEE9"
+effect = "static"
+
+[[profiles.pages]]
+name = "Edit"
+keys = [
+  { key = 0, color = "#007EB6", icon = "play", icon_color = "#FFFFFF", label = "Play", action = { keys = "space" } },
+  { key = 1, color = "#0C78B8", icon = "tabler:brackets-contain-start", icon_color = "#FFFFFF", label = "Mark in", action = { keys = "i" } },
+  { key = 2, color = "#2971B8", icon = "tabler:brackets-contain-end", icon_color = "#FFFFFF", label = "Mark out", action = { keys = "o" } },
+  { key = 3, color = "#3A6BB7", icon = "cut", icon_color = "#FFFFFF", label = "Cut", action = { keys = "shift+r" } },
+  { key = 4, color = "#4665B5", icon = "tabler:separator-vertical", icon_color = "#FFFFFF", label = "Cut all", action = { keys = "ctrl+shift+r" } },
+  { key = 5, color = "#1577B8", icon = "tabler:row-remove", icon_color = "#FFFFFF", label = "Ripple", action = { keys = "shift+del" } },
+  { key = 6, color = "#2D70B8", icon = "tabler:layers-intersect", icon_color = "#FFFFFF", label = "Mix", action = { keys = "u" } },
+  { key = 7, color = "#3D6AB7", icon = "tabler-filled:map-pin", icon_color = "#FFFFFF", label = "Marker", action = { keys = "g" } },
+  { key = 8, color = "#4963B4", icon = "tabler:rocket", icon_color = "#FFFFFF", label = "Render", action = { keys = "ctrl+enter" } },
+  { key = 9, color = "#535DB0", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Tools"
+keys = [
+  { key = 0, color = "#007EB6", icon = "tabler-filled:pointer", icon_color = "#FFFFFF", label = "Select", action = { keys = "s" } },
+  { key = 1, color = "#0C78B8", icon = "tabler-filled:slice", icon_color = "#FFFFFF", label = "Razor", action = { keys = "x" } },
+  { key = 2, color = "#2971B8", icon = "tabler:arrows-horizontal", icon_color = "#FFFFFF", label = "Spacer", action = { keys = "m" } },
+  { key = 3, color = "#3A6BB7", icon = "tabler-filled:square-plus", icon_color = "#FFFFFF", label = "Insert", action = { keys = "v" } },
+  { key = 4, color = "#4665B5", icon = "tabler-filled:replace", icon_color = "#FFFFFF", label = "Overwrite", action = { keys = "b" } },
+  { key = 5, color = "#1577B8", icon = "tabler-filled:box-multiple", icon_color = "#FFFFFF", label = "Group", action = { keys = "ctrl+g" } },
+  { key = 6, color = "#2D70B8", icon = "tabler-filled:copy", icon_color = "#FFFFFF", label = "Duplicate", action = { keys = "ctrl+d" } },
+  { key = 7, color = "#3D6AB7", icon = "tabler-filled:badge-cc", icon_color = "#FFFFFF", label = "Subtitle", action = { keys = "shift+s" } },
+  { key = 8, color = "#4963B4", icon = "save", icon_color = "#FFFFFF", label = "Save", action = { keys = "ctrl+s" } },
+  { key = 9, color = "#535DB0", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Frames"
+turn = { clockwise = { keys = "right" }, anticlockwise = { keys = "left" } }
+press = { keys = "space" }
+
+[profiles.knobs.right]
+label = "Zoom"
+turn = { clockwise = { keys = "ctrl+=" }, anticlockwise = { keys = "ctrl+-" } }

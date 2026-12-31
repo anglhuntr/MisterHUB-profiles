@@ -1,0 +1,33 @@
+# Road to Vostok. Decor works in a shelter. The flashlight and night vision are on mouse buttons in
+# the game, so they aren't here. The timer is half an hour, for a raid: hold it to stop.
+# The game's own keys are game hotkeys: each pressed by its place on the keyboard and held a moment.
+# Save clip, Shot and Record are Windows' own (Game Bar) and work in any game.
+# Source: roadtovostok.wiki's controls, read from the game's files (0.2.0.5).
+[[profiles]]
+name = "Road to Vostok"
+icon = "tabler:tent"
+base = "Base"
+apps = ["RTV"]
+
+[profiles.keypad]
+key_color = "#14170F"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#8A9A5B"
+effect = "static"
+
+[[profiles.pages]]
+name = "Raid"
+keys = [
+  { key = 0, color = "#6D7C3D", icon = "tabler:backpack", icon_color = "#FFFFFF", label = "Inventory", action = { game_keys = "tab" } },
+  { key = 1, color = "#627C40", icon = "tabler:armchair", icon_color = "#FFFFFF", label = "Decor", action = { game_keys = "f1" } },
+  { key = 2, color = "#577B45", icon = "tabler:arrow-bar-to-down", icon_color = "#FFFFFF", label = "Place", action = { game_keys = "g" } },
+  { key = 3, color = "#4B7A49", icon = "tabler:focus-centered", icon_color = "#FFFFFF", label = "Laser", action = { game_keys = "t" } },
+  { key = 4, color = "#3F784E", icon = "tabler:stack-front", icon_color = "#FFFFFF", label = "Ammo", action = { game_keys = "v" } },
+  { key = 5, color = "#607C41", icon = "search", icon_color = "#FFFFFF", label = "Inspect", action = { game_keys = "x" } },
+  { key = 6, color = "#557B45", icon = "tabler:history", icon_color = "#FFFFFF", label = "Save clip", action = { keys = "win+alt+g" } },
+  { key = 7, color = "#49794A", icon = "tabler-filled:camera", icon_color = "#FFFFFF", label = "Shot", action = { keys = "win+alt+prtsc" } },
+  { key = 8, color = "#3C784F", icon = "record", icon_color = "#FFFFFF", label = "Record", action = { keys = "win+alt+r" } },
+  { key = 9, color = "#2F7654", show = "timer", action = { timer = 30 }, hold = { timer = "stop" } },
+]

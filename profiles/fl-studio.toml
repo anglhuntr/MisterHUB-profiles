@@ -1,0 +1,46 @@
+# FL Studio. The tools on page 2 work in the Playlist and the Piano roll. Record and the tools are
+# single letters: with typing keyboard to piano on, they play notes (Typing turns it on and off).
+# Source: Image-Line's online manual, "Keyboard and mouse shortcuts".
+[[profiles]]
+name = "FL Studio"
+icon = "music"
+base = "Base"
+apps = ["fl64"]
+
+[profiles.keypad]
+key_color = "#1C1510"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#F08A24"
+effect = "static"
+
+[[profiles.pages]]
+name = "Windows"
+keys = [
+  { key = 0, color = "#B65500", icon = "tabler-filled:layout-list", icon_color = "#FFFFFF", label = "Playlist", action = { keys = "f5" } },
+  { key = 1, color = "#B84D00", icon = "tabler-filled:list-details", icon_color = "#FFFFFF", label = "Channels", action = { keys = "f6" } },
+  { key = 2, color = "#B84600", icon = "tabler-filled:piano", icon_color = "#FFFFFF", label = "Piano roll", action = { keys = "f7" } },
+  { key = 3, color = "#B63F1C", icon = "tabler-filled:adjustments", icon_color = "#FFFFFF", label = "Mixer", action = { keys = "f9" } },
+  { key = 4, color = "#B4382E", icon = "tabler-filled:folder", icon_color = "#FFFFFF", label = "Browser", action = { keys = "alt+f8" } },
+  { key = 5, color = "#B84C00", icon = "play", icon_color = "#FFFFFF", label = "Play", action = { keys = "space" } },
+  { key = 6, color = "#B74402", icon = "record", icon_color = "#FFFFFF", label = "Record", action = { keys = "r" } },
+  { key = 7, color = "#B63D21", icon = "tabler:metronome", icon_color = "#FFFFFF", label = "Metronome", action = { keys = "ctrl+m" } },
+  { key = 8, color = "#B43732", icon = "tabler:file-export", icon_color = "#FFFFFF", label = "Export", action = { keys = "ctrl+r" } },
+  { key = 9, color = "#B0323F", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Tools"
+keys = [
+  { key = 0, color = "#B65500", icon = "tabler-filled:pencil", icon_color = "#FFFFFF", label = "Draw", action = { keys = "p" } },
+  { key = 1, color = "#B84D00", icon = "tabler:brush", icon_color = "#FFFFFF", label = "Paint", action = { keys = "b" } },
+  { key = 2, color = "#B84600", icon = "tabler-filled:slice", icon_color = "#FFFFFF", label = "Slice", action = { keys = "c" } },
+  { key = 3, color = "#B63F1C", icon = "tabler:marquee-2", icon_color = "#FFFFFF", label = "Select", action = { keys = "e" } },
+  { key = 4, color = "#B4382E", icon = "tabler:grid-dots", icon_color = "#FFFFFF", label = "Quantize", action = { keys = "ctrl+q" } },
+  { key = 5, color = "#B84C00", icon = "tabler-filled:copy", icon_color = "#FFFFFF", label = "Duplicate", action = { keys = "ctrl+b" } },
+  { key = 6, color = "#B74402", icon = "tabler-filled:keyboard", icon_color = "#FFFFFF", label = "Typing", action = { keys = "ctrl+t" } },
+  { key = 7, color = "#B63D21", icon = "save", icon_color = "#FFFFFF", label = "Version", action = { keys = "ctrl+n" } },
+  { key = 8, color = "#B43732", icon = "mute", icon_color = "#FFFFFF", label = "Silence", action = { keys = "ctrl+h" } },
+  { key = 9, color = "#B0323F", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]

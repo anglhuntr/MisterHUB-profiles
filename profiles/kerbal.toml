@@ -1,0 +1,51 @@
+# Kerbal Space Program, the first game. The dial speeds time up and slows it down. Quickload is left
+# out, as it has to be held.
+# The game's own keys are game hotkeys: each pressed by its place on the keyboard and held a moment.
+# Source: a Steam guide to the game's keys and a player's settings file, which agree on these.
+[[profiles]]
+name = "Kerbal Space"
+icon = "tabler:rocket"
+base = "Base"
+apps = ["KSP_x64"]
+
+[profiles.keypad]
+key_color = "#0E161C"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#58A8D8"
+effect = "static"
+
+[[profiles.pages]]
+name = "Flight"
+keys = [
+  { key = 0, color = "#297DAA", icon = "tabler-filled:compass", icon_color = "#FFFFFF", label = "SAS", action = { game_keys = "t" } },
+  { key = 1, color = "#3477AB", icon = "tabler:arrows-move", icon_color = "#FFFFFF", label = "RCS", action = { game_keys = "r" } },
+  { key = 2, color = "#3E72AB", icon = "tabler-filled:circle-arrow-down", icon_color = "#FFFFFF", label = "Gear", action = { game_keys = "g" } },
+  { key = 3, color = "#476CA9", icon = "tabler-filled:bulb", icon_color = "#FFFFFF", label = "Lights", action = { game_keys = "u" } },
+  { key = 4, color = "#4F66A7", icon = "tabler:rocket", icon_color = "#FFFFFF", label = "Stage", action = { game_keys = "space" } },
+  { key = 5, color = "#C62828", icon = "tabler-filled:alert-triangle", icon_color = "#FFFFFF", label = "Abort", action = { game_keys = "backspace" } },
+  { key = 6, color = "#4070AA", icon = "tabler:planet", icon_color = "#FFFFFF", label = "Map", action = { game_keys = "m" } },
+  { key = 7, color = "#496BA9", icon = "tabler-filled:eye", icon_color = "#FFFFFF", label = "Inside", action = { game_keys = "c" } },
+  { key = 8, color = "#5065A6", icon = "tabler-filled:camera-rotate", icon_color = "#FFFFFF", label = "Camera", action = { game_keys = "v" } },
+  { key = 9, color = "#575FA2", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Extras"
+keys = [
+  { key = 0, color = "#297DAA", icon = "save", icon_color = "#FFFFFF", label = "Quicksave", action = { game_keys = "f5" } },
+  { key = 1, color = "#3477AB", icon = "tabler-filled:camera", icon_color = "#FFFFFF", label = "Screenshot", action = { game_keys = "f1" } },
+  { key = 2, color = "#3E72AB", icon = "tabler:eye-off", icon_color = "#FFFFFF", label = "Hide UI", action = { game_keys = "f2" } },
+  { key = 3, color = "#476CA9", icon = "tabler-filled:tag", icon_color = "#FFFFFF", label = "Labels", action = { game_keys = "f4" } },
+  { key = 4, color = "#4F66A7", icon = "lock", icon_color = "#FFFFFF", label = "Lock stage", action = { game_keys = "alt+l" } },
+  { key = 5, color = "#3676AB", icon = "tabler-filled:flame", icon_color = "#FFFFFF", label = "Full power", action = { game_keys = "z" } },
+  { key = 6, color = "#4070AA", icon = "tabler:flame-off", icon_color = "#FFFFFF", label = "Cut engine", action = { game_keys = "x" } },
+  { key = 7, color = "#496BA9", icon = "back", icon_color = "#FFFFFF", label = "Last ship", action = { game_keys = "[" } },
+  { key = 8, color = "#5065A6", icon = "forward", icon_color = "#FFFFFF", label = "Next ship", action = { game_keys = "]" } },
+  { key = 9, color = "#575FA2", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Time warp"
+turn = { clockwise = { game_keys = "." }, anticlockwise = { game_keys = "," } }

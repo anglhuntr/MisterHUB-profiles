@@ -1,0 +1,49 @@
+# Notepad++'s default shortcuts. Macro plays back the macro you recorded last.
+# Source: Notepad++ 8.9.9's own source (Parameters.cpp).
+[[profiles]]
+name = "Notepad++"
+icon = "tabler-filled:file-pencil"
+base = "Base"
+apps = ["notepad++"]
+
+[profiles.keypad]
+key_color = "#131A0E"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#7CB342"
+effect = "static"
+
+[[profiles.pages]]
+name = "Edit"
+keys = [
+  { key = 0, color = "#528600", icon = "search", icon_color = "#FFFFFF", label = "Find", action = { keys = "ctrl+f" } },
+  { key = 1, color = "#3A861F", icon = "tabler:file-search", icon_color = "#FFFFFF", label = "In files", action = { keys = "ctrl+shift+f" } },
+  { key = 2, color = "#138631", icon = "tabler-filled:replace", icon_color = "#FFFFFF", label = "Replace", action = { keys = "ctrl+h" } },
+  { key = 3, color = "#00853F", icon = "tabler:hash", icon_color = "#FFFFFF", label = "Go to", action = { keys = "ctrl+g" } },
+  { key = 4, color = "#00834C", icon = "tabler:message-code", icon_color = "#FFFFFF", label = "Comment", action = { keys = "ctrl+q" } },
+  { key = 5, color = "#348623", icon = "tabler-filled:bookmark", icon_color = "#FFFFFF", label = "Bookmark", action = { keys = "ctrl+f2" } },
+  { key = 6, color = "#018534", icon = "tabler-filled:bookmarks", icon_color = "#FFFFFF", label = "Next mark", action = { keys = "f2" } },
+  { key = 7, color = "#008442", icon = "tabler:columns", icon_color = "#FFFFFF", label = "Column", action = { keys = "alt+c" } },
+  { key = 8, color = "#00834F", icon = "tabler-filled:player-play", icon_color = "#FFFFFF", label = "Macro", action = { keys = "ctrl+shift+p" } },
+  { key = 9, color = "#00815A", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Lines"
+keys = [
+  { key = 0, color = "#528600", icon = "tabler-filled:copy", icon_color = "#FFFFFF", label = "Duplicate", action = { keys = "ctrl+d" } },
+  { key = 1, color = "#3A861F", icon = "up", icon_color = "#FFFFFF", label = "Line up", action = { keys = "ctrl+shift+up" } },
+  { key = 2, color = "#138631", icon = "down", icon_color = "#FFFFFF", label = "Line down", action = { keys = "ctrl+shift+down" } },
+  { key = 3, color = "#00853F", icon = "tabler:arrows-join", icon_color = "#FFFFFF", label = "Join", action = { keys = "ctrl+j" } },
+  { key = 4, color = "#00834C", icon = "tabler:braces", icon_color = "#FFFFFF", label = "Brace", action = { keys = "ctrl+b" } },
+  { key = 5, color = "#348623", icon = "tabler:fold", icon_color = "#FFFFFF", label = "Fold all", action = { keys = "alt+0" } },
+  { key = 6, color = "#018534", icon = "tabler-filled:arrow-autofit-height", icon_color = "#FFFFFF", label = "Unfold", action = { keys = "alt+shift+0" } },
+  { key = 7, color = "#008442", icon = "tabler:history", icon_color = "#FFFFFF", label = "Reopen", action = { keys = "ctrl+shift+t" } },
+  { key = 8, color = "#00834F", icon = "save", icon_color = "#FFFFFF", label = "Save all", action = { keys = "ctrl+shift+s" } },
+  { key = 9, color = "#00815A", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Tabs"
+turn = { clockwise = { keys = "ctrl+pagedown" }, anticlockwise = { keys = "ctrl+pageup" } }

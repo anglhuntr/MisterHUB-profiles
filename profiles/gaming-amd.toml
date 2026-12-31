@@ -1,0 +1,45 @@
+# For any game on a PC with an AMD graphics card: AMD Software's own recording, screenshots and
+# metrics, beside how hot the PC runs. Save replay needs Instant Replay on in AMD Software (Record &
+# Stream), and its keys can be changed there (Settings, Hotkeys).
+# Source: the hotkeys AMD Software: Adrenalin Edition 26.20 sets on a PC.
+[[profiles]]
+name = "AMD Gaming"
+icon = "tabler-filled:device-gamepad"
+base = "Base"
+
+[profiles.keypad]
+key_color = "#1A1210"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#E8442E"
+effect = "static"
+
+[[profiles.pages]]
+name = "Gaming"
+keys = [
+  { key = 0, color = "#D8402A", icon = "tabler:history", icon_color = "#FFFFFF", label = "Replay", action = { keys = "ctrl+shift+s" } },
+  { key = 1, color = "#CA454D", icon = "record", icon_color = "#FFFFFF", label = "Record", action = { keys = "ctrl+shift+e" } },
+  { key = 2, color = "#BC4766", icon = "screenshot", icon_color = "#FFFFFF", label = "Shot", action = { keys = "ctrl+shift+i" } },
+  { key = 3, color = "#AE477B", icon = "tabler:chart-bar", icon_color = "#FFFFFF", label = "Metrics", action = { keys = "ctrl+shift+o" } },
+  { key = 4, color = "#A1458F", icon = "tabler-filled:adjustments", icon_color = "#FFFFFF", label = "AMD panel", action = { keys = "alt+r" } },
+  { key = 5, color = "#C74552", show = "cpu_temp" },
+  { key = 6, color = "#B9476A", show = "gpu_temp" },
+  { key = 7, color = "#AB467F", show = "cpu" },
+  { key = 8, color = "#9E4493", show = "gpu" },
+  { key = 9, color = "#923FA5", show = "ram" },
+  { key = 11, show = "app_volume", action = { media = "mute" } },
+]
+
+[profiles.knobs.left]
+label = "Game"
+turn = { app_volume = 2 }
+
+[profiles.knobs.middle]
+label = "Discord"
+turn = { app_volume = { app = "discord", step = 2 } }
+
+[profiles.knobs.right]
+label = "Mic"
+turn = { mic = 2 }
+press = { mic = "mute" }
