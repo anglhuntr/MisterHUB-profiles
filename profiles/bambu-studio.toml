@@ -1,0 +1,54 @@
+# Bambu Studio. Print opens the send window, it doesn't start the printer by itself. Arrange, Orient
+# and the tools work on the Prepare page.
+# Source: Bambu Studio 2.9.2's own list of shortcuts (KBShortcutsDialog.cpp).
+[[profiles]]
+name = "Bambu Studio"
+icon = "tabler:cube-3d-sphere"
+base = "Base"
+apps = ["bambu-studio"]
+
+[profiles.keypad]
+key_color = "#0D1A12"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#00AE42"
+effect = "static"
+
+[[profiles.pages]]
+name = "Prepare"
+keys = [
+  { key = 0, color = "#008D31", icon = "tabler-filled:stack-2", icon_color = "#FFFFFF", label = "Slice", action = { keys = "ctrl+r" } },
+  { key = 1, color = "#008D42", icon = "print", icon_color = "#FFFFFF", label = "Print", action = { keys = "ctrl+shift+g" } },
+  { key = 2, color = "#008B50", icon = "tabler-filled:layout-grid", icon_color = "#FFFFFF", label = "Arrange", action = { keys = "a" } },
+  { key = 3, color = "#00895D", icon = "tabler:rotate-3d", icon_color = "#FFFFFF", label = "Orient", action = { keys = "shift+r" } },
+  { key = 4, color = "#008669", icon = "tabler:file-export", icon_color = "#FFFFFF", label = "Export", action = { keys = "ctrl+g" } },
+  { key = 5, color = "#008C45", icon = "tabler:arrows-move", icon_color = "#FFFFFF", label = "Move", action = { keys = "m" } },
+  { key = 6, color = "#008B53", icon = "tabler:rotate-clockwise", icon_color = "#FFFFFF", label = "Rotate", action = { keys = "r" } },
+  { key = 7, color = "#008960", icon = "tabler:resize", icon_color = "#FFFFFF", label = "Scale", action = { keys = "s" } },
+  { key = 8, color = "#00866C", icon = "cut", icon_color = "#FFFFFF", label = "Cut", action = { keys = "c" } },
+  { key = 9, color = "#008277", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "View"
+keys = [
+  { key = 0, color = "#008D31", icon = "tabler:cube", icon_color = "#FFFFFF", label = "Isometric", action = { keys = "ctrl+7" } },
+  { key = 1, color = "#008D42", icon = "tabler-filled:square-arrow-down", icon_color = "#FFFFFF", label = "Top", action = { keys = "ctrl+1" } },
+  { key = 2, color = "#008B50", icon = "tabler:square", icon_color = "#FFFFFF", label = "Front", action = { keys = "ctrl+3" } },
+  { key = 3, color = "#00895D", icon = "tabler-filled:square-arrow-left", icon_color = "#FFFFFF", label = "Right", action = { keys = "ctrl+6" } },
+  { key = 4, color = "#008669", icon = "tabler-filled:zoom-scan", icon_color = "#FFFFFF", label = "Fit", action = { keys = "z" } },
+  { key = 5, color = "#008C45", icon = "tabler:arrow-bar-to-down", icon_color = "#FFFFFF", label = "Lay flat", action = { keys = "f" } },
+  { key = 6, color = "#008B53", icon = "tabler-filled:columns-3", icon_color = "#FFFFFF", label = "Supports", action = { keys = "l" } },
+  { key = 7, color = "#008960", icon = "tabler:needle-thread", icon_color = "#FFFFFF", label = "Seam", action = { keys = "p" } },
+  { key = 8, color = "#00866C", icon = "tabler:angle", icon_color = "#FFFFFF", label = "Overhang", action = { keys = "ctrl+l" } },
+  { key = 9, color = "#008277", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Undo"
+turn = { clockwise = { keys = "ctrl+y" }, anticlockwise = { keys = "ctrl+z" } }
+
+[profiles.knobs.right]
+label = "Zoom"
+turn = { scroll = 1 }

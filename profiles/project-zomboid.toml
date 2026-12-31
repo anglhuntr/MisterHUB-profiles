@@ -1,0 +1,47 @@
+# Project Zomboid, builds 41 and 42. The speeds on page 2 are for playing alone. In a vehicle, Light
+# is the headlights and Shout the horn.
+# The game's own keys are game hotkeys: each pressed by its place on the keyboard and held a moment.
+# Sources: keymap.io (42.23), pzfans.com (42.20) and BisectHosting's list (41), which agree on these.
+[[profiles]]
+name = "Project Zomboid"
+icon = "tabler-filled:skull"
+base = "Base"
+apps = ["ProjectZomboid64"]
+
+[profiles.keypad]
+key_color = "#12160C"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#7E9B45"
+effect = "static"
+
+[[profiles.pages]]
+name = "Survive"
+keys = [
+  { key = 0, color = "#648028", icon = "tabler:backpack", icon_color = "#FFFFFF", label = "Inventory", action = { game_keys = "i" } },
+  { key = 1, color = "#568031", icon = "heart", icon_color = "#FFFFFF", label = "Health", action = { game_keys = "h" } },
+  { key = 2, color = "#467F3A", icon = "tabler:chart-bar", icon_color = "#FFFFFF", label = "Skills", action = { game_keys = "l" } },
+  { key = 3, color = "#337E43", icon = "tabler:hammer", icon_color = "#FFFFFF", label = "Crafting", action = { game_keys = "b" } },
+  { key = 4, color = "#197D4B", icon = "tabler-filled:map", icon_color = "#FFFFFF", label = "Map", action = { game_keys = "m" } },
+  { key = 5, color = "#538033", icon = "search", icon_color = "#FFFFFF", label = "Search", action = { game_keys = "end" } },
+  { key = 6, color = "#427F3C", icon = "tabler-filled:bulb", icon_color = "#FFFFFF", label = "Light", action = { game_keys = "f" } },
+  { key = 7, color = "#2F7E44", icon = "car", icon_color = "#FFFFFF", label = "Vehicle", action = { game_keys = "v" } },
+  { key = 8, color = "#127D4D", icon = "tabler-filled:shirt", icon_color = "#FFFFFF", label = "Clothing", action = { game_keys = "p" } },
+  { key = 9, color = "#007B55", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Time"
+keys = [
+  { key = 0, color = "#648028", icon = "pause", icon_color = "#FFFFFF", label = "Pause", action = { game_keys = "f2" } },
+  { key = 1, color = "#568031", icon = "play", icon_color = "#FFFFFF", label = "Normal", action = { game_keys = "f3" } },
+  { key = 2, color = "#467F3A", icon = "tabler-filled:player-track-next", icon_color = "#FFFFFF", label = "Fast", action = { game_keys = "f4" } },
+  { key = 3, color = "#337E43", icon = "tabler:chevrons-right", icon_color = "#FFFFFF", label = "Faster", action = { game_keys = "f5" } },
+  { key = 4, color = "#197D4B", icon = "tabler-filled:bolt", icon_color = "#FFFFFF", label = "Fastest", action = { game_keys = "f6" } },
+  { key = 5, color = "#538033", icon = "tabler:speakerphone", icon_color = "#FFFFFF", label = "Shout", action = { game_keys = "q" } },
+  { key = 6, color = "#427F3C", icon = "tabler:walk", icon_color = "#FFFFFF", label = "Walk to", action = { game_keys = "y" } },
+  { key = 7, color = "#2F7E44", icon = "tabler:sofa", icon_color = "#FFFFFF", label = "Furniture", action = { game_keys = "]" } },
+  { key = 8, color = "#127D4D", icon = "tabler-filled:engine", icon_color = "#FFFFFF", label = "Engine", action = { game_keys = "n" } },
+  { key = 9, color = "#007B55", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]

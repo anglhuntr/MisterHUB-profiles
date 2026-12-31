@@ -1,0 +1,49 @@
+# Obsidian's default hotkeys.
+# Source: Obsidian's own help and release notes; Graph is from two hotkey lists that agree.
+[[profiles]]
+name = "Obsidian"
+icon = "tabler-filled:diamond"
+base = "Base"
+apps = ["obsidian"]
+
+[profiles.keypad]
+key_color = "#15111F"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#8B5CF6"
+effect = "static"
+
+[[profiles.pages]]
+name = "Notes"
+keys = [
+  { key = 0, color = "#7A5BCD", icon = "search", icon_color = "#FFFFFF", label = "Switcher", action = { keys = "ctrl+o" } },
+  { key = 1, color = "#8354C4", icon = "tabler-filled:file-plus", icon_color = "#FFFFFF", label = "New note", action = { keys = "ctrl+n" } },
+  { key = 2, color = "#8A4CB9", icon = "tabler:file-search", icon_color = "#FFFFFF", label = "Search all", action = { keys = "ctrl+shift+f" } },
+  { key = 3, color = "#9146AE", icon = "tabler:command", icon_color = "#FFFFFF", label = "Commands", action = { keys = "ctrl+p" } },
+  { key = 4, color = "#963FA1", icon = "tabler-filled:affiliate", icon_color = "#FFFFFF", label = "Graph", action = { keys = "ctrl+g" } },
+  { key = 5, color = "#8552C2", icon = "tabler-filled:book", icon_color = "#FFFFFF", label = "Reading", action = { keys = "ctrl+e" } },
+  { key = 6, color = "#8C4BB7", icon = "tabler-filled:square-check", icon_color = "#FFFFFF", label = "Checkbox", action = { keys = "ctrl+l" } },
+  { key = 7, color = "#9244AB", icon = "link", icon_color = "#FFFFFF", label = "Link", action = { keys = "ctrl+k" } },
+  { key = 8, color = "#973D9E", icon = "tabler:bold", icon_color = "#FFFFFF", label = "Bold", action = { keys = "ctrl+b" } },
+  { key = 9, color = "#9B3790", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "More"
+keys = [
+  { key = 0, color = "#7A5BCD", icon = "tabler:italic", icon_color = "#FFFFFF", label = "Italic", action = { keys = "ctrl+i" } },
+  { key = 1, color = "#8354C4", icon = "tabler:message-code", icon_color = "#FFFFFF", label = "Comment", action = { keys = "ctrl+/" } },
+  { key = 2, color = "#8A4CB9", icon = "tabler-filled:tag", icon_color = "#FFFFFF", label = "Property", action = { keys = "ctrl+;" } },
+  { key = 3, color = "#9146AE", icon = "tabler-filled:external-link", icon_color = "#FFFFFF", label = "Follow link", action = { keys = "alt+enter" } },
+  { key = 4, color = "#963FA1", icon = "tabler-filled:layout-sidebar-right", icon_color = "#FFFFFF", label = "Open right", action = { keys = "ctrl+alt+enter" } },
+  { key = 5, color = "#8552C2", icon = "tabler-filled:square-plus", icon_color = "#FFFFFF", label = "New tab", action = { keys = "ctrl+t" } },
+  { key = 6, color = "#8C4BB7", icon = "tabler:history", icon_color = "#FFFFFF", label = "Reopen", action = { keys = "ctrl+shift+t" } },
+  { key = 7, color = "#9244AB", icon = "tabler-filled:replace", icon_color = "#FFFFFF", label = "Replace", action = { keys = "ctrl+h" } },
+  { key = 8, color = "#973D9E", icon = "tabler-filled:pencil", icon_color = "#FFFFFF", label = "Rename", action = { keys = "f2" } },
+  { key = 9, color = "#9B3790", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Tabs"
+turn = { clockwise = { keys = "ctrl+tab" }, anticlockwise = { keys = "ctrl+shift+tab" } }

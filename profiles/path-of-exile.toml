@@ -1,33 +1,51 @@
-# Path of Exile 2. Source: keyboardista.pages.dev Path of Exile 2 list.
-# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
-# The Steam copies of Path of Exile 1 and 2 use the same program name, so this shows for both.
+# Path of Exile 2, told apart from the first game by its window's title.
+# The game's own keys are game hotkeys: each pressed by its place on the keyboard and held a moment.
 # Grinding Gear Games allows one action per key press, which is all these do.
+# Source: the game's own settings file (poe2_production_Config.ini), and allthings.how's list.
 [[profiles]]
-name = "Path of Exile"
+name = "Path of Exile 2"
 icon = "tabler-filled:flame"
 base = "Base"
-apps = ["PathOfExileSteam", "PathOfExile"]
+apps = ["PathOfExileSteam: Path of Exile 2", "PathOfExile: Path of Exile 2", "PathOfExile_x64Steam: Path of Exile 2", "PathOfExile_x64: Path of Exile 2"]
 
 [profiles.keypad]
 key_color = "#170C0A"
-text_color = "#FBE9E7"
+text_color = "#F1F3F7"
 
 [profiles.lighting]
-color = "#BF360C"
+color = "#D84A24"
 effect = "static"
 
 [[profiles.pages]]
-name = "Path of Exile"
+name = "Play"
 keys = [
   { key = 0, color = "#C34322", icon = "tabler:backpack", icon_color = "#FFFFFF", label = "Inventory", action = { game_keys = "i" } },
   { key = 1, color = "#C13D34", icon = "tabler-filled:affiliate", icon_color = "#FFFFFF", label = "Passives", action = { game_keys = "p" } },
-  { key = 2, color = "#BE3743", icon = "tabler-filled:user", icon_color = "#FFFFFF", label = "Character", action = { game_keys = "c" } },
-  { key = 3, color = "#B93350", icon = "tabler-filled:sparkles", icon_color = "#FFFFFF", label = "Skills", action = { game_keys = "g" } },
-  { key = 4, color = "#B3305D", icon = "tabler-filled:world", icon_color = "#FFFFFF", label = "Atlas", action = { game_keys = "ctrl+u" } },
-  { key = 5, color = "#C03C38", icon = "tabler-filled:map", icon_color = "#FFFFFF", label = "Overlay", action = { game_keys = "tab" } },
-  { key = 6, color = "#BD3746", icon = "tabler:switch-horizontal", icon_color = "#FFFFFF", label = "Swap", action = { game_keys = "x" } },
-  { key = 7, color = "#B83253", icon = "people", icon_color = "#FFFFFF", label = "Social", action = { game_keys = "j" } },
-  { key = 8, color = "#B22F5F", icon = "settings", icon_color = "#FFFFFF", label = "Options", action = { game_keys = "o" } },
-  { key = 9, color = "#AC2E6A", icon = "tabler-filled:camera", icon_color = "#FFFFFF", label = "Screenshot", action = { game_keys = "f8" } },
-  { key = 10, color = "#BC3649", icon = "tabler:chart-bar", icon_color = "#FFFFFF", label = "Stats", action = { game_keys = "f1" } },
+  { key = 2, color = "#BE3743", icon = "tabler-filled:sparkles", icon_color = "#FFFFFF", label = "Skills", action = { game_keys = "g" } },
+  { key = 3, color = "#B93350", icon = "tabler-filled:user", icon_color = "#FFFFFF", label = "Character", action = { game_keys = "c" } },
+  { key = 4, color = "#B3305C", icon = "tabler-filled:world", icon_color = "#FFFFFF", label = "World map", action = { game_keys = "u" } },
+  { key = 5, color = "#C03C38", icon = "tabler-filled:map-pin", icon_color = "#FFFFFF", label = "Atlas", action = { game_keys = "ctrl+u" } },
+  { key = 6, color = "#BD3746", icon = "tabler-filled:map", icon_color = "#FFFFFF", label = "Overlay", action = { game_keys = "tab" } },
+  { key = 7, color = "#B83253", icon = "tabler:switch-horizontal", icon_color = "#FFFFFF", label = "Swap", action = { game_keys = "x" } },
+  { key = 8, color = "#B22F5F", icon = "people", icon_color = "#FFFFFF", label = "Social", action = { game_keys = "j" } },
+  { key = 9, color = "#AC2E6A", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
 ]
+
+[[profiles.pages]]
+name = "Panels"
+keys = [
+  { key = 0, color = "#C34322", icon = "tabler-filled:trophy", icon_color = "#FFFFFF", label = "Challenges", action = { game_keys = "h" } },
+  { key = 1, color = "#C13D34", icon = "tabler:building-store", icon_color = "#FFFFFF", label = "Market", action = { game_keys = "/" } },
+  { key = 2, color = "#BE3743", icon = "tabler-filled:shirt", icon_color = "#FFFFFF", label = "Cosmetics", action = { game_keys = "k" } },
+  { key = 3, color = "#B93350", icon = "tabler-filled:crown", icon_color = "#FFFFFF", label = "League", action = { game_keys = "v" } },
+  { key = 4, color = "#B3305C", icon = "tabler-filled:eye", icon_color = "#FFFFFF", label = "Highlight", action = { game_keys = "z" } },
+  { key = 5, color = "#C03C38", icon = "settings", icon_color = "#FFFFFF", label = "Options", action = { game_keys = "o" } },
+  { key = 6, color = "#BD3746", icon = "tabler-filled:camera", icon_color = "#FFFFFF", label = "Screenshot", action = { game_keys = "f8" } },
+  { key = 7, color = "#B83253", icon = "tabler:chart-bar", icon_color = "#FFFFFF", label = "Stats", action = { game_keys = "f1" } },
+  { key = 8, color = "#B22F5F", icon = "tabler:history", icon_color = "#FFFFFF", label = "Save clip", action = { keys = "win+alt+g" } },
+  { key = 9, color = "#AC2E6A", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Zoom"
+turn = { clockwise = { game_keys = "pageup" }, anticlockwise = { game_keys = "pagedown" } }

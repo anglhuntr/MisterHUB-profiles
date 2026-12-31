@@ -1,0 +1,48 @@
+# SurrounDead. Crafting is a tab of the inventory, and skills a tab of the journal. Whistle needs its
+# skill.
+# The game's own keys are game hotkeys: each pressed by its place on the keyboard and held a moment.
+# Save clip, Shot and Record are Windows' own (Game Bar) and work in any game.
+# Source: the official wiki's controls (surroundead.wiki.gg).
+[[profiles]]
+name = "SurrounDead"
+icon = "tabler-filled:biohazard"
+base = "Base"
+apps = ["SurrounDead-Win64-Shipping"]
+
+[profiles.keypad]
+key_color = "#180F0D"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#C0503C"
+effect = "static"
+
+[[profiles.pages]]
+name = "Survive"
+keys = [
+  { key = 0, color = "#BB4C38", icon = "tabler:backpack", icon_color = "#FFFFFF", label = "Inventory", action = { game_keys = "tab" } },
+  { key = 1, color = "#B94744", icon = "tabler-filled:book", icon_color = "#FFFFFF", label = "Journal", action = { game_keys = "j" } },
+  { key = 2, color = "#B5424F", icon = "tabler-filled:map", icon_color = "#FFFFFF", label = "Map", action = { game_keys = "m" } },
+  { key = 3, color = "#B03F5A", icon = "tabler-filled:bulb", icon_color = "#FFFFFF", label = "Light", action = { game_keys = "l" } },
+  { key = 4, color = "#AA3C63", icon = "tabler-filled:moon", icon_color = "#FFFFFF", label = "Night view", action = { game_keys = "n" } },
+  { key = 5, color = "#B84646", icon = "tabler-filled:binoculars", icon_color = "#FFFFFF", label = "Binoculars", action = { game_keys = "b" } },
+  { key = 6, color = "#B44151", icon = "tabler:circle-dotted", icon_color = "#FFFFFF", label = "Radial", action = { game_keys = "z" } },
+  { key = 7, color = "#AF3E5C", icon = "tabler:speakerphone", icon_color = "#FFFFFF", label = "Whistle", action = { game_keys = "o" } },
+  { key = 8, color = "#A93C65", icon = "save", icon_color = "#FFFFFF", label = "Quick save", action = { game_keys = "f5" } },
+  { key = 9, color = "#A33A6E", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Extras"
+keys = [
+  { key = 0, color = "#BB4C38", icon = "tabler:walk", icon_color = "#FFFFFF", label = "Auto walk", action = { game_keys = "=" } },
+  { key = 1, color = "#B94744", icon = "tabler:armchair", icon_color = "#FFFFFF", label = "Sit", action = { game_keys = "-" } },
+  { key = 2, color = "#B5424F", icon = "tabler-filled:camera-rotate", icon_color = "#FFFFFF", label = "Camera", action = { game_keys = "t" } },
+  { key = 3, color = "#B03F5A", icon = "tabler-filled:photo", icon_color = "#FFFFFF", label = "Photo", action = { game_keys = ";" } },
+  { key = 4, color = "#AA3C63", icon = "tabler:eye-off", icon_color = "#FFFFFF", label = "Hide UI", action = { game_keys = "y" } },
+  { key = 5, color = "#B84646", icon = "tabler:history", icon_color = "#FFFFFF", label = "Save clip", action = { keys = "win+alt+g" } },
+  { key = 6, color = "#B44151", icon = "tabler-filled:camera", icon_color = "#FFFFFF", label = "Shot", action = { keys = "win+alt+prtsc" } },
+  { key = 7, color = "#AF3E5C", icon = "record", icon_color = "#FFFFFF", label = "Record", action = { keys = "win+alt+r" } },
+  { key = 8, color = "#A93C65", show = "gpu" },
+  { key = 9, color = "#A33A6E", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]

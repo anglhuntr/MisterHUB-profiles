@@ -1,0 +1,52 @@
+# The Claude desktop app. Most keys are for its Code tab; Quick entry works from anywhere. Page 2
+# shows your Claude Code sessions once Claude Code is on in MisterHUB's Settings (Connections):
+# press one to go to its window. Nothing here allows or denies what Claude asks.
+# Needs MisterHUB 0.4.0 or later.
+# Source: Anthropic's desktop documentation (keyboard shortcuts, Quick Entry) and release notes.
+[[profiles]]
+name = "Claude"
+icon = "tabler-filled:sparkles"
+base = "Base"
+apps = ["claude"]
+
+[profiles.keypad]
+key_color = "#1B1411"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#D97757"
+effect = "static"
+
+[[profiles.pages]]
+name = "Claude"
+keys = [
+  { key = 0, color = "#B35536", icon = "tabler:message-plus", icon_color = "#FFFFFF", label = "New", action = { keys = "ctrl+n" } },
+  { key = 1, color = "#B15040", icon = "tabler:command", icon_color = "#FFFFFF", label = "Commands", action = { keys = "ctrl+k" } },
+  { key = 2, color = "#AE4B49", icon = "tabler-filled:bolt", icon_color = "#FFFFFF", label = "Quick entry", action = { keys = "ctrl+alt+space" } },
+  { key = 3, color = "#AA4752", icon = "tabler-filled:layout-sidebar", icon_color = "#FFFFFF", label = "Sidebar", action = { keys = "ctrl+b" } },
+  { key = 4, color = "#A6445B", icon = "tabler-filled:shield-check", icon_color = "#FFFFFF", label = "Mode", action = { keys = "ctrl+shift+m" } },
+  { key = 5, color = "#B14F42", icon = "tabler-filled:sparkles", icon_color = "#FFFFFF", label = "Model", action = { keys = "ctrl+shift+i" } },
+  { key = 6, color = "#AE4A4B", icon = "tabler:git-compare", icon_color = "#FFFFFF", label = "Changes", action = { keys = "ctrl+shift+d" } },
+  { key = 7, color = "#AA4654", icon = "terminal", icon_color = "#FFFFFF", label = "Terminal", action = { keys = "ctrl+`" } },
+  { key = 8, color = "#A5435C", icon = "web", icon_color = "#FFFFFF", label = "Browser", action = { keys = "ctrl+shift+b" } },
+  { key = 9, color = "#9F4164", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Sessions"
+keys = [
+  { key = 0, color = "#B35536", show = "claude", session = 1, action = { claude = "open" } },
+  { key = 1, color = "#B15040", show = "claude", session = 2, action = { claude = "open" } },
+  { key = 2, color = "#AE4B49", show = "claude", session = 3, action = { claude = "open" } },
+  { key = 3, color = "#AA4752", show = "claude", session = 4, action = { claude = "open" } },
+  { key = 4, color = "#A6445B", show = "claude", session = 5, action = { claude = "open" } },
+  { key = 5, color = "#B14F42", icon = "tabler:brain", icon_color = "#FFFFFF", label = "Effort", action = { keys = "ctrl+shift+e" } },
+  { key = 6, color = "#AE4A4B", icon = "tabler-filled:messages", icon_color = "#FFFFFF", label = "Side chat", action = { keys = "ctrl+;" } },
+  { key = 7, color = "#AA4654", icon = "tabler-filled:eye", icon_color = "#FFFFFF", label = "View", action = { keys = "ctrl+o" } },
+  { key = 8, color = "#A5435C", icon = "stop", icon_color = "#FFFFFF", label = "Stop", action = { keys = "esc" } },
+  { key = 9, color = "#9F4164", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Sessions"
+turn = { clockwise = { keys = "ctrl+tab" }, anticlockwise = { keys = "ctrl+shift+tab" } }

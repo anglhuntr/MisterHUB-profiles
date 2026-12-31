@@ -1,0 +1,35 @@
+# VMware Workstation Pro. While the virtual machine has the keyboard, only Full screen, Ctrl Alt Del and
+# Release reach VMware; press Release first for the others. Reset and Power off ask for a second press.
+# Sources: Workstation 26.5's own menus, and Broadcom's "Default hot-key combinations".
+[[profiles]]
+name = "VMware"
+icon = "tabler:device-desktop-cog"
+base = "Base"
+apps = ["vmware"]
+
+[profiles.keypad]
+key_color = "#0F161C"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#4A90C2"
+effect = "static"
+
+[[profiles.pages]]
+name = "Machine"
+keys = [
+  { key = 0, color = "#347BAC", icon = "power", icon_color = "#FFFFFF", label = "Power on", action = { keys = "ctrl+b" } },
+  { key = 1, color = "#3E75AC", icon = "tabler-filled:moon", icon_color = "#FFFFFF", label = "Suspend", action = { keys = "ctrl+j" } },
+  { key = 2, color = "#4670AA", icon = "pause", icon_color = "#FFFFFF", label = "Pause", action = { keys = "ctrl+shift+p" } },
+  { key = 3, color = "#4E6AA8", icon = "tabler-filled:camera", icon_color = "#FFFFFF", label = "Snapshots", action = { keys = "ctrl+m" } },
+  { key = 4, color = "#5665A5", icon = "settings", icon_color = "#FFFFFF", label = "Settings", action = { keys = "ctrl+d" } },
+  { key = 5, color = "#3F74AB", icon = "fullscreen", icon_color = "#FFFFFF", label = "Full screen", action = { keys = "ctrl+alt+enter" } },
+  { key = 6, color = "#486FAA", icon = "mouse", icon_color = "#FFFFFF", label = "Release", action = { keys = "ctrl+alt" } },
+  { key = 7, color = "#5069A8", icon = "keyboard", icon_color = "#FFFFFF", label = "Ctrl Alt Del", action = { keys = "ctrl+alt+insert" } },
+  { key = 8, color = "#C62828", icon = "refresh", icon_color = "#FFFFFF", label = "Reset", action = { keys = "ctrl+r" }, confirm = true },
+  { key = 9, color = "#C62828", icon = "tabler:power", icon_color = "#FFFFFF", label = "Power off", action = { keys = "ctrl+e" }, confirm = true },
+]
+
+[profiles.dial]
+label = "Tabs"
+turn = { clockwise = { keys = "ctrl+tab" }, anticlockwise = { keys = "ctrl+shift+tab" } }

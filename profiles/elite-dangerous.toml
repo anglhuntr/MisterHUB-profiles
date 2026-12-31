@@ -1,0 +1,51 @@
+# Elite Dangerous, with its "Keyboard and mouse" keys, in the ship. The game sets no keys for the maps,
+# chaff and shield cells, so they aren't here.
+# The game's own keys are game hotkeys: each pressed by its place on the keyboard and held a moment.
+# Source: the game's own KeyboardMouseOnly.binds (April 2022), as copied on GitHub.
+[[profiles]]
+name = "Elite Dangerous"
+icon = "tabler:planet"
+base = "Base"
+apps = ["EliteDangerous64"]
+
+[profiles.keypad]
+key_color = "#1A110A"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#F07818"
+effect = "static"
+
+[[profiles.pages]]
+name = "Ship"
+keys = [
+  { key = 0, color = "#BE4D00", icon = "tabler-filled:circle-arrow-down", icon_color = "#FFFFFF", label = "Gear", action = { game_keys = "l" } },
+  { key = 1, color = "#BE4500", icon = "tabler:package-import", icon_color = "#FFFFFF", label = "Cargo", action = { game_keys = "home" } },
+  { key = 2, color = "#BD3E17", icon = "tabler:crosshair", icon_color = "#FFFFFF", label = "Hardpoints", action = { game_keys = "u" } },
+  { key = 3, color = "#BB372D", icon = "tabler-filled:bolt", icon_color = "#FFFFFF", label = "Jump", action = { game_keys = "j" } },
+  { key = 4, color = "#B7313D", icon = "tabler-filled:bulb", icon_color = "#FFFFFF", label = "Lights", action = { game_keys = "insert" } },
+  { key = 5, color = "#BE4400", icon = "mute", icon_color = "#FFFFFF", label = "Silent", action = { game_keys = "delete" } },
+  { key = 6, color = "#BC3C1D", icon = "tabler-filled:temperature-minus", icon_color = "#FFFFFF", label = "Heat sink", action = { game_keys = "v" } },
+  { key = 7, color = "#BA3630", icon = "tabler-filled:compass", icon_color = "#FFFFFF", label = "Assist", action = { game_keys = "z" } },
+  { key = 8, color = "#B6303F", icon = "tabler-filled:zoom-scan", icon_color = "#FFFFFF", label = "Analysis", action = { game_keys = "m" } },
+  { key = 9, color = "#B22C4C", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Panels"
+keys = [
+  { key = 0, color = "#BE4D00", icon = "tabler-filled:layout-sidebar", icon_color = "#FFFFFF", label = "Targets", action = { game_keys = "1" } },
+  { key = 1, color = "#BE4500", icon = "chat", icon_color = "#FFFFFF", label = "Comms", action = { game_keys = "2" } },
+  { key = 2, color = "#BD3E17", icon = "tabler:radar-2", icon_color = "#FFFFFF", label = "Role", action = { game_keys = "3" } },
+  { key = 3, color = "#BB372D", icon = "tabler-filled:layout-sidebar-right", icon_color = "#FFFFFF", label = "Systems", action = { game_keys = "4" } },
+  { key = 4, color = "#B7313D", icon = "tabler:scan", icon_color = "#FFFFFF", label = "Scanner", action = { game_keys = "'" } },
+  { key = 5, color = "#BE4400", icon = "tabler:focus-2", icon_color = "#FFFFFF", label = "Ahead", action = { game_keys = "t" } },
+  { key = 6, color = "#BC3C1D", icon = "tabler-filled:alert-triangle", icon_color = "#FFFFFF", label = "Threat", action = { game_keys = "h" } },
+  { key = 7, color = "#BA3630", icon = "tabler-filled:target", icon_color = "#FFFFFF", label = "Subsystem", action = { game_keys = "y" } },
+  { key = 8, color = "#B6303F", icon = "tabler-filled:stack-2", icon_color = "#FFFFFF", label = "Fire group", action = { game_keys = "n" } },
+  { key = 9, color = "#B22C4C", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Sensors"
+turn = { clockwise = { game_keys = "pageup" }, anticlockwise = { game_keys = "pagedown" } }

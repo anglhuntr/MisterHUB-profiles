@@ -1,0 +1,57 @@
+# DaVinci Resolve's default keyboard preset. The keys on page 1 are for the Edit page, with the
+# timeline in front; page 2 goes from page to page.
+# Source: Editors Keys' and other current shortcut lists, which agree on these; most are also in
+# Blackmagic's own (older) shortcut sheet. Ripple delete is left out, as the lists differ on it.
+[[profiles]]
+name = "DaVinci Resolve"
+icon = "tabler-filled:movie"
+base = "Base"
+apps = ["resolve"]
+
+[profiles.keypad]
+key_color = "#1C1210"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#E0533D"
+effect = "static"
+
+[[profiles.pages]]
+name = "Edit"
+keys = [
+  { key = 0, color = "#C4422E", icon = "play", icon_color = "#FFFFFF", label = "Play", action = { keys = "space" } },
+  { key = 1, color = "#C13C3E", icon = "tabler:brackets-contain-start", icon_color = "#FFFFFF", label = "Mark in", action = { keys = "i" } },
+  { key = 2, color = "#BD374C", icon = "tabler:brackets-contain-end", icon_color = "#FFFFFF", label = "Mark out", action = { keys = "o" } },
+  { key = 3, color = "#B83358", icon = "cut", icon_color = "#FFFFFF", label = "Cut", action = { keys = "ctrl+b" } },
+  { key = 4, color = "#B23064", icon = "tabler-filled:magnet", icon_color = "#FFFFFF", label = "Snap", action = { keys = "n" } },
+  { key = 5, color = "#C03B41", icon = "tabler:arrows-horizontal", icon_color = "#FFFFFF", label = "Trim", action = { keys = "t" } },
+  { key = 6, color = "#BC364E", icon = "tabler-filled:pointer", icon_color = "#FFFFFF", label = "Select", action = { keys = "a" } },
+  { key = 7, color = "#B7325B", icon = "tabler-filled:map-pin", icon_color = "#FFFFFF", label = "Marker", action = { keys = "m" } },
+  { key = 8, color = "#B13066", icon = "tabler:layers-intersect", icon_color = "#FFFFFF", label = "Dissolve", action = { keys = "ctrl+t" } },
+  { key = 9, color = "#A92F71", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Pages"
+keys = [
+  { key = 0, color = "#C4422E", icon = "tabler-filled:folder", icon_color = "#FFFFFF", label = "Media", action = { keys = "shift+2" } },
+  { key = 1, color = "#C13C3E", icon = "cut", icon_color = "#FFFFFF", label = "Cut", action = { keys = "shift+3" } },
+  { key = 2, color = "#BD374C", icon = "tabler-filled:movie", icon_color = "#FFFFFF", label = "Edit", action = { keys = "shift+4" } },
+  { key = 3, color = "#B83358", icon = "tabler-filled:sparkles", icon_color = "#FFFFFF", label = "Fusion", action = { keys = "shift+5" } },
+  { key = 4, color = "#B23064", icon = "tabler-filled:palette", icon_color = "#FFFFFF", label = "Color", action = { keys = "shift+6" } },
+  { key = 5, color = "#C03B41", icon = "music", icon_color = "#FFFFFF", label = "Fairlight", action = { keys = "shift+7" } },
+  { key = 6, color = "#BC364E", icon = "tabler:rocket", icon_color = "#FFFFFF", label = "Deliver", action = { keys = "shift+8" } },
+  { key = 7, color = "#B7325B", icon = "fullscreen", icon_color = "#FFFFFF", label = "Full view", action = { keys = "ctrl+f" } },
+  { key = 8, color = "#B13066", icon = "save", icon_color = "#FFFFFF", label = "Save", action = { keys = "ctrl+s" } },
+  { key = 9, color = "#A92F71", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Frames"
+turn = { clockwise = { keys = "right" }, anticlockwise = { keys = "left" } }
+press = { keys = "space" }
+
+[profiles.knobs.right]
+label = "Zoom"
+turn = { clockwise = { keys = "ctrl+=" }, anticlockwise = { keys = "ctrl+-" } }
+press = { keys = "shift+z" }

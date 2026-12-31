@@ -1,0 +1,51 @@
+# Unreal Engine 5's level editor. Move, Rotate, Scale and Focus work in the viewport. Stop ends
+# playing; otherwise it clears the selection. Build needs Live Coding on, as it is by default.
+# Source: Epic's Unreal Engine documentation (viewport controls and modes, playing and simulating,
+# the Content Browser, Live Coding).
+[[profiles]]
+name = "Unreal Engine"
+icon = "tabler-filled:device-gamepad-2"
+base = "Base"
+apps = ["unrealeditor"]
+
+[profiles.keypad]
+key_color = "#10141E"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#4C7DF0"
+effect = "static"
+
+[[profiles.pages]]
+name = "Level"
+keys = [
+  { key = 0, color = "#406DD7", icon = "play", icon_color = "#FFFFFF", label = "Play", action = { keys = "alt+p" } },
+  { key = 1, color = "#5165D3", icon = "tabler-filled:player-track-next", icon_color = "#FFFFFF", label = "Simulate", action = { keys = "alt+s" } },
+  { key = 2, color = "#5F5DCE", icon = "stop", icon_color = "#FFFFFF", label = "Stop", action = { keys = "esc" } },
+  { key = 3, color = "#6A56C8", icon = "save", icon_color = "#FFFFFF", label = "Save all", action = { keys = "ctrl+shift+s" } },
+  { key = 4, color = "#734EBF", icon = "tabler-filled:folder", icon_color = "#FFFFFF", label = "Content", action = { keys = "ctrl+space" } },
+  { key = 5, color = "#5464D2", icon = "tabler:arrows-move", icon_color = "#FFFFFF", label = "Move", action = { keys = "w" } },
+  { key = 6, color = "#615CCD", icon = "tabler:rotate-3d", icon_color = "#FFFFFF", label = "Rotate", action = { keys = "e" } },
+  { key = 7, color = "#6C54C6", icon = "tabler:resize", icon_color = "#FFFFFF", label = "Scale", action = { keys = "r" } },
+  { key = 8, color = "#754DBE", icon = "tabler:focus-2", icon_color = "#FFFFFF", label = "Focus", action = { keys = "f" } },
+  { key = 9, color = "#7C45B4", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "View"
+keys = [
+  { key = 0, color = "#406DD7", icon = "tabler-filled:bulb", icon_color = "#FFFFFF", label = "Lit", action = { keys = "alt+4" } },
+  { key = 1, color = "#5165D3", icon = "tabler:bulb-off", icon_color = "#FFFFFF", label = "Unlit", action = { keys = "alt+3" } },
+  { key = 2, color = "#5F5DCE", icon = "tabler:grid-3x3", icon_color = "#FFFFFF", label = "Wireframe", action = { keys = "alt+2" } },
+  { key = 3, color = "#6A56C8", icon = "tabler-filled:eye", icon_color = "#FFFFFF", label = "Game view", action = { keys = "g" } },
+  { key = 4, color = "#734EBF", icon = "fullscreen", icon_color = "#FFFFFF", label = "Full view", action = { keys = "f11" } },
+  { key = 5, color = "#5464D2", icon = "search", icon_color = "#FFFFFF", label = "Find asset", action = { keys = "ctrl+b" } },
+  { key = 6, color = "#615CCD", icon = "tabler:arrow-bar-to-down", icon_color = "#FFFFFF", label = "To floor", action = { keys = "end" } },
+  { key = 7, color = "#6C54C6", icon = "tabler-filled:box-multiple", icon_color = "#FFFFFF", label = "Group", action = { keys = "ctrl+g" } },
+  { key = 8, color = "#754DBE", icon = "tabler:hammer", icon_color = "#FFFFFF", label = "Build", action = { keys = "ctrl+alt+f11" } },
+  { key = 9, color = "#7C45B4", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Undo"
+turn = { clockwise = { keys = "ctrl+y" }, anticlockwise = { keys = "ctrl+z" } }

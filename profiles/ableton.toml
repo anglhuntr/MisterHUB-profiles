@@ -1,0 +1,54 @@
+# Ableton Live 12. Loop, Split and Join work in the Arrangement, Quantize in a clip. Metronome,
+# Automation and Draw are single letters: with Live's computer MIDI keyboard on, they play notes.
+# Source: Ableton's Live 12 manual, "Live Keyboard Shortcuts".
+[[profiles]]
+name = "Ableton Live"
+icon = "tabler-filled:layout-kanban"
+base = "Base"
+apps = ["Ableton Live 12 Suite", "Ableton Live 12 Standard", "Ableton Live 12 Intro", "Ableton Live 12 Lite"]
+
+[profiles.keypad]
+key_color = "#1B1710"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#E8A33D"
+effect = "static"
+
+[[profiles.pages]]
+name = "Play"
+keys = [
+  { key = 0, color = "#A56400", icon = "play", icon_color = "#FFFFFF", label = "Play", action = { keys = "space" } },
+  { key = 1, color = "#A75C00", icon = "record", icon_color = "#FFFFFF", label = "Record", action = { keys = "f9" } },
+  { key = 2, color = "#A95500", icon = "tabler:repeat", icon_color = "#FFFFFF", label = "Loop", action = { keys = "ctrl+l" } },
+  { key = 3, color = "#AA4E01", icon = "tabler:metronome", icon_color = "#FFFFFF", label = "Metronome", action = { keys = "o" } },
+  { key = 4, color = "#A9481A", icon = "tabler-filled:layout-grid", icon_color = "#FFFFFF", label = "Session", action = { keys = "tab" } },
+  { key = 5, color = "#A85B00", icon = "tabler-filled:copy", icon_color = "#FFFFFF", label = "Duplicate", action = { keys = "ctrl+d" } },
+  { key = 6, color = "#A95400", icon = "cut", icon_color = "#FFFFFF", label = "Split", action = { keys = "ctrl+e" } },
+  { key = 7, color = "#AA4D07", icon = "tabler:arrows-join", icon_color = "#FFFFFF", label = "Join", action = { keys = "ctrl+j" } },
+  { key = 8, color = "#A9471E", icon = "tabler:chart-line", icon_color = "#FFFFFF", label = "Automation", action = { keys = "a" } },
+  { key = 9, color = "#A7412C", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Tracks"
+keys = [
+  { key = 0, color = "#A56400", icon = "tabler-filled:piano", icon_color = "#FFFFFF", label = "MIDI track", action = { keys = "ctrl+shift+t" } },
+  { key = 1, color = "#A75C00", icon = "tabler:wave-sine", icon_color = "#FFFFFF", label = "Audio track", action = { keys = "ctrl+t" } },
+  { key = 2, color = "#A95500", icon = "tabler:arrow-back-up", icon_color = "#FFFFFF", label = "Return", action = { keys = "ctrl+alt+t" } },
+  { key = 3, color = "#AA4E01", icon = "tabler-filled:box-multiple", icon_color = "#FFFFFF", label = "Group", action = { keys = "ctrl+g" } },
+  { key = 4, color = "#A9481A", icon = "tabler:grid-dots", icon_color = "#FFFFFF", label = "Quantize", action = { keys = "ctrl+u" } },
+  { key = 5, color = "#A85B00", icon = "tabler-filled:pencil", icon_color = "#FFFFFF", label = "Draw", action = { keys = "b" } },
+  { key = 6, color = "#A95400", icon = "tabler-filled:adjustments", icon_color = "#FFFFFF", label = "Mixer", action = { keys = "ctrl+alt+m" } },
+  { key = 7, color = "#AA4D07", icon = "save", icon_color = "#FFFFFF", label = "Save", action = { keys = "ctrl+s" } },
+  { key = 8, color = "#A9471E", icon = "tabler:file-export", icon_color = "#FFFFFF", label = "Export", action = { keys = "ctrl+shift+r" } },
+  { key = 9, color = "#A7412C", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Zoom"
+turn = { clockwise = { keys = "plus" }, anticlockwise = { keys = "-" } }
+
+[profiles.knobs.right]
+label = "Undo"
+turn = { clockwise = { keys = "ctrl+y" }, anticlockwise = { keys = "ctrl+z" } }

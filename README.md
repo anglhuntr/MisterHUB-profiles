@@ -1,7 +1,7 @@
 # MisterHUB profiles
 
 Profiles for [MisterHUB](https://github.com/anglhuntr/MisterHUB), the open-source software for
-the Cooler Master MasterHUB: 35 for apps and 53 for games. Browse and add them from MisterHUB's
+the Cooler Master MasterHUB: 51 for apps and 60 for games. Browse and add them from MisterHUB's
 Settings: **Add → Apps from the gallery…** or **Add → Games from the gallery…**.
 
 Their icons are built into MisterHUB from 0.5.0 on. A profile you add takes the key style (soft

@@ -1,6 +1,7 @@
-# Chrome, Brave, Opera and Vivaldi: the keys their shortcut pages share.
+# Chrome, Brave, Opera, Vivaldi and Helium: the keys their shortcut pages share.
 # Sources: support.google.com/chrome/answer/157179 and help.opera.com/en/latest/shortcuts/.
 # Brave and Vivaldi use Chrome's defaults (not checked against their own pages).
+# Helium runs as "chrome", so it needs no entry of its own.
 [[profiles]]
 name = "Browsers"
 icon = "tabler-filled:world"

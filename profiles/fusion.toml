@@ -1,0 +1,50 @@
+# Autodesk Fusion's Design workspace: modeling on page 1, sketching on page 2. The keys do nothing
+# while you type in a box, and other workspaces use the same letters for other things.
+# Source: Autodesk's Fusion help, "Keyboard shortcuts".
+[[profiles]]
+name = "Fusion"
+icon = "tabler:cube"
+base = "Base"
+apps = ["fusion360"]
+
+[profiles.keypad]
+key_color = "#1C140F"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#F0702A"
+effect = "static"
+
+[[profiles.pages]]
+name = "Model"
+keys = [
+  { key = 0, color = "#C14900", icon = "tabler:arrow-bar-up", icon_color = "#FFFFFF", label = "Extrude", action = { keys = "e" } },
+  { key = 1, color = "#C04215", icon = "tabler:arrows-vertical", icon_color = "#FFFFFF", label = "Press pull", action = { keys = "q" } },
+  { key = 2, color = "#BE3B2C", icon = "tabler:border-corner-rounded", icon_color = "#FFFFFF", label = "Fillet", action = { keys = "f" } },
+  { key = 3, color = "#BB353C", icon = "tabler:circle-dashed", icon_color = "#FFFFFF", label = "Hole", action = { keys = "h" } },
+  { key = 4, color = "#B63049", icon = "tabler:arrows-move", icon_color = "#FFFFFF", label = "Move", action = { keys = "m" } },
+  { key = 5, color = "#BF401A", icon = "tabler-filled:link", icon_color = "#FFFFFF", label = "Joint", action = { keys = "j" } },
+  { key = 6, color = "#BD392F", icon = "tabler:ruler-measure", icon_color = "#FFFFFF", label = "Measure", action = { keys = "i" } },
+  { key = 7, color = "#BA343E", icon = "tabler-filled:eye", icon_color = "#FFFFFF", label = "Hide", action = { keys = "v" } },
+  { key = 8, color = "#B52F4C", icon = "search", icon_color = "#FFFFFF", label = "Tools", action = { keys = "s" } },
+  { key = 9, color = "#B02C58", icon = "tabler-filled:pencil", icon_color = "#FFFFFF", label = "Sketch", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Sketch"
+keys = [
+  { key = 0, color = "#C14900", icon = "tabler:line", icon_color = "#FFFFFF", label = "Line", action = { keys = "l" } },
+  { key = 1, color = "#C04215", icon = "tabler:rectangle", icon_color = "#FFFFFF", label = "Rectangle", action = { keys = "r" } },
+  { key = 2, color = "#BE3B2C", icon = "tabler:circle", icon_color = "#FFFFFF", label = "Circle", action = { keys = "c" } },
+  { key = 3, color = "#BB353C", icon = "tabler-filled:ruler-2", icon_color = "#FFFFFF", label = "Dimension", action = { keys = "d" } },
+  { key = 4, color = "#B63049", icon = "cut", icon_color = "#FFFFFF", label = "Trim", action = { keys = "t" } },
+  { key = 5, color = "#BF401A", icon = "tabler:box-margin", icon_color = "#FFFFFF", label = "Offset", action = { keys = "o" } },
+  { key = 6, color = "#BD392F", icon = "tabler:stack-push", icon_color = "#FFFFFF", label = "Project", action = { keys = "p" } },
+  { key = 7, color = "#BA343E", icon = "tabler:line-dashed", icon_color = "#FFFFFF", label = "Construct", action = { keys = "x" } },
+  { key = 8, color = "#B52F4C", icon = "save", icon_color = "#FFFFFF", label = "Save", action = { keys = "ctrl+s" } },
+  { key = 9, color = "#B02C58", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Undo"
+turn = { clockwise = { keys = "ctrl+y" }, anticlockwise = { keys = "ctrl+z" } }

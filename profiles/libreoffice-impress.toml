@@ -1,0 +1,35 @@
+# LibreOffice Impress. Black, White and End show are for while you present.
+# LibreOffice uses other letters for some of these in other languages (bold is Ctrl+N in Spanish).
+# Source: LibreOffice 26.8's own Accelerators.xcu, for English.
+[[profiles]]
+name = "Impress"
+icon = "tabler-filled:presentation"
+base = "Base"
+apps = ["soffice.bin: LibreOffice Impress"]
+
+[profiles.keypad]
+key_color = "#1D130F"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#D9603B"
+effect = "static"
+
+[[profiles.pages]]
+name = "Present"
+keys = [
+  { key = 0, color = "#BF4922", icon = "play", icon_color = "#FFFFFF", label = "From start", action = { keys = "f5" } },
+  { key = 1, color = "#BD4234", icon = "tabler-filled:player-skip-forward", icon_color = "#FFFFFF", label = "From here", action = { keys = "shift+f5" } },
+  { key = 2, color = "#BA3D42", icon = "tabler-filled:square", icon_color = "#FFFFFF", label = "Black", action = { keys = "b" } },
+  { key = 3, color = "#B6394E", icon = "tabler:square", icon_color = "#FFFFFF", label = "White", action = { keys = "w" } },
+  { key = 4, color = "#B13559", icon = "stop", icon_color = "#FFFFFF", label = "End show", action = { keys = "esc" } },
+  { key = 5, color = "#BD4137", icon = "tabler-filled:square-plus", icon_color = "#FFFFFF", label = "New slide", action = { keys = "ctrl+m" } },
+  { key = 6, color = "#BA3C44", icon = "tabler-filled:box-multiple", icon_color = "#FFFFFF", label = "Group", action = { keys = "ctrl+shift+g" } },
+  { key = 7, color = "#B53850", icon = "tabler:triangle-square-circle", icon_color = "#FFFFFF", label = "Shapes", action = { keys = "alt+5" } },
+  { key = 8, color = "#B0355C", icon = "tabler:slideshow", icon_color = "#FFFFFF", label = "Transition", action = { keys = "alt+6" } },
+  { key = 9, color = "#A93266", icon = "tabler-filled:sparkles", icon_color = "#FFFFFF", label = "Animation", action = { keys = "alt+7" } },
+]
+
+[profiles.dial]
+label = "Slides"
+turn = { clockwise = { keys = "pagedown" }, anticlockwise = { keys = "pageup" } }

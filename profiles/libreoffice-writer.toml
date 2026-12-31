@@ -1,0 +1,54 @@
+# LibreOffice Writer.
+# LibreOffice uses other letters for some of these in other languages (bold is Ctrl+N in Spanish).
+# Source: LibreOffice 26.8's own Accelerators.xcu, for English.
+[[profiles]]
+name = "Writer"
+icon = "tabler-filled:file-text"
+base = "Base"
+apps = ["soffice.bin: LibreOffice Writer"]
+
+[profiles.keypad]
+key_color = "#0E1722"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#3E8EDE"
+effect = "static"
+
+[[profiles.pages]]
+name = "Write"
+keys = [
+  { key = 0, color = "#2477C5", icon = "tabler:bold", icon_color = "#FFFFFF", label = "Bold", action = { keys = "ctrl+b" } },
+  { key = 1, color = "#3970C4", icon = "tabler:italic", icon_color = "#FFFFFF", label = "Italic", action = { keys = "ctrl+i" } },
+  { key = 2, color = "#4869C2", icon = "tabler:underline", icon_color = "#FFFFFF", label = "Underline", action = { keys = "ctrl+u" } },
+  { key = 3, color = "#5462BE", icon = "tabler:h-1", icon_color = "#FFFFFF", label = "Heading 1", action = { keys = "ctrl+1" } },
+  { key = 4, color = "#5E5BB9", icon = "tabler:h-2", icon_color = "#FFFFFF", label = "Heading 2", action = { keys = "ctrl+2" } },
+  { key = 5, color = "#3C6FC4", icon = "tabler-filled:list", icon_color = "#FFFFFF", label = "Bullets", action = { keys = "shift+f12" } },
+  { key = 6, color = "#4B68C1", icon = "tabler:table-plus", icon_color = "#FFFFFF", label = "Table", action = { keys = "ctrl+f12" } },
+  { key = 7, color = "#5661BD", icon = "tabler:message-plus", icon_color = "#FFFFFF", label = "Comment", action = { keys = "ctrl+alt+c" } },
+  { key = 8, color = "#605AB8", icon = "tabler-filled:link", icon_color = "#FFFFFF", label = "Link", action = { keys = "ctrl+k" } },
+  { key = 9, color = "#6853B1", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Document"
+keys = [
+  { key = 0, color = "#2477C5", icon = "save", icon_color = "#FFFFFF", label = "Save", action = { keys = "ctrl+s" } },
+  { key = 1, color = "#3970C4", icon = "print", icon_color = "#FFFFFF", label = "Print", action = { keys = "ctrl+p" } },
+  { key = 2, color = "#4869C2", icon = "tabler-filled:replace", icon_color = "#FFFFFF", label = "Replace", action = { keys = "ctrl+h" } },
+  { key = 3, color = "#5462BE", icon = "tabler-filled:compass", icon_color = "#FFFFFF", label = "Navigator", action = { keys = "f5" } },
+  { key = 4, color = "#5E5BB9", icon = "tabler:brush", icon_color = "#FFFFFF", label = "Styles", action = { keys = "f11" } },
+  { key = 5, color = "#3C6FC4", icon = "tabler:pilcrow", icon_color = "#FFFFFF", label = "Body text", action = { keys = "ctrl+0" } },
+  { key = 6, color = "#4B68C1", icon = "tabler:list-numbers", icon_color = "#FFFFFF", label = "Numbers", action = { keys = "f12" } },
+  { key = 7, color = "#5661BD", icon = "tabler:page-break", icon_color = "#FFFFFF", label = "Page break", action = { keys = "ctrl+enter" } },
+  { key = 8, color = "#605AB8", icon = "tabler-filled:clipboard-text", icon_color = "#FFFFFF", label = "Plain paste", action = { keys = "ctrl+alt+shift+v" } },
+  { key = 9, color = "#6853B1", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Undo"
+turn = { clockwise = { keys = "ctrl+y" }, anticlockwise = { keys = "ctrl+z" } }
+
+[profiles.knobs.right]
+label = "Font size"
+turn = { clockwise = { keys = "ctrl+]" }, anticlockwise = { keys = "ctrl+[" } }

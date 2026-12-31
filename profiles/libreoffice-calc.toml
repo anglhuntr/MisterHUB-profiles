@@ -1,0 +1,35 @@
+# LibreOffice Calc.
+# LibreOffice uses other letters for some of these in other languages (bold is Ctrl+N in Spanish).
+# Source: LibreOffice 26.8's own Accelerators.xcu, for English.
+[[profiles]]
+name = "Calc"
+icon = "tabler-filled:table"
+base = "Base"
+apps = ["soffice.bin: LibreOffice Calc"]
+
+[profiles.keypad]
+key_color = "#0D1A13"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#2EA860"
+effect = "static"
+
+[[profiles.pages]]
+name = "Cells"
+keys = [
+  { key = 0, color = "#008C46", icon = "tabler:math-function", icon_color = "#FFFFFF", label = "Function", action = { keys = "ctrl+f2" } },
+  { key = 1, color = "#008B52", icon = "tabler:arrow-bar-to-down", icon_color = "#FFFFFF", label = "Fill down", action = { keys = "ctrl+d" } },
+  { key = 2, color = "#00895E", icon = "tabler-filled:filter", icon_color = "#FFFFFF", label = "Filter", action = { keys = "ctrl+shift+l" } },
+  { key = 3, color = "#008668", icon = "tabler-filled:calendar", icon_color = "#FFFFFF", label = "Today", action = { keys = "ctrl+;" } },
+  { key = 4, color = "#008372", icon = "tabler-filled:clock", icon_color = "#FFFFFF", label = "Now", action = { keys = "ctrl+shift+;" } },
+  { key = 5, color = "#008B55", icon = "tabler-filled:adjustments", icon_color = "#FFFFFF", label = "Format", action = { keys = "ctrl+1" } },
+  { key = 6, color = "#008960", icon = "tabler:currency-dollar", icon_color = "#FFFFFF", label = "Currency", action = { keys = "ctrl+shift+4" } },
+  { key = 7, color = "#00866A", icon = "tabler:percentage", icon_color = "#FFFFFF", label = "Percent", action = { keys = "ctrl+shift+5" } },
+  { key = 8, color = "#008374", icon = "tabler:message-plus", icon_color = "#FFFFFF", label = "Comment", action = { keys = "ctrl+alt+c" } },
+  { key = 9, color = "#007F7D", icon = "refresh", icon_color = "#FFFFFF", label = "Calculate", action = { keys = "f9" } },
+]
+
+[profiles.dial]
+label = "Sheets"
+turn = { clockwise = { keys = "ctrl+pagedown" }, anticlockwise = { keys = "ctrl+pageup" } }
