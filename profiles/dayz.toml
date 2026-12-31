@@ -1,0 +1,39 @@
+# DayZ. Map needs one in your inventory, and Light a headtorch or something else that shines. The dial
+# sets the sights' range.
+# Gestures stays down for as long as you hold the key: that needs MisterHUB 0.4.0 or later.
+# DayZ uses BattlEye. No rule against keys sent from other programs was found either way.
+# The game's own keys are game hotkeys: each pressed by its place on the keyboard and held a moment.
+# Save clip, Shot and Record are Windows' own (Game Bar) and work in any game.
+# Sources: dayz2.net, keymap.io, Shacknews and BisectHosting; at least two agree on each key.
+[[profiles]]
+name = "DayZ"
+icon = "tabler-filled:campfire"
+base = "Base"
+apps = ["DayZ_x64"]
+
+[profiles.keypad]
+key_color = "#160E0D"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#8C2F2B"
+effect = "static"
+
+[[profiles.pages]]
+name = "DayZ"
+keys = [
+  { key = 0, color = "#B3524B", icon = "tabler:backpack", icon_color = "#FFFFFF", label = "Inventory", action = { game_keys = "tab" } },
+  { key = 1, color = "#B04E54", icon = "tabler-filled:map", icon_color = "#FFFFFF", label = "Map", action = { game_keys = "m" } },
+  { key = 2, color = "#AB4B5D", icon = "tabler-filled:bulb", icon_color = "#FFFFFF", label = "Light", action = { game_keys = "l" } },
+  { key = 3, color = "#A64865", icon = "tabler-filled:eye", icon_color = "#FFFFFF", label = "View", action = { game_keys = "v" } },
+  { key = 4, color = "#A0466C", icon = "tabler-filled:adjustments", icon_color = "#FFFFFF", label = "Fire mode", action = { game_keys = "x" } },
+  { key = 5, color = "#AF4E56", icon = "tabler-filled:mood-smile", icon_color = "#FFFFFF", label = "Gestures", action = { hold_keys = "." } },
+  { key = 6, color = "#AA4A5E", icon = "tabler:hand-stop", icon_color = "#FFFFFF", label = "Hello", action = { game_keys = "f1" } },
+  { key = 7, color = "#A54766", icon = "flag", icon_color = "#FFFFFF", label = "Surrender", action = { game_keys = "f5" } },
+  { key = 8, color = "#9F456E", icon = "tabler:history", icon_color = "#FFFFFF", label = "Save clip", action = { keys = "win+alt+g" } },
+  { key = 9, color = "#984475", icon = "tabler-filled:camera", icon_color = "#FFFFFF", label = "Shot", action = { keys = "win+alt+prtsc" } },
+]
+
+[profiles.dial]
+label = "Range"
+turn = { clockwise = { game_keys = "pageup" }, anticlockwise = { game_keys = "pagedown" } }

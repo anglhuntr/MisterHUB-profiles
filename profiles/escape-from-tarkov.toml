@@ -1,0 +1,35 @@
+# Escape from Tarkov. Raid time shows the time left; the exits come up on a double press, which this
+# doesn't send. Battlestate Games said in 2018 that it doesn't support macros of any kind. These are
+# single presses, but it hasn't said that keys from other programs are fine: use them at your own risk.
+# Inspect stays down for as long as you hold the key: that needs MisterHUB 0.4.0 or later.
+# The game's own keys are game hotkeys: each pressed by its place on the keyboard and held a moment.
+# Save clip, Shot and Record are Windows' own (Game Bar) and work in any game.
+# Sources: Prima Games, keyboardista, keymap.io and Magic Game World; at least two agree on each key.
+[[profiles]]
+name = "Tarkov"
+icon = "tabler-filled:lock"
+base = "Base"
+apps = ["EscapeFromTarkov"]
+
+[profiles.keypad]
+key_color = "#14130F"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#A89F82"
+effect = "static"
+
+[[profiles.pages]]
+name = "Raid"
+keys = [
+  { key = 0, color = "#87732F", icon = "tabler:backpack", icon_color = "#FFFFFF", label = "Inventory", action = { game_keys = "tab" } },
+  { key = 1, color = "#8A6D2C", icon = "tabler:stack-front", icon_color = "#FFFFFF", label = "Ammo", action = { game_keys = "alt+t" } },
+  { key = 2, color = "#8C682B", icon = "tabler-filled:zoom-check", icon_color = "#FFFFFF", label = "Chamber", action = { game_keys = "shift+t" } },
+  { key = 3, color = "#8D622C", icon = "search", icon_color = "#FFFFFF", label = "Inspect", action = { hold_keys = "l" } },
+  { key = 4, color = "#8E5D2E", icon = "clock", icon_color = "#FFFFFF", label = "Raid time", action = { game_keys = "o" } },
+  { key = 5, color = "#8A6C2C", icon = "tabler-filled:bulb", icon_color = "#FFFFFF", label = "Light", action = { game_keys = "t" } },
+  { key = 6, color = "#8C672B", icon = "tabler:refresh", icon_color = "#FFFFFF", label = "Light mode", action = { game_keys = "ctrl+t" } },
+  { key = 7, color = "#8E612C", icon = "tabler-filled:eye", icon_color = "#FFFFFF", label = "Night vis", action = { game_keys = "n" } },
+  { key = 8, color = "#8E5C2E", icon = "tabler:history", icon_color = "#FFFFFF", label = "Save clip", action = { keys = "win+alt+g" } },
+  { key = 9, color = "#8E5732", icon = "tabler-filled:camera", icon_color = "#FFFFFF", label = "Shot", action = { keys = "win+alt+prtsc" } },
+]

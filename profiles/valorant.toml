@@ -1,0 +1,37 @@
+# VALORANT, with no keys sent to the game.
+# Riot's terms bar automation programs that interact with its games in any way.
+# Save clip, Shot and Record are Windows' own (Game Bar) and work in any game.
+# Mute mic mutes the microphone in Windows, and the left knob is the game's volume in Windows.
+# Source: Microsoft's Xbox Game Bar keyboard shortcuts.
+[[profiles]]
+name = "VALORANT"
+icon = "tabler:crosshair"
+base = "Base"
+apps = ["VALORANT-Win64-Shipping"]
+
+[profiles.keypad]
+key_color = "#0F1923"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#E5404F"
+effect = "static"
+
+[[profiles.pages]]
+name = "VALORANT"
+keys = [
+  { key = 0, color = "#C43E48", icon = "tabler:history", icon_color = "#FFFFFF", label = "Save clip", action = { keys = "win+alt+g" } },
+  { key = 1, color = "#C03A55", icon = "tabler-filled:camera", icon_color = "#FFFFFF", label = "Shot", action = { keys = "win+alt+prtsc" } },
+  { key = 2, color = "#BA3661", icon = "record", icon_color = "#FFFFFF", label = "Record", action = { keys = "win+alt+r" } },
+  { key = 3, color = "#B4346C", icon = "mic", icon_color = "#FFFFFF", label = "Mute mic", action = { mic = "mute" } },
+  { key = 4, color = "#AC3377", show = "timer", action = { timer = 40 }, hold = { timer = "stop" } },
+  { key = 5, color = "#BF3957", show = "cpu" },
+  { key = 6, color = "#B93663", show = "gpu" },
+  { key = 7, color = "#B2346F", show = "cpu_temp" },
+  { key = 8, color = "#AB3379", show = "gpu_temp" },
+  { key = 9, color = "#A23383", icon = "game", icon_color = "#FFFFFF", label = "Game Bar", action = { keys = "win+g" } },
+]
+
+[profiles.knobs.left]
+label = "Game"
+turn = { app_volume = 2 }

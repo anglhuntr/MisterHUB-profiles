@@ -1,0 +1,45 @@
+# Types emoji where the cursor is. How they look is up to the app you type in. More opens the other
+# page, and All emoji opens Windows' own panel with the rest.
+# Source: the Unicode emoji themselves; Win+. is Windows' own shortcut.
+[[profiles]]
+name = "Emoji"
+icon = "tabler-filled:mood-smile"
+base = "Base"
+
+[profiles.keypad]
+key_color = "#1B160C"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#F2B63C"
+effect = "static"
+
+[[profiles.pages]]
+name = "Emoji"
+keys = [
+  { key = 0, color = "#B07A10", icon = "tabler-filled:thumb-up", icon_color = "#FFFFFF", label = "Thumbs up", action = { text = "👍" } },
+  { key = 1, color = "#B37229", icon = "tabler-filled:mood-xd", icon_color = "#FFFFFF", label = "Laugh", action = { text = "😂" } },
+  { key = 2, color = "#B76937", icon = "tabler-filled:heart", icon_color = "#FFFFFF", label = "Heart", action = { text = "❤️" } },
+  { key = 3, color = "#B96043", icon = "tabler-filled:mood-smile-beam", icon_color = "#FFFFFF", label = "Smile", action = { text = "😊" } },
+  { key = 4, color = "#BC564C", icon = "tabler:pray", icon_color = "#FFFFFF", label = "Thanks", action = { text = "🙏" } },
+  { key = 5, color = "#B4702C", icon = "tabler-filled:flame", icon_color = "#FFFFFF", label = "Fire", action = { text = "🔥" } },
+  { key = 6, color = "#B7673A", icon = "tabler-filled:confetti", icon_color = "#FFFFFF", label = "Party", action = { text = "🎉" } },
+  { key = 7, color = "#BA5E45", icon = "tabler-filled:mood-wink", icon_color = "#FFFFFF", label = "Wink", action = { text = "😉" } },
+  { key = 8, color = "#BC534E", icon = "tabler:mood-cry", icon_color = "#FFFFFF", label = "Cry", action = { text = "😭" } },
+  { key = 9, color = "#BF4856", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "More"
+keys = [
+  { key = 0, color = "#B07A10", icon = "tabler:mood-heart", icon_color = "#FFFFFF", label = "In love", action = { text = "😍" } },
+  { key = 1, color = "#B37229", icon = "tabler:mood-puzzled", icon_color = "#FFFFFF", label = "Thinking", action = { text = "🤔" } },
+  { key = 2, color = "#B76937", icon = "tabler-filled:mood-surprised", icon_color = "#FFFFFF", label = "Wow", action = { text = "😮" } },
+  { key = 3, color = "#B96043", icon = "tabler-filled:mood-tongue", icon_color = "#FFFFFF", label = "Tongue", action = { text = "😜" } },
+  { key = 4, color = "#BC564C", icon = "tabler-filled:skull", icon_color = "#FFFFFF", label = "Skull", action = { text = "💀" } },
+  { key = 5, color = "#B4702C", icon = "tabler:rocket", icon_color = "#FFFFFF", label = "Rocket", action = { text = "🚀" } },
+  { key = 6, color = "#B7673A", icon = "tabler-filled:eye", icon_color = "#FFFFFF", label = "Eyes", action = { text = "👀" } },
+  { key = 7, color = "#BA5E45", icon = "tabler-filled:check", icon_color = "#FFFFFF", label = "Check", action = { text = "✅" } },
+  { key = 8, color = "#BC534E", icon = "search", icon_color = "#FFFFFF", label = "All emoji", action = { keys = "win+." } },
+  { key = 9, color = "#BF4856", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]

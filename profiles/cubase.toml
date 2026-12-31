@@ -1,0 +1,61 @@
+# Cubase 16 and 15, with the default key commands. Arm, Mute and Solo act on the selected track.
+# Record isn't here: its default is * on the number pad, which MisterHUB can't press. Give Record a
+# second key command in Cubase's settings and put that on a key here. While Cubase's On-Screen
+# Keyboard shows, most of these keys play notes instead.
+# Source: Steinberg's Cubase Pro 16 help, "Default Key Commands".
+[[profiles]]
+name = "Cubase"
+icon = "music"
+base = "Base"
+apps = ["Cubase16", "Cubase 16", "Cubase15"]
+
+[profiles.keypad]
+key_color = "#11141F"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#6E86E8"
+effect = "static"
+
+[[profiles.pages]]
+name = "Play"
+keys = [
+  { key = 0, color = "#566BCB", icon = "play", icon_color = "#FFFFFF", label = "Play", action = { keys = "space" } },
+  { key = 1, color = "#6164C6", icon = "tabler:metronome", icon_color = "#FFFFFF", label = "Click", action = { keys = "c" } },
+  { key = 2, color = "#6B5DC0", icon = "tabler:repeat", icon_color = "#FFFFFF", label = "Loop", action = { keys = "alt+p" } },
+  { key = 3, color = "#7357B8", icon = "record", icon_color = "#FFFFFF", label = "Arm", action = { keys = "r" } },
+  { key = 4, color = "#7A50B0", icon = "mute", icon_color = "#FFFFFF", label = "Mute", action = { keys = "m" } },
+  { key = 5, color = "#6363C5", icon = "headphones", icon_color = "#FFFFFF", label = "Solo", action = { keys = "s" } },
+  { key = 6, color = "#6D5CBF", icon = "tabler-filled:magnet", icon_color = "#FFFFFF", label = "Snap", action = { keys = "j" } },
+  { key = 7, color = "#7555B7", icon = "tabler-filled:adjustments", icon_color = "#FFFFFF", label = "Mixer", action = { keys = "f3" } },
+  { key = 8, color = "#7B4FAE", icon = "tabler-filled:square-plus", icon_color = "#FFFFFF", label = "Add track", action = { keys = "t" } },
+  { key = 9, color = "#8148A4", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Edit"
+keys = [
+  { key = 0, color = "#566BCB", icon = "tabler-filled:pointer", icon_color = "#FFFFFF", label = "Select", action = { keys = "1" } },
+  { key = 1, color = "#6164C6", icon = "cut", icon_color = "#FFFFFF", label = "Split", action = { keys = "3" } },
+  { key = 2, color = "#6B5DC0", icon = "tabler:arrows-join", icon_color = "#FFFFFF", label = "Glue", action = { keys = "4" } },
+  { key = 3, color = "#7357B8", icon = "tabler-filled:pencil", icon_color = "#FFFFFF", label = "Draw", action = { keys = "8" } },
+  { key = 4, color = "#7A50B0", icon = "tabler:grid-dots", icon_color = "#FFFFFF", label = "Quantize", action = { keys = "q" } },
+  { key = 5, color = "#6363C5", icon = "tabler-filled:copy", icon_color = "#FFFFFF", label = "Duplicate", action = { keys = "ctrl+d" } },
+  { key = 6, color = "#6D5CBF", icon = "tabler:separator-vertical", icon_color = "#FFFFFF", label = "Cut here", action = { keys = "alt+x" } },
+  { key = 7, color = "#7555B7", icon = "tabler-filled:piano", icon_color = "#FFFFFF", label = "Synths", action = { keys = "f11" } },
+  { key = 8, color = "#7B4FAE", icon = "save", icon_color = "#FFFFFF", label = "New save", action = { keys = "ctrl+alt+s" } },
+  { key = 9, color = "#8148A4", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Zoom"
+turn = { clockwise = { keys = "h" }, anticlockwise = { keys = "g" } }
+press = { keys = "shift+f" }
+
+[profiles.knobs.middle]
+label = "Events"
+turn = { clockwise = { keys = "n" }, anticlockwise = { keys = "b" } }
+
+[profiles.knobs.right]
+label = "Undo"
+turn = { clockwise = { keys = "ctrl+shift+z" }, anticlockwise = { keys = "ctrl+z" } }

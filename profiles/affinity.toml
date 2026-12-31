@@ -1,0 +1,60 @@
+# Affinity by Canva, the single app (version 3). Affinity Designer, Photo and Publisher 2 use other
+# keys for some of these and have no studios, so this doesn't turn on in them.
+# The tools are single letters: while you type text, they type. Export opens the export window.
+# Source: Affinity's own help, the "Keyboard shortcuts" pages.
+[[profiles]]
+name = "Affinity"
+icon = "tabler:triangle-square-circle"
+base = "Base"
+apps = ["affinity"]
+
+[profiles.keypad]
+key_color = "#151B0C"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#9CCB3B"
+effect = "static"
+
+[[profiles.pages]]
+name = "Studios"
+keys = [
+  { key = 0, color = "#5B8400", icon = "tabler:vector-bezier", icon_color = "#FFFFFF", label = "Vector", action = { keys = "f2" } },
+  { key = 1, color = "#448500", icon = "tabler-filled:photo", icon_color = "#FFFFFF", label = "Pixel", action = { keys = "f3" } },
+  { key = 2, color = "#238512", icon = "tabler-filled:layout", icon_color = "#FFFFFF", label = "Layout", action = { keys = "f4" } },
+  { key = 3, color = "#00852C", icon = "tabler-filled:pointer", icon_color = "#FFFFFF", label = "Move", action = { keys = "v" } },
+  { key = 4, color = "#00843D", icon = "tabler-filled:ballpen", icon_color = "#FFFFFF", label = "Pen", action = { keys = "p" } },
+  { key = 5, color = "#3F8500", icon = "tabler:triangle-square-circle", icon_color = "#FFFFFF", label = "Shapes", action = { keys = "u" } },
+  { key = 6, color = "#188519", icon = "tabler:typography", icon_color = "#FFFFFF", label = "Text", action = { keys = "t" } },
+  { key = 7, color = "#008530", icon = "tabler:color-filter", icon_color = "#FFFFFF", label = "Fill", action = { keys = "g" } },
+  { key = 8, color = "#008440", icon = "tabler:color-picker", icon_color = "#FFFFFF", label = "Picker", action = { keys = "i" } },
+  { key = 9, color = "#00824E", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Arrange"
+keys = [
+  { key = 0, color = "#5B8400", icon = "tabler-filled:box-multiple", icon_color = "#FFFFFF", label = "Group", action = { keys = "ctrl+g" } },
+  { key = 1, color = "#448500", icon = "tabler-filled:copy", icon_color = "#FFFFFF", label = "Duplicate", action = { keys = "ctrl+j" } },
+  { key = 2, color = "#238512", icon = "tabler:stack-front", icon_color = "#FFFFFF", label = "To front", action = { keys = "ctrl+shift+]" } },
+  { key = 3, color = "#00852C", icon = "tabler:stack-back", icon_color = "#FFFFFF", label = "To back", action = { keys = "ctrl+shift+[" } },
+  { key = 4, color = "#00843D", icon = "tabler:brush", icon_color = "#FFFFFF", label = "Paste style", action = { keys = "ctrl+shift+v" } },
+  { key = 5, color = "#3F8500", icon = "tabler-filled:magnet", icon_color = "#FFFFFF", label = "Snapping", action = { keys = ";" } },
+  { key = 6, color = "#188519", icon = "tabler-filled:square-plus", icon_color = "#FFFFFF", label = "New layer", action = { keys = "ctrl+shift+n" } },
+  { key = 7, color = "#008530", icon = "tabler:photo-plus", icon_color = "#FFFFFF", label = "Place", action = { keys = "ctrl+shift+m" } },
+  { key = 8, color = "#008440", icon = "tabler:file-export", icon_color = "#FFFFFF", label = "Export", action = { keys = "ctrl+alt+shift+w" } },
+  { key = 9, color = "#00824E", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Zoom"
+turn = { clockwise = { keys = "ctrl+=" }, anticlockwise = { keys = "ctrl+-" } }
+press = { keys = "ctrl+0" }
+
+[profiles.knobs.middle]
+label = "Brush size"
+turn = { clockwise = { keys = "]" }, anticlockwise = { keys = "[" } }
+
+[profiles.knobs.right]
+label = "Undo"
+turn = { clockwise = { keys = "ctrl+shift+z" }, anticlockwise = { keys = "ctrl+z" } }

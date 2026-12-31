@@ -1,0 +1,54 @@
+# Google Sheets in a browser. Insert and Remove work on whole rows or columns: press Row first.
+# Today puts in the date; in Portugal, Italy, Germany and Spain, Sheets has other keys for it.
+# Source: Google Docs Editors Help, "Keyboard shortcuts for Google Sheets" (December 2026).
+[[profiles]]
+name = "Google Sheets"
+icon = "tabler-filled:table"
+base = "Base"
+apps = ["chrome: Google Sheets", "msedge: Google Sheets", "firefox: Google Sheets", "brave: Google Sheets", "opera: Google Sheets", "vivaldi: Google Sheets"]
+
+[profiles.keypad]
+key_color = "#0D1810"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#34A853"
+effect = "static"
+
+[[profiles.pages]]
+name = "Cells"
+keys = [
+  { key = 0, color = "#008D39", icon = "tabler-filled:table-row", icon_color = "#FFFFFF", label = "Row", action = { keys = "shift+space" } },
+  { key = 1, color = "#008C47", icon = "tabler:row-insert-top", icon_color = "#FFFFFF", label = "Insert", action = { keys = "ctrl+alt+=" } },
+  { key = 2, color = "#C62828", icon = "tabler:row-remove", icon_color = "#FFFFFF", label = "Remove", action = { keys = "ctrl+alt+-" } },
+  { key = 3, color = "#008860", icon = "tabler-filled:clipboard-text", icon_color = "#FFFFFF", label = "Values", action = { keys = "ctrl+shift+v" } },
+  { key = 4, color = "#00856B", icon = "tabler:arrow-bar-down", icon_color = "#FFFFFF", label = "Fill down", action = { keys = "ctrl+d" } },
+  { key = 5, color = "#008B4A", icon = "tabler:currency-dollar", icon_color = "#FFFFFF", label = "Currency", action = { keys = "ctrl+shift+4" } },
+  { key = 6, color = "#008A57", icon = "tabler:percentage", icon_color = "#FFFFFF", label = "Percent", action = { keys = "ctrl+shift+5" } },
+  { key = 7, color = "#008762", icon = "tabler:border-outer", icon_color = "#FFFFFF", label = "Border", action = { keys = "alt+shift+7" } },
+  { key = 8, color = "#00846D", icon = "tabler-filled:replace", icon_color = "#FFFFFF", label = "Replace", action = { keys = "ctrl+h" } },
+  { key = 9, color = "#008178", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Sheet"
+keys = [
+  { key = 0, color = "#008D39", icon = "tabler:table-plus", icon_color = "#FFFFFF", label = "Table", action = { keys = "ctrl+alt+t" } },
+  { key = 1, color = "#008C47", icon = "tabler-filled:file-plus", icon_color = "#FFFFFF", label = "New sheet", action = { keys = "shift+f11" } },
+  { key = 2, color = "#008A54", icon = "calendar", icon_color = "#FFFFFF", label = "Today", action = { keys = "ctrl+;" } },
+  { key = 3, color = "#008860", icon = "tabler:message-plus", icon_color = "#FFFFFF", label = "Comment", action = { keys = "ctrl+alt+m" } },
+  { key = 4, color = "#00856B", icon = "tabler:note", icon_color = "#FFFFFF", label = "Note", action = { keys = "shift+f2" } },
+  { key = 5, color = "#008B4A", icon = "link", icon_color = "#FFFFFF", label = "Link", action = { keys = "ctrl+k" } },
+  { key = 6, color = "#008A57", icon = "tabler:clear-formatting", icon_color = "#FFFFFF", label = "Clear", action = { keys = "ctrl+\\" } },
+  { key = 7, color = "#008762", icon = "search", icon_color = "#FFFFFF", label = "Find tool", action = { keys = "alt+/" } },
+  { key = 8, color = "#00846D", icon = "tabler:history", icon_color = "#FFFFFF", label = "Versions", action = { keys = "ctrl+alt+shift+h" } },
+  { key = 9, color = "#008178", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Sheets"
+turn = { clockwise = { keys = "alt+down" }, anticlockwise = { keys = "alt+up" } }
+
+[profiles.knobs.right]
+label = "Undo"
+turn = { clockwise = { keys = "ctrl+shift+z" }, anticlockwise = { keys = "ctrl+z" } }

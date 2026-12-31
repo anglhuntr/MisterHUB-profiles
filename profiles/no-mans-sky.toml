@@ -1,0 +1,34 @@
+# No Man's Sky, on foot and in the ship. Tool mode is the multi-tool's other weapon. Galaxy map works
+# in space.
+# Visor stays down for as long as you hold the key: that needs MisterHUB 0.4.0 or later.
+# The game's own keys are game hotkeys: each pressed by its place on the keyboard and held a moment.
+# Save clip, Shot and Record are Windows' own (Game Bar) and work in any game.
+# Sources: Gamepressure's list of the default keys, with Shacknews or nomansskygame.wiki agreeing on each.
+[[profiles]]
+name = "No Man's Sky"
+icon = "tabler:planet"
+base = "Base"
+apps = ["NMS"]
+
+[profiles.keypad]
+key_color = "#160F1C"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#E8506A"
+effect = "static"
+
+[[profiles.pages]]
+name = "Explore"
+keys = [
+  { key = 0, color = "#C33D55", icon = "tabler:backpack", icon_color = "#FFFFFF", label = "Inventory", action = { game_keys = "tab" } },
+  { key = 1, color = "#C13B43", icon = "tabler-filled:layout-grid", icon_color = "#FFFFFF", label = "Quick menu", action = { game_keys = "x" } },
+  { key = 2, color = "#BE3A2E", icon = "tabler:hammer", icon_color = "#FFFFFF", label = "Build", action = { game_keys = "z" } },
+  { key = 3, color = "#B93B0F", icon = "tabler:radar-2", icon_color = "#FFFFFF", label = "Scan", action = { game_keys = "c" } },
+  { key = 4, color = "#B43C00", icon = "tabler-filled:eye", icon_color = "#FFFFFF", label = "Visor", action = { hold_keys = "f" } },
+  { key = 5, color = "#C03B3F", icon = "tabler-filled:bulb", icon_color = "#FFFFFF", label = "Torch", action = { game_keys = "t" } },
+  { key = 6, color = "#BD3A29", icon = "tabler:switch-horizontal", icon_color = "#FFFFFF", label = "Tool mode", action = { game_keys = "g" } },
+  { key = 7, color = "#B83B04", icon = "tabler:galaxy", icon_color = "#FFFFFF", label = "Galaxy", action = { game_keys = "m" } },
+  { key = 8, color = "#B33D00", icon = "tabler:history", icon_color = "#FFFFFF", label = "Save clip", action = { keys = "win+alt+g" } },
+  { key = 9, color = "#AC3F00", icon = "tabler-filled:camera", icon_color = "#FFFFFF", label = "Shot", action = { keys = "win+alt+prtsc" } },
+]

@@ -1,0 +1,59 @@
+# F1 25 and its 2026 season, with the default keyboard keys. Limiter is F, which is DRS out on track.
+# MFD is 0 on the number pad, so Num Lock has to be on. The dial and left knob work the MFD, where
+# brake bias and the differential are. The look keys and Talk last as long as you hold them.
+# The game runs EA's anti-cheat, so keep it to one key at a time: no macros.
+# Needs MisterHUB 0.4.0 or later.
+# The game's own keys are game hotkeys: each pressed by its place on the keyboard and held a moment.
+# Save clip, Shot and Record are Windows' own (Game Bar) and work in any game.
+# Source: EA's own F1 25 controls pages for the PC keyboard.
+[[profiles]]
+name = "F1 25"
+icon = "tabler-filled:flag-2"
+base = "Base"
+apps = ["F1_25"]
+
+[profiles.keypad]
+key_color = "#1C0B0D"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#E1101A"
+effect = "static"
+
+[[profiles.pages]]
+name = "Race"
+keys = [
+  { key = 0, color = "#D8141E", icon = "tabler-filled:layout-dashboard", icon_color = "#FFFFFF", label = "MFD", action = { game_keys = "num0" } },
+  { key = 1, color = "#C72A48", icon = "tabler-filled:adjustments", icon_color = "#FFFFFF", label = "Car setup", action = { game_keys = "f1" } },
+  { key = 2, color = "#B63364", icon = "tabler-filled:tool", icon_color = "#FFFFFF", label = "Pit stop", action = { game_keys = "f2" } },
+  { key = 3, color = "#A6377C", icon = "tabler:car-crash", icon_color = "#FFFFFF", label = "Damage", action = { game_keys = "f3" } },
+  { key = 4, color = "#953792", icon = "tabler-filled:engine", icon_color = "#FFFFFF", label = "Engine", action = { game_keys = "f4" } },
+  { key = 5, color = "#C42C4E", icon = "tabler-filled:temperature", icon_color = "#FFFFFF", label = "Temps", action = { game_keys = "f5" } },
+  { key = 6, color = "#B33569", icon = "tabler-filled:gauge", icon_color = "#FFFFFF", label = "Limiter", action = { game_keys = "f" } },
+  { key = 7, color = "#A23880", icon = "tabler-filled:bolt", icon_color = "#FFFFFF", label = "Overtake", action = { game_keys = "m" } },
+  { key = 8, color = "#923696", icon = "tabler-filled:camera-rotate", icon_color = "#FFFFFF", label = "Camera", action = { game_keys = "c" } },
+  { key = 9, color = "#8331AB", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "More"
+keys = [
+  { key = 0, color = "#D8141E", icon = "headphones", icon_color = "#FFFFFF", label = "Radio", action = { game_keys = "t" } },
+  { key = 1, color = "#C72A48", icon = "mic", icon_color = "#FFFFFF", label = "Talk", action = { hold_keys = "v" } },
+  { key = 2, color = "#B63364", icon = "tabler-filled:arrow-big-left", icon_color = "#FFFFFF", label = "Look left", action = { hold_keys = "delete" } },
+  { key = 3, color = "#A6377C", icon = "tabler-filled:arrow-big-down", icon_color = "#FFFFFF", label = "Look back", action = { hold_keys = "end" } },
+  { key = 4, color = "#953792", icon = "tabler-filled:arrow-big-right", icon_color = "#FFFFFF", label = "Look right", action = { hold_keys = "pagedown" } },
+  { key = 5, color = "#C42C4E", icon = "tabler:rewind-backward-10", icon_color = "#FFFFFF", label = "Flashback", action = { game_keys = "x" } },
+  { key = 6, color = "#B33569", icon = "tabler:history", icon_color = "#FFFFFF", label = "Save clip", action = { keys = "win+alt+g" } },
+  { key = 7, color = "#A23880", icon = "tabler-filled:camera", icon_color = "#FFFFFF", label = "Shot", action = { keys = "win+alt+prtsc" } },
+  { key = 8, color = "#923696", icon = "record", icon_color = "#FFFFFF", label = "Record", action = { keys = "win+alt+r" } },
+  { key = 9, color = "#8331AB", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "MFD value"
+turn = { clockwise = { game_keys = "right" }, anticlockwise = { game_keys = "left" } }
+
+[profiles.knobs.left]
+label = "MFD line"
+turn = { clockwise = { game_keys = "down" }, anticlockwise = { game_keys = "up" } }

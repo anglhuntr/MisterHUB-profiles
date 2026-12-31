@@ -1,0 +1,58 @@
+# REAPER's default shortcuts, with the arrange view in front. The SWS or OSARA extensions, or your own
+# key map, may change them. The metronome and repeat have no key in the guide, so they aren't here.
+# Source: the REAPER User Guide 7.86 (November 2026), linked from reaper.fm.
+[[profiles]]
+name = "REAPER"
+icon = "tabler:wave-sine"
+base = "Base"
+apps = ["reaper"]
+
+[profiles.keypad]
+key_color = "#0F1A16"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#4FB08A"
+effect = "static"
+
+[[profiles.pages]]
+name = "Record"
+keys = [
+  { key = 0, color = "#1E8864", icon = "play", icon_color = "#FFFFFF", label = "Play", action = { keys = "space" } },
+  { key = 1, color = "#00866B", icon = "record", icon_color = "#FFFFFF", label = "Record", action = { keys = "ctrl+r" } },
+  { key = 2, color = "#008372", icon = "cut", icon_color = "#FFFFFF", label = "Split", action = { keys = "s" } },
+  { key = 3, color = "#008078", icon = "tabler-filled:map-pin", icon_color = "#FFFFFF", label = "Marker", action = { keys = "m" } },
+  { key = 4, color = "#007C7D", icon = "tabler:brackets-contain", icon_color = "#FFFFFF", label = "Region", action = { keys = "shift+r" } },
+  { key = 5, color = "#00856C", icon = "tabler-filled:square-plus", icon_color = "#FFFFFF", label = "New track", action = { keys = "ctrl+t" } },
+  { key = 6, color = "#008273", icon = "tabler-filled:adjustments", icon_color = "#FFFFFF", label = "Mixer", action = { keys = "ctrl+m" } },
+  { key = 7, color = "#007F79", icon = "tabler-filled:magnet", icon_color = "#FFFFFF", label = "Snap", action = { keys = "alt+s" } },
+  { key = 8, color = "#007B7E", icon = "save", icon_color = "#FFFFFF", label = "Save", action = { keys = "ctrl+s" } },
+  { key = 9, color = "#007783", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Edit"
+keys = [
+  { key = 0, color = "#1E8864", icon = "tabler:arrows-horizontal", icon_color = "#FFFFFF", label = "Ripple", action = { keys = "alt+p" } },
+  { key = 1, color = "#00866B", icon = "tabler:layers-intersect", icon_color = "#FFFFFF", label = "Crossfade", action = { keys = "alt+x" } },
+  { key = 2, color = "#008372", icon = "tabler-filled:box-multiple", icon_color = "#FFFFFF", label = "Group", action = { keys = "g" } },
+  { key = 3, color = "#008078", icon = "tabler-filled:player-track-next", icon_color = "#FFFFFF", label = "Next take", action = { keys = "t" } },
+  { key = 4, color = "#007C7D", icon = "tabler-filled:sparkles", icon_color = "#FFFFFF", label = "Item FX", action = { keys = "shift+e" } },
+  { key = 5, color = "#00856C", icon = "info", icon_color = "#FFFFFF", label = "Item info", action = { keys = "f2" } },
+  { key = 6, color = "#008273", icon = "tabler-filled:folder", icon_color = "#FFFFFF", label = "Explorer", action = { keys = "ctrl+alt+x" } },
+  { key = 7, color = "#007F79", icon = "tabler:route", icon_color = "#FFFFFF", label = "Routing", action = { keys = "alt+r" } },
+  { key = 8, color = "#007B7E", icon = "tabler:file-export", icon_color = "#FFFFFF", label = "Render", action = { keys = "ctrl+alt+r" } },
+  { key = 9, color = "#007783", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Zoom"
+turn = { clockwise = { keys = "up" }, anticlockwise = { keys = "down" } }
+
+[profiles.knobs.middle]
+label = "Markers"
+turn = { clockwise = { keys = "]" }, anticlockwise = { keys = "[" } }
+
+[profiles.knobs.right]
+label = "Undo"
+turn = { clockwise = { keys = "ctrl+shift+z" }, anticlockwise = { keys = "ctrl+z" } }

@@ -1,0 +1,56 @@
+# DeckCraft, ArtCraft's open-source slide maker. Its makers call it alpha, and it comes as nightly test
+# builds that change often; made for version 0.20.0 (31 December 2026). Not tested in the app itself.
+# Black, White, Laser, Pen, Erase ink and All slides are for while the show runs; in the editor,
+# those keys do other things (Pen prints) or type a letter.
+# Source: DeckCraft's own source code (github.com/storytold/deckcraft, commit 4771b48).
+[[profiles]]
+name = "DeckCraft"
+icon = "tabler-filled:presentation"
+base = "Base"
+apps = ["deckcraft"]
+
+[profiles.keypad]
+key_color = "#1C130D"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#F26B1D"
+effect = "static"
+
+[[profiles.pages]]
+name = "Present"
+keys = [
+  { key = 0, color = "#C14900", icon = "play", icon_color = "#FFFFFF", label = "Start", action = { keys = "f5" } },
+  { key = 1, color = "#C04116", icon = "tabler-filled:player-skip-forward", icon_color = "#FFFFFF", label = "From here", action = { keys = "shift+f5" } },
+  { key = 2, color = "#BE3B2D", icon = "tabler-filled:square", icon_color = "#FFFFFF", label = "Black", action = { keys = "b" } },
+  { key = 3, color = "#BB353C", icon = "tabler:square", icon_color = "#FFFFFF", label = "White", action = { keys = "w" } },
+  { key = 4, color = "#B6304A", icon = "tabler:focus-2", icon_color = "#FFFFFF", label = "Laser", action = { keys = "ctrl+l" } },
+  { key = 5, color = "#BF401C", icon = "tabler-filled:pencil", icon_color = "#FFFFFF", label = "Pen", action = { keys = "ctrl+p" } },
+  { key = 6, color = "#BD3930", icon = "tabler:eraser", icon_color = "#FFFFFF", label = "Erase ink", action = { keys = "e" } },
+  { key = 7, color = "#BA343F", icon = "tabler-filled:layout-grid", icon_color = "#FFFFFF", label = "All slides", action = { keys = "g" } },
+  { key = 8, color = "#C62828", icon = "stop", icon_color = "#FFFFFF", label = "End show", action = { keys = "esc" } },
+  { key = 9, color = "#B02C59", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Edit"
+keys = [
+  { key = 0, color = "#C14900", icon = "tabler-filled:square-plus", icon_color = "#FFFFFF", label = "New slide", action = { keys = "ctrl+shift+n" } },
+  { key = 1, color = "#C04116", icon = "tabler-filled:copy", icon_color = "#FFFFFF", label = "Duplicate", action = { keys = "ctrl+d" } },
+  { key = 2, color = "#BE3B2D", icon = "tabler-filled:box-multiple", icon_color = "#FFFFFF", label = "Group", action = { keys = "ctrl+alt+g" } },
+  { key = 3, color = "#BB353C", icon = "tabler:stack-front", icon_color = "#FFFFFF", label = "Forward", action = { keys = "ctrl+]" } },
+  { key = 4, color = "#B6304A", icon = "tabler:stack-back", icon_color = "#FFFFFF", label = "Backward", action = { keys = "ctrl+[" } },
+  { key = 5, color = "#BF401C", icon = "tabler:brush", icon_color = "#FFFFFF", label = "Painter", action = { keys = "ctrl+shift+c" } },
+  { key = 6, color = "#BD3930", icon = "tabler:message-plus", icon_color = "#FFFFFF", label = "Comment", action = { keys = "ctrl+alt+m" } },
+  { key = 7, color = "#BA343F", icon = "tabler-filled:ruler-2", icon_color = "#FFFFFF", label = "Guides", action = { keys = "alt+f9" } },
+  { key = 8, color = "#B52F4D", icon = "save", icon_color = "#FFFFFF", label = "Save", action = { keys = "ctrl+s" } },
+  { key = 9, color = "#B02C59", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Slides"
+turn = { clockwise = { keys = "pagedown" }, anticlockwise = { keys = "pageup" } }
+
+[profiles.knobs.right]
+label = "Undo"
+turn = { clockwise = { keys = "ctrl+y" }, anticlockwise = { keys = "ctrl+z" } }

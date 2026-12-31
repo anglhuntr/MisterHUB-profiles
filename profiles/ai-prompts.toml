@@ -1,0 +1,46 @@
+# Ready-made prompts for any AI chat: click in its message box first, then press one. Each types its
+# text and stops there, so you can paste or add something and press Send yourself. Change the words to
+# your own in MisterHUB's Settings.
+# Source: the prompts were written for this profile. Paste and Send are standard keys.
+[[profiles]]
+name = "AI prompts"
+icon = "tabler-filled:message-chatbot"
+base = "Base"
+
+[profiles.keypad]
+key_color = "#13111D"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#7C5CE0"
+effect = "static"
+
+[[profiles.pages]]
+name = "Write"
+keys = [
+  { key = 0, color = "#765CCF", icon = "tabler-filled:list-details", icon_color = "#FFFFFF", label = "Summarize", action = { text = "Summarize this in a few short bullet points, most important first: " } },
+  { key = 1, color = "#7F55C6", icon = "tabler-filled:bulb", icon_color = "#FFFFFF", label = "Explain", action = { text = "Explain this in plain words, as if I were new to the subject. Use one everyday example: " } },
+  { key = 2, color = "#874EBC", icon = "tabler-filled:pencil", icon_color = "#FFFFFF", label = "Rewrite", action = { text = "Rewrite this so it is clear and natural. Keep my meaning and my tone: " } },
+  { key = 3, color = "#8E47B1", icon = "tabler:arrows-minimize", icon_color = "#FFFFFF", label = "Shorten", action = { text = "Cut this to about half its length without losing anything important: " } },
+  { key = 4, color = "#9340A4", icon = "tabler:text-spellcheck", icon_color = "#FFFFFF", label = "Fix text", action = { text = "Correct the spelling, grammar and punctuation. Change nothing else, then list what you changed: " } },
+  { key = 5, color = "#8154C4", icon = "tabler-filled:message-reply", icon_color = "#FFFFFF", label = "Reply", action = { text = "Draft a short, friendly reply to this message: " } },
+  { key = 6, color = "#894CBA", icon = "tabler:language", icon_color = "#FFFFFF", label = "Translate", action = { text = "Translate this into English. If it is in English already, ask me which language I want: " } },
+  { key = 7, color = "#8F45AE", icon = "paste", icon_color = "#FFFFFF", label = "Paste", action = { keys = "ctrl+v" } },
+  { key = 8, color = "#943FA1", icon = "tabler-filled:send", icon_color = "#FFFFFF", label = "Send", action = { keys = "enter" } },
+  { key = 9, color = "#993894", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Think"
+keys = [
+  { key = 0, color = "#765CCF", icon = "tabler-filled:sparkles", icon_color = "#FFFFFF", label = "Ideas", action = { text = "Give me ten different ideas for this, from safe to unusual, one line each: " } },
+  { key = 1, color = "#7F55C6", icon = "tabler-filled:list-check", icon_color = "#FFFFFF", label = "Plan", action = { text = "Turn this into a step-by-step plan. Say what to do first and what could go wrong: " } },
+  { key = 2, color = "#874EBC", icon = "tabler-filled:scale", icon_color = "#FFFFFF", label = "Compare", action = { text = "Compare these options in a table, then say which one you would pick and why: " } },
+  { key = 3, color = "#8E47B1", icon = "tabler-filled:help", icon_color = "#FFFFFF", label = "Ask me", action = { text = "Before you answer, ask me the questions you need answered to do this well: " } },
+  { key = 4, color = "#9340A4", icon = "tabler-filled:shield-check", icon_color = "#FFFFFF", label = "Check it", action = { text = "Check your last answer. What might be wrong, missing or out of date? Then correct it." } },
+  { key = 5, color = "#8154C4", icon = "tabler-filled:mood-smile", icon_color = "#FFFFFF", label = "Simpler", action = { text = "Say that again, shorter and simpler." } },
+  { key = 6, color = "#894CBA", icon = "tabler-filled:eye", icon_color = "#FFFFFF", label = "Review", action = { text = "Review this critically. List the three biggest problems and how to fix each: " } },
+  { key = 7, color = "#8F45AE", icon = "code", icon_color = "#FFFFFF", label = "Code", action = { text = "Explain what this code does, then point out any bugs: " } },
+  { key = 8, color = "#943FA1", icon = "next", icon_color = "#FFFFFF", label = "Go on", action = { text = "Continue from where you stopped." } },
+  { key = 9, color = "#993894", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]

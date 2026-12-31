@@ -1,0 +1,38 @@
+# Apex Legends: map, inventory and clips only, nothing that moves, shoots or uses abilities. EA counts
+# devices that automate or change input for an edge as cheating, and says nothing of single menu keys:
+# your own risk.
+# The game's own keys are game hotkeys: each pressed by its place on the keyboard and held a moment.
+# Save clip, Shot and Record are Windows' own (Game Bar) and work in any game.
+# Sources: keymap.io and keyboardista, which agree on these.
+[[profiles]]
+name = "Apex Legends"
+icon = "tabler-filled:triangle"
+base = "Base"
+apps = ["r5apex_dx12", "r5apex"]
+
+[profiles.keypad]
+key_color = "#180E0D"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#D13A2E"
+effect = "static"
+
+[[profiles.pages]]
+name = "Apex"
+keys = [
+  { key = 0, color = "#C44134", icon = "tabler-filled:map", icon_color = "#FFFFFF", label = "Map", action = { game_keys = "m" } },
+  { key = 1, color = "#C13B43", icon = "tabler:backpack", icon_color = "#FFFFFF", label = "Inventory", action = { game_keys = "tab" } },
+  { key = 2, color = "#BD3651", icon = "mic", icon_color = "#FFFFFF", label = "Mute mic", action = { mic = "mute" } },
+  { key = 3, color = "#B7335D", icon = "tabler:history", icon_color = "#FFFFFF", label = "Save clip", action = { keys = "win+alt+g" } },
+  { key = 4, color = "#B13168", icon = "tabler-filled:camera", icon_color = "#FFFFFF", label = "Shot", action = { keys = "win+alt+prtsc" } },
+  { key = 5, color = "#C03A46", icon = "record", icon_color = "#FFFFFF", label = "Record", action = { keys = "win+alt+r" } },
+  { key = 6, color = "#BC3653", show = "gpu" },
+  { key = 7, color = "#B6335F", show = "gpu_temp" },
+  { key = 8, color = "#AF316A", show = "cpu_temp" },
+  { key = 9, color = "#A83075", show = "ram" },
+]
+
+[profiles.knobs.left]
+label = "Game"
+turn = { app_volume = 2 }

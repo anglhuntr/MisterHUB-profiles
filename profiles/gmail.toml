@@ -1,0 +1,54 @@
+# Gmail in a browser. First turn on its keyboard shortcuts: in Gmail, Settings, See all settings,
+# Keyboard shortcuts on, Save changes. The keys are plain letters, so while you write a mail they
+# type instead. Inbox, Sent and Starred press two keys, one after the other.
+# The profile comes by itself while the tab's title says Gmail; a work account's may have the
+# company's name instead, which you can add to the profile's apps.
+# Source: Gmail Help, "Keyboard shortcuts for Gmail" (December 2026).
+[[profiles]]
+name = "Gmail"
+icon = "tabler-filled:mail"
+base = "Base"
+apps = ["chrome: Gmail", "msedge: Gmail", "firefox: Gmail", "brave: Gmail", "opera: Gmail", "vivaldi: Gmail"]
+
+[profiles.keypad]
+key_color = "#1B100F"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#EA4335"
+effect = "static"
+
+[[profiles.pages]]
+name = "Mail"
+keys = [
+  { key = 0, color = "#C44134", icon = "tabler-filled:pencil", icon_color = "#FFFFFF", label = "Compose", action = { keys = "c" } },
+  { key = 1, color = "#C13B43", icon = "tabler-filled:inbox", icon_color = "#FFFFFF", label = "Inbox", action = { macro = [{ keys = "g" }, { wait = 60 }, { keys = "i" }] } },
+  { key = 2, color = "#BD3650", icon = "search", icon_color = "#FFFFFF", label = "Search", action = { keys = "/" } },
+  { key = 3, color = "#B7335D", icon = "tabler:corner-up-left", icon_color = "#FFFFFF", label = "Reply", action = { keys = "r" } },
+  { key = 4, color = "#B13168", icon = "tabler:corner-up-left-double", icon_color = "#FFFFFF", label = "Reply all", action = { keys = "a" } },
+  { key = 5, color = "#C03A46", icon = "tabler:corner-up-right", icon_color = "#FFFFFF", label = "Forward", action = { keys = "f" } },
+  { key = 6, color = "#BC3653", icon = "tabler-filled:archive", icon_color = "#FFFFFF", label = "Archive", action = { keys = "e" } },
+  { key = 7, color = "#B6335F", icon = "tabler-filled:mail", icon_color = "#FFFFFF", label = "Unread", action = { keys = "shift+u" } },
+  { key = 8, color = "#AF316A", icon = "star", icon_color = "#FFFFFF", label = "Star", action = { keys = "s" } },
+  { key = 9, color = "#A83075", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Sort"
+keys = [
+  { key = 0, color = "#C44134", icon = "clock", icon_color = "#FFFFFF", label = "Snooze", action = { keys = "b" } },
+  { key = 1, color = "#C13B43", icon = "tabler:folder-symlink", icon_color = "#FFFFFF", label = "Move to", action = { keys = "v" } },
+  { key = 2, color = "#BD3650", icon = "tabler-filled:tag", icon_color = "#FFFFFF", label = "Label", action = { keys = "l" } },
+  { key = 3, color = "#B7335D", icon = "tabler-filled:list-check", icon_color = "#FFFFFF", label = "Add task", action = { keys = "shift+t" } },
+  { key = 4, color = "#B13168", icon = "check", icon_color = "#FFFFFF", label = "Select", action = { keys = "x" } },
+  { key = 5, color = "#C03A46", icon = "tabler-filled:send", icon_color = "#FFFFFF", label = "Sent", action = { macro = [{ keys = "g" }, { wait = 60 }, { keys = "t" }] } },
+  { key = 6, color = "#BC3653", icon = "tabler-filled:stars", icon_color = "#FFFFFF", label = "Starred", action = { macro = [{ keys = "g" }, { wait = 60 }, { keys = "s" }] } },
+  { key = 7, color = "#B6335F", icon = "undo", icon_color = "#FFFFFF", label = "Undo", action = { keys = "z" } },
+  { key = 8, color = "#C62828", icon = "delete", icon_color = "#FFFFFF", label = "Delete", action = { keys = "#" } },
+  { key = 9, color = "#A83075", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Mails"
+turn = { clockwise = { keys = "j" }, anticlockwise = { keys = "k" } }
+press = { keys = "o" }

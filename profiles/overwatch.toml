@@ -1,0 +1,39 @@
+# Overwatch: menus and clips only, nothing that moves, shoots or uses abilities. Blizzard's license bars
+# software it hasn't allowed that makes playing easier, and says nothing of single keys: your own risk.
+# Mute is the game's own voice chat.
+# Scores stays down for as long as you hold the key: that needs MisterHUB 0.4.0 or later.
+# The game's own keys are game hotkeys: each pressed by its place on the keyboard and held a moment.
+# Save clip, Shot and Record are Windows' own (Game Bar) and work in any game.
+# Sources: Shacknews, keymap.io, Tutorial Tactic and defkey; at least two agree on each key.
+[[profiles]]
+name = "Overwatch"
+icon = "tabler-filled:shield-half"
+base = "Base"
+apps = ["Overwatch"]
+
+[profiles.keypad]
+key_color = "#14161D"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#F06414"
+effect = "static"
+
+[[profiles.pages]]
+name = "Overwatch"
+keys = [
+  { key = 0, color = "#C14800", icon = "tabler:list-numbers", icon_color = "#FFFFFF", label = "Scores", action = { hold_keys = "tab" } },
+  { key = 1, color = "#C0411C", icon = "info", icon_color = "#FFFFFF", label = "Hero info", action = { game_keys = "f1" } },
+  { key = 2, color = "#BE3A30", icon = "tabler-filled:replace", icon_color = "#FFFFFF", label = "Heroes", action = { game_keys = "h" } },
+  { key = 3, color = "#BA343F", icon = "tabler:users", icon_color = "#FFFFFF", label = "Social", action = { game_keys = "o" } },
+  { key = 4, color = "#B6304D", icon = "mic", icon_color = "#FFFFFF", label = "Mute", action = { game_keys = "m" } },
+  { key = 5, color = "#C03F20", icon = "tabler-filled:gauge", icon_color = "#FFFFFF", label = "Frame rate", action = { game_keys = "ctrl+shift+r" } },
+  { key = 6, color = "#BD3933", icon = "tabler:history", icon_color = "#FFFFFF", label = "Save clip", action = { keys = "win+alt+g" } },
+  { key = 7, color = "#BA3342", icon = "tabler-filled:camera", icon_color = "#FFFFFF", label = "Shot", action = { keys = "win+alt+prtsc" } },
+  { key = 8, color = "#B52F4F", icon = "record", icon_color = "#FFFFFF", label = "Record", action = { keys = "win+alt+r" } },
+  { key = 9, color = "#AF2C5B", show = "gpu_temp" },
+]
+
+[profiles.knobs.left]
+label = "Game"
+turn = { app_volume = 2 }

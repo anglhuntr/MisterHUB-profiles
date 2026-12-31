@@ -1,0 +1,61 @@
+# Adobe InDesign's default shortcut set. Select, Type, Frame and Preview are single letters: with the
+# cursor in text they type instead. Package gathers the document, its fonts and links in a folder.
+# Sources: Adobe's InDesign help, "Keyboard shortcuts" (October 2026), for the tools, panels and
+# spreads. It leaves out most menu commands: for Place, the two fits, Text wrap, Export, Links,
+# Find, Story, Hidden, Package, zoom and undo, current shortcut lists that agree.
+[[profiles]]
+name = "InDesign"
+icon = "tabler-filled:layout"
+base = "Base"
+apps = ["indesign"]
+
+[profiles.keypad]
+key_color = "#210D14"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#FF3366"
+effect = "static"
+
+[[profiles.pages]]
+name = "Layout"
+keys = [
+  { key = 0, color = "#C33D57", icon = "tabler-filled:pointer", icon_color = "#FFFFFF", label = "Select", action = { keys = "v" } },
+  { key = 1, color = "#C13B44", icon = "tabler:typography", icon_color = "#FFFFFF", label = "Type", action = { keys = "t" } },
+  { key = 2, color = "#BE3A30", icon = "tabler:frame", icon_color = "#FFFFFF", label = "Frame", action = { keys = "f" } },
+  { key = 3, color = "#BA3A13", icon = "tabler:photo-plus", icon_color = "#FFFFFF", label = "Place", action = { keys = "ctrl+d" } },
+  { key = 4, color = "#B43C00", icon = "tabler:arrows-minimize", icon_color = "#FFFFFF", label = "Fit image", action = { keys = "ctrl+alt+shift+e" } },
+  { key = 5, color = "#C03B40", icon = "tabler:arrows-maximize", icon_color = "#FFFFFF", label = "Fill frame", action = { keys = "ctrl+alt+shift+c" } },
+  { key = 6, color = "#BD3A2B", icon = "tabler:float-left", icon_color = "#FFFFFF", label = "Text wrap", action = { keys = "ctrl+alt+w" } },
+  { key = 7, color = "#B93B09", icon = "tabler-filled:eye", icon_color = "#FFFFFF", label = "Preview", action = { keys = "w" } },
+  { key = 8, color = "#B33C00", icon = "tabler:file-export", icon_color = "#FFFFFF", label = "Export", action = { keys = "ctrl+e" } },
+  { key = 9, color = "#AC3F00", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Text"
+keys = [
+  { key = 0, color = "#C33D57", icon = "tabler:pilcrow", icon_color = "#FFFFFF", label = "Styles", action = { keys = "f11" } },
+  { key = 1, color = "#C13B44", icon = "tabler-filled:files", icon_color = "#FFFFFF", label = "Pages", action = { keys = "f12" } },
+  { key = 2, color = "#BE3A30", icon = "tabler-filled:stack-2", icon_color = "#FFFFFF", label = "Layers", action = { keys = "f7" } },
+  { key = 3, color = "#BA3A13", icon = "tabler-filled:link", icon_color = "#FFFFFF", label = "Links", action = { keys = "ctrl+shift+d" } },
+  { key = 4, color = "#B43C00", icon = "search", icon_color = "#FFFFFF", label = "Find", action = { keys = "ctrl+f" } },
+  { key = 5, color = "#C03B40", icon = "tabler-filled:file-text", icon_color = "#FFFFFF", label = "Story", action = { keys = "ctrl+y" } },
+  { key = 6, color = "#BD3A2B", icon = "tabler:space", icon_color = "#FFFFFF", label = "Hidden", action = { keys = "ctrl+alt+i" } },
+  { key = 7, color = "#B93B09", icon = "tabler:hash", icon_color = "#FFFFFF", label = "Go to", action = { keys = "ctrl+j" } },
+  { key = 8, color = "#B33C00", icon = "tabler-filled:package", icon_color = "#FFFFFF", label = "Package", action = { keys = "ctrl+alt+shift+p" } },
+  { key = 9, color = "#AC3F00", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Spreads"
+turn = { clockwise = { keys = "alt+pagedown" }, anticlockwise = { keys = "alt+pageup" } }
+
+[profiles.knobs.middle]
+label = "Zoom"
+turn = { clockwise = { keys = "ctrl+=" }, anticlockwise = { keys = "ctrl+-" } }
+press = { keys = "ctrl+0" }
+
+[profiles.knobs.right]
+label = "Undo"
+turn = { clockwise = { keys = "ctrl+shift+z" }, anticlockwise = { keys = "ctrl+z" } }

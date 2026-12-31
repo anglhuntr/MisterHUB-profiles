@@ -1,0 +1,60 @@
+# EffectCraft's own default keys (the "EffectCraft Default" preset), with the timeline in front.
+# The letters on page 2 show that property of the selected layers; while editing text they type.
+# Test builds of EffectCraft change often: these keys are from version 0.27, late December 2026.
+# Source: EffectCraft's own source code (the engine commands and menus/commands.rs).
+[[profiles]]
+name = "EffectCraft"
+icon = "tabler-filled:sparkles"
+base = "Base"
+apps = ["effectcraft"]
+
+[profiles.keypad]
+key_color = "#200C17"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#E0368F"
+effect = "static"
+
+[[profiles.pages]]
+name = "Layers"
+keys = [
+  { key = 0, color = "#BB3F7C", icon = "play", icon_color = "#FFFFFF", label = "Preview", action = { keys = "space" } },
+  { key = 1, color = "#BC3A6B", icon = "tabler-filled:square-plus", icon_color = "#FFFFFF", label = "New comp", action = { keys = "ctrl+n" } },
+  { key = 2, color = "#BB365A", icon = "tabler-filled:square", icon_color = "#FFFFFF", label = "Solid", action = { keys = "ctrl+y" } },
+  { key = 3, color = "#BA3448", icon = "tabler-filled:adjustments", icon_color = "#FFFFFF", label = "Adjust", action = { keys = "ctrl+alt+y" } },
+  { key = 4, color = "#B73235", icon = "tabler-filled:stack-2", icon_color = "#FFFFFF", label = "Precomp", action = { keys = "ctrl+shift+c" } },
+  { key = 5, color = "#BC3968", icon = "cut", icon_color = "#FFFFFF", label = "Split", action = { keys = "ctrl+shift+d" } },
+  { key = 6, color = "#BB3657", icon = "tabler:brackets-contain-start", icon_color = "#FFFFFF", label = "Trim in", action = { keys = "alt+[" } },
+  { key = 7, color = "#B93345", icon = "tabler:brackets-contain-end", icon_color = "#FFFFFF", label = "Trim out", action = { keys = "alt+]" } },
+  { key = 8, color = "#B73231", icon = "tabler:wave-sine", icon_color = "#FFFFFF", label = "Easy ease", action = { keys = "f9" } },
+  { key = 9, color = "#B33217", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Animate"
+keys = [
+  { key = 0, color = "#BB3F7C", icon = "tabler:arrows-move", icon_color = "#FFFFFF", label = "Position", action = { keys = "p" } },
+  { key = 1, color = "#BC3A6B", icon = "tabler:arrows-maximize", icon_color = "#FFFFFF", label = "Scale", action = { keys = "s" } },
+  { key = 2, color = "#BB365A", icon = "tabler:rotate-clockwise", icon_color = "#FFFFFF", label = "Rotation", action = { keys = "r" } },
+  { key = 3, color = "#BA3448", icon = "tabler-filled:circle-half-2", icon_color = "#FFFFFF", label = "Opacity", action = { keys = "t" } },
+  { key = 4, color = "#B73235", icon = "tabler-filled:sparkles", icon_color = "#FFFFFF", label = "Effects", action = { keys = "e" } },
+  { key = 5, color = "#BC3968", icon = "tabler:chart-line", icon_color = "#FFFFFF", label = "Graph", action = { keys = "shift+f3" } },
+  { key = 6, color = "#BB3657", icon = "tabler-filled:box", icon_color = "#FFFFFF", label = "Null", action = { keys = "ctrl+alt+shift+y" } },
+  { key = 7, color = "#B93345", icon = "tabler-filled:wand", icon_color = "#FFFFFF", label = "Add effect", action = { keys = "ctrl+shift+space" } },
+  { key = 8, color = "#B73231", icon = "tabler:rocket", icon_color = "#FFFFFF", label = "Render", action = { keys = "ctrl+m" } },
+  { key = 9, color = "#B33217", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Frames"
+turn = { clockwise = { keys = "pagedown" }, anticlockwise = { keys = "pageup" } }
+press = { keys = "space" }
+
+[profiles.knobs.left]
+label = "Keyframes"
+turn = { clockwise = { keys = "k" }, anticlockwise = { keys = "j" } }
+
+[profiles.knobs.right]
+label = "Zoom"
+turn = { clockwise = { keys = "=" }, anticlockwise = { keys = "-" } }

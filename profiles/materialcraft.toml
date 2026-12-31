@@ -1,0 +1,56 @@
+# MaterialCraft, ArtCraft's open-source node editor for materials. It comes as nightly test builds that
+# change often; made for version 0.5.1 (31 December 2026). Not tested in the app itself.
+# The single letters act in the panel you're using: page 1 is for the graph, and Reset view and
+# Save image on page 2 are for the 3D view.
+# Source: MaterialCraft's own source code (github.com/storytold/materialcraft, commit 584339c).
+[[profiles]]
+name = "MaterialCraft"
+icon = "tabler:circles-relation"
+base = "Base"
+apps = ["materialcraft"]
+
+[profiles.keypad]
+key_color = "#0C181B"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#178A9C"
+effect = "static"
+
+[[profiles.pages]]
+name = "Graph"
+keys = [
+  { key = 0, color = "#048395", icon = "tabler-filled:square-plus", icon_color = "#FFFFFF", label = "Add node", action = { keys = "space" } },
+  { key = 1, color = "#0F7E98", icon = "tabler:focus-centered", icon_color = "#FFFFFF", label = "Frame", action = { keys = "f" } },
+  { key = 2, color = "#1A7A9A", icon = "search", icon_color = "#FFFFFF", label = "Find", action = { keys = "ctrl+f" } },
+  { key = 3, color = "#25759C", icon = "tabler-filled:copy", icon_color = "#FFFFFF", label = "Duplicate", action = { keys = "ctrl+d" } },
+  { key = 4, color = "#2E709C", icon = "tabler:eye-off", icon_color = "#FFFFFF", label = "Off / on", action = { keys = "shift+d" } },
+  { key = 5, color = "#117E98", icon = "tabler:arrows-exchange", icon_color = "#FFFFFF", label = "Swap", action = { keys = "x" } },
+  { key = 6, color = "#1C799B", icon = "tabler-filled:layout-align-middle", icon_color = "#FFFFFF", label = "Row", action = { keys = "h" } },
+  { key = 7, color = "#27749C", icon = "tabler-filled:layout-align-center", icon_color = "#FFFFFF", label = "Column", action = { keys = "v" } },
+  { key = 8, color = "#306F9C", icon = "tabler:file-export", icon_color = "#FFFFFF", label = "Export", action = { keys = "ctrl+b" } },
+  { key = 9, color = "#39699C", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "View"
+keys = [
+  { key = 0, color = "#048395", icon = "tabler:grid-dots", icon_color = "#FFFFFF", label = "To grid", action = { keys = "s" } },
+  { key = 1, color = "#0F7E98", icon = "tabler:corner-down-right", icon_color = "#FFFFFF", label = "Open node", action = { keys = "ctrl+e" } },
+  { key = 2, color = "#1A7A9A", icon = "tabler-filled:pin", icon_color = "#FFFFFF", label = "Next pin", action = { keys = "f2" } },
+  { key = 3, color = "#25759C", icon = "tabler:maximize", icon_color = "#FFFFFF", label = "Big panel", action = { keys = "shift+space" } },
+  { key = 4, color = "#2E709C", icon = "tabler:rotate-3d", icon_color = "#FFFFFF", label = "Reset view", action = { keys = "r" } },
+  { key = 5, color = "#117E98", icon = "tabler-filled:camera", icon_color = "#FFFFFF", label = "Save image", action = { keys = "alt+s" } },
+  { key = 6, color = "#1C799B", icon = "pause", icon_color = "#FFFFFF", label = "Pause", action = { keys = "shift+esc" } },
+  { key = 7, color = "#27749C", icon = "save", icon_color = "#FFFFFF", label = "Save", action = { keys = "ctrl+s" } },
+  { key = 8, color = "#306F9C", icon = "tabler-filled:device-floppy", icon_color = "#FFFFFF", label = "Save all", action = { keys = "ctrl+shift+s" } },
+  { key = 9, color = "#39699C", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Undo"
+turn = { clockwise = { keys = "ctrl+y" }, anticlockwise = { keys = "ctrl+z" } }
+
+[profiles.knobs.right]
+label = "Graphs"
+turn = { clockwise = { keys = "ctrl+pagedown" }, anticlockwise = { keys = "ctrl+pageup" } }

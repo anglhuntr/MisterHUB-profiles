@@ -1,0 +1,54 @@
+# ChatGPT, the Windows app and the website. Page 1 works in both; page 2 and the dial are for the app
+# (in a browser, Temporary opens a private window). Quick chat works from any app while ChatGPT runs.
+# In a browser the profile comes by itself only while the tab's title says ChatGPT; an open chat's tab
+# may carry the chat's name instead. The older app, now ChatGPT Classic, has other keys.
+# ChatGPT's keys change now and then: Ctrl+/ shows yours.
+# Source: OpenAI's own "Commands" page for the app (December 2026); for the website, ai-toolbox.co's
+# list, checked on 24 December 2026.
+[[profiles]]
+name = "ChatGPT"
+icon = "tabler-filled:message-chatbot"
+base = "Base"
+apps = ["chatgpt", "chrome: ChatGPT", "msedge: ChatGPT", "firefox: ChatGPT", "brave: ChatGPT", "opera: ChatGPT", "vivaldi: ChatGPT"]
+
+[profiles.keypad]
+key_color = "#0D1814"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#10A37F"
+effect = "static"
+
+[[profiles.pages]]
+name = "Chat"
+keys = [
+  { key = 0, color = "#008B68", icon = "tabler:message-plus", icon_color = "#FFFFFF", label = "New chat", action = { keys = "ctrl+shift+o" } },
+  { key = 1, color = "#008870", icon = "search", icon_color = "#FFFFFF", label = "Chats", action = { keys = "ctrl+k" } },
+  { key = 2, color = "#008578", icon = "tabler:list-search", icon_color = "#FFFFFF", label = "Find", action = { keys = "ctrl+f" } },
+  { key = 3, color = "#00827F", icon = "tabler-filled:layout-sidebar", icon_color = "#FFFFFF", label = "Sidebar", action = { keys = "ctrl+shift+s" } },
+  { key = 4, color = "#007D86", icon = "tabler-filled:sparkles", icon_color = "#FFFFFF", label = "Model", action = { keys = "alt+m" } },
+  { key = 5, color = "#008872", icon = "tabler:brain", icon_color = "#FFFFFF", label = "Effort", action = { keys = "ctrl+shift+m" } },
+  { key = 6, color = "#00847A", icon = "folder", icon_color = "#FFFFFF", label = "Project", action = { keys = "ctrl+alt+shift+o" } },
+  { key = 7, color = "#008181", icon = "fullscreen", icon_color = "#FFFFFF", label = "Full view", action = { keys = "ctrl+shift+f" } },
+  { key = 8, color = "#007D87", icon = "keyboard", icon_color = "#FFFFFF", label = "Keys", action = { keys = "ctrl+/" } },
+  { key = 9, color = "#00788C", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "App"
+keys = [
+  { key = 0, color = "#008B68", icon = "tabler-filled:bolt", icon_color = "#FFFFFF", label = "Quick chat", action = { keys = "win+alt+p" } },
+  { key = 1, color = "#008870", icon = "tabler:spy", icon_color = "#FFFFFF", label = "Temporary", action = { keys = "ctrl+shift+n" } },
+  { key = 2, color = "#008578", icon = "tabler-filled:pin", icon_color = "#FFFFFF", label = "Pin", action = { keys = "ctrl+alt+p" } },
+  { key = 3, color = "#00827F", icon = "tabler-filled:pencil", icon_color = "#FFFFFF", label = "Rename", action = { keys = "ctrl+alt+r" } },
+  { key = 4, color = "#007D86", icon = "tabler-filled:mail", icon_color = "#FFFFFF", label = "Unread", action = { keys = "ctrl+shift+u" } },
+  { key = 5, color = "#008872", icon = "tabler-filled:archive", icon_color = "#FFFFFF", label = "Archive", action = { keys = "ctrl+shift+a" } },
+  { key = 6, color = "#00847A", icon = "back", icon_color = "#FFFFFF", label = "Go back", action = { keys = "ctrl+[" } },
+  { key = 7, color = "#008181", icon = "forward", icon_color = "#FFFFFF", label = "Forward", action = { keys = "ctrl+]" } },
+  { key = 8, color = "#007D87", icon = "settings", icon_color = "#FFFFFF", label = "Settings", action = { keys = "ctrl+," } },
+  { key = 9, color = "#00788C", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Chats"
+turn = { clockwise = { keys = "ctrl+tab" }, anticlockwise = { keys = "ctrl+shift+tab" } }

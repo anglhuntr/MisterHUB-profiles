@@ -1,0 +1,54 @@
+# WordCraft, ArtCraft's open-source word processor. It comes as nightly test builds that change often;
+# made for version 0.22.0 (30 December 2026). Not tested in the app itself.
+# Source: WordCraft's own source code (github.com/storytold/wordcraft, commit 698928a).
+[[profiles]]
+name = "WordCraft"
+icon = "tabler:typography"
+base = "Base"
+apps = ["wordcraft"]
+
+[profiles.keypad]
+key_color = "#10131F"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#3B5BDB"
+effect = "static"
+
+[[profiles.pages]]
+name = "Write"
+keys = [
+  { key = 0, color = "#4A6BD7", icon = "tabler:bold", icon_color = "#FFFFFF", label = "Bold", action = { keys = "ctrl+b" } },
+  { key = 1, color = "#5963D3", icon = "tabler:italic", icon_color = "#FFFFFF", label = "Italic", action = { keys = "ctrl+i" } },
+  { key = 2, color = "#655BCD", icon = "tabler:underline", icon_color = "#FFFFFF", label = "Underline", action = { keys = "ctrl+u" } },
+  { key = 3, color = "#7053C5", icon = "tabler:h-1", icon_color = "#FFFFFF", label = "Heading 1", action = { keys = "ctrl+alt+1" } },
+  { key = 4, color = "#784CBC", icon = "tabler:h-2", icon_color = "#FFFFFF", label = "Heading 2", action = { keys = "ctrl+alt+2" } },
+  { key = 5, color = "#5C61D2", icon = "tabler-filled:list", icon_color = "#FFFFFF", label = "Bullets", action = { keys = "ctrl+shift+l" } },
+  { key = 6, color = "#6859CB", icon = "tabler-filled:link", icon_color = "#FFFFFF", label = "Link", action = { keys = "ctrl+k" } },
+  { key = 7, color = "#7152C4", icon = "tabler:message-plus", icon_color = "#FFFFFF", label = "Comment", action = { keys = "ctrl+alt+m" } },
+  { key = 8, color = "#7A4BBA", icon = "tabler:git-compare", icon_color = "#FFFFFF", label = "Track", action = { keys = "ctrl+shift+e" } },
+  { key = 9, color = "#8143B0", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Document"
+keys = [
+  { key = 0, color = "#4A6BD7", icon = "save", icon_color = "#FFFFFF", label = "Save", action = { keys = "ctrl+s" } },
+  { key = 1, color = "#5963D3", icon = "print", icon_color = "#FFFFFF", label = "Print", action = { keys = "ctrl+p" } },
+  { key = 2, color = "#655BCD", icon = "tabler-filled:replace", icon_color = "#FFFFFF", label = "Replace", action = { keys = "ctrl+h" } },
+  { key = 3, color = "#7053C5", icon = "tabler:text-spellcheck", icon_color = "#FFFFFF", label = "Spelling", action = { keys = "f7" } },
+  { key = 4, color = "#784CBC", icon = "tabler:hash", icon_color = "#FFFFFF", label = "Words", action = { keys = "ctrl+shift+g" } },
+  { key = 5, color = "#5C61D2", icon = "volume", icon_color = "#FFFFFF", label = "Read aloud", action = { keys = "ctrl+alt+space" } },
+  { key = 6, color = "#6859CB", icon = "tabler:page-break", icon_color = "#FFFFFF", label = "New page", action = { keys = "ctrl+enter" } },
+  { key = 7, color = "#7152C4", icon = "tabler-filled:highlight", icon_color = "#FFFFFF", label = "Highlight", action = { keys = "ctrl+alt+h" } },
+  { key = 8, color = "#7A4BBA", icon = "tabler:pilcrow", icon_color = "#FFFFFF", label = "Marks", action = { keys = "ctrl+shift+8" } },
+  { key = 9, color = "#8143B0", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Undo"
+turn = { clockwise = { keys = "ctrl+y" }, anticlockwise = { keys = "ctrl+z" } }
+
+[profiles.knobs.right]
+label = "Font size"
+turn = { clockwise = { keys = "ctrl+]" }, anticlockwise = { keys = "ctrl+[" } }

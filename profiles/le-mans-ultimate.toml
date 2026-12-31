@@ -1,0 +1,43 @@
+# Le Mans Ultimate, with its default keyboard preset. The preset has no keys for the pit limiter,
+# headlights, wipers, ignition, pit request, brake bias or traction control: set your own in the game
+# (Settings, Controls, Keyboard), then add them here. The dial and left knob work the pit menu.
+# The game's own keys are game hotkeys: each pressed by its place on the keyboard and held a moment.
+# Save clip, Shot and Record are Windows' own (Game Bar) and work in any game.
+# Source: the game's own keyboard preset (Controller/Presets/keyboard.json), from an install of
+# November 2026.
+[[profiles]]
+name = "Le Mans Ultimate"
+icon = "tabler-filled:trophy"
+base = "Base"
+apps = ["Le Mans Ultimate"]
+
+[profiles.keypad]
+key_color = "#17130A"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#C9A03C"
+effect = "static"
+
+[[profiles.pages]]
+name = "Race"
+keys = [
+  { key = 0, color = "#956D00", icon = "tabler-filled:layout-dashboard", icon_color = "#FFFFFF", label = "HUD", action = { game_keys = "6" } },
+  { key = 1, color = "#996700", icon = "tabler-filled:map", icon_color = "#FFFFFF", label = "Track map", action = { game_keys = "4" } },
+  { key = 2, color = "#9C6000", icon = "tabler:flip-vertical", icon_color = "#FFFFFF", label = "Mirror", action = { game_keys = "3" } },
+  { key = 3, color = "#9D5900", icon = "tabler-filled:tag", icon_color = "#FFFFFF", label = "Names", action = { game_keys = "tab" } },
+  { key = 4, color = "#9E5309", icon = "tabler-filled:camera-rotate", icon_color = "#FFFFFF", label = "Camera", action = { game_keys = "insert" } },
+  { key = 5, color = "#996500", icon = "video", icon_color = "#FFFFFF", label = "Onboard", action = { game_keys = "home" } },
+  { key = 6, color = "#9C5E00", icon = "tabler-filled:device-tv", icon_color = "#FFFFFF", label = "Trackside", action = { game_keys = "pagedown" } },
+  { key = 7, color = "#9E5800", icon = "tabler:history", icon_color = "#FFFFFF", label = "Replay", action = { game_keys = "r" } },
+  { key = 8, color = "#9F510D", icon = "tabler:rocket", icon_color = "#FFFFFF", label = "Launch", action = { game_keys = "/" } },
+  { key = 9, color = "#9E4B1C", icon = "tabler:history", icon_color = "#FFFFFF", label = "Save clip", action = { keys = "win+alt+g" } },
+]
+
+[profiles.dial]
+label = "Change"
+turn = { clockwise = { game_keys = "right" }, anticlockwise = { game_keys = "left" } }
+
+[profiles.knobs.left]
+label = "Pit menu"
+turn = { clockwise = { game_keys = "down" }, anticlockwise = { game_keys = "up" } }

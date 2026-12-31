@@ -1,0 +1,53 @@
+# CADCraft, ArtCraft's open-source 2D and 3D drafting app. It comes as nightly test builds that change
+# often; made for version 0.22.1 (30 December 2026). Not tested in the app itself.
+# The drawing keys, Zoom fit and Measure type the command's short name on the command line and press
+# Enter, so finish the command you're in first (or press Esc). Move, Copy and the like use what's
+# selected, or ask you to select.
+# Source: CADCraft's own source code (github.com/storytold/cadcraft, commit 37e763a).
+[[profiles]]
+name = "CADCraft"
+icon = "tabler:ruler-measure"
+base = "Base"
+apps = ["cadcraft"]
+
+[profiles.keypad]
+key_color = "#0E1622"
+text_color = "#F1F3F7"
+
+[profiles.lighting]
+color = "#3D8BFD"
+effect = "static"
+
+[[profiles.pages]]
+name = "Draw"
+keys = [
+  { key = 0, color = "#2B71D6", icon = "tabler:line", icon_color = "#FFFFFF", label = "Line", action = { macro = [{ keys = "l" }, { keys = "enter" }] } },
+  { key = 1, color = "#4269D4", icon = "tabler:route", icon_color = "#FFFFFF", label = "Polyline", action = { macro = [{ keys = "p" }, { keys = "l" }, { keys = "enter" }] } },
+  { key = 2, color = "#5261D0", icon = "tabler:circle", icon_color = "#FFFFFF", label = "Circle", action = { macro = [{ keys = "c" }, { keys = "enter" }] } },
+  { key = 3, color = "#5F59CA", icon = "tabler:rectangle", icon_color = "#FFFFFF", label = "Rectangle", action = { macro = [{ keys = "r" }, { keys = "e" }, { keys = "c" }, { keys = "enter" }] } },
+  { key = 4, color = "#6A52C3", icon = "tabler:arrows-move", icon_color = "#FFFFFF", label = "Move", action = { macro = [{ keys = "m" }, { keys = "enter" }] } },
+  { key = 5, color = "#4667D3", icon = "tabler-filled:copy", icon_color = "#FFFFFF", label = "Copy", action = { macro = [{ keys = "c" }, { keys = "o" }, { keys = "enter" }] } },
+  { key = 6, color = "#5560CF", icon = "tabler:box-margin", icon_color = "#FFFFFF", label = "Offset", action = { macro = [{ keys = "o" }, { keys = "enter" }] } },
+  { key = 7, color = "#6158C9", icon = "cut", icon_color = "#FFFFFF", label = "Trim", action = { macro = [{ keys = "t" }, { keys = "r" }, { keys = "enter" }] } },
+  { key = 8, color = "#6B50C2", icon = "tabler:dimensions", icon_color = "#FFFFFF", label = "Dimension", action = { macro = [{ keys = "d" }, { keys = "l" }, { keys = "i" }, { keys = "enter" }] } },
+  { key = 9, color = "#7449B9", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "More", action = { page = "next" } },
+]
+
+[[profiles.pages]]
+name = "Aids"
+keys = [
+  { key = 0, color = "#2B71D6", icon = "tabler-filled:magnet", icon_color = "#FFFFFF", label = "Osnap", action = { keys = "f3" } },
+  { key = 1, color = "#4269D4", icon = "tabler:angle", icon_color = "#FFFFFF", label = "Ortho", action = { keys = "f8" } },
+  { key = 2, color = "#5261D0", icon = "tabler-filled:compass", icon_color = "#FFFFFF", label = "Polar", action = { keys = "f10" } },
+  { key = 3, color = "#5F59CA", icon = "tabler:grid-dots", icon_color = "#FFFFFF", label = "Grid", action = { keys = "f7" } },
+  { key = 4, color = "#6A52C3", icon = "tabler:maximize", icon_color = "#FFFFFF", label = "Zoom fit", action = { macro = [{ keys = "z" }, { keys = "enter" }, { keys = "e" }, { keys = "enter" }] } },
+  { key = 5, color = "#4667D3", icon = "tabler:texture", icon_color = "#FFFFFF", label = "Hatch", action = { macro = [{ keys = "h" }, { keys = "enter" }] } },
+  { key = 6, color = "#5560CF", icon = "tabler:ruler-measure", icon_color = "#FFFFFF", label = "Measure", action = { macro = [{ keys = "d" }, { keys = "i" }, { keys = "enter" }] } },
+  { key = 7, color = "#6158C9", icon = "tabler-filled:adjustments", icon_color = "#FFFFFF", label = "Props", action = { keys = "ctrl+1" } },
+  { key = 8, color = "#6B50C2", icon = "save", icon_color = "#FFFFFF", label = "Save", action = { keys = "ctrl+s" } },
+  { key = 9, color = "#7449B9", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
+]
+
+[profiles.dial]
+label = "Undo"
+turn = { clockwise = { keys = "ctrl+y" }, anticlockwise = { keys = "ctrl+z" } }
