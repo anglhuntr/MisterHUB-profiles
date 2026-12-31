@@ -16,16 +16,16 @@ effect = "static"
 [[profiles.pages]]
 name = "Design"
 keys = [
-  { key = 0, icon = "tabler-filled:rectangle", icon_color = "#CE93D8", label = "Rectangle", action = { keys = "r" } },
-  { key = 1, icon = "tabler-filled:layout-distribute-horizontal", icon_color = "#CE93D8", label = "Auto layout", action = { keys = "shift+a" } },
-  { key = 2, icon = "tabler:layout-off", icon_color = "#CE93D8", label = "Remove layout", action = { keys = "alt+shift+a" } },
-  { key = 3, icon = "tabler-filled:components", icon_color = "#CE93D8", label = "Main", action = { keys = "ctrl+alt+shift+k" } },
-  { key = 4, icon = "tabler-filled:keyboard", icon_color = "#CE93D8", label = "Shortcuts", action = { keys = "ctrl+shift+?" } },
-  { key = 5, icon = "tabler:frame", icon_color = "#80DEEA", label = "Frame", action = { keys = "f" } },
-  { key = 6, icon = "tabler:typography", icon_color = "#80DEEA", label = "Text", action = { keys = "t" } },
-  { key = 7, icon = "tabler-filled:message", icon_color = "#80DEEA", label = "Comment", action = { keys = "c" } },
-  { key = 8, icon = "tabler:zoom-scan", icon_color = "#80DEEA", label = "Zoom to fit", action = { keys = "shift+1" } },
-  { key = 9, icon = "eye-off", icon_color = "#80DEEA", label = "Hide UI", action = { keys = 'ctrl+\' } },
+  { key = 0, color = "#8557C8", icon = "tabler-filled:rectangle", icon_color = "#FFFFFF", label = "Rectangle", action = { keys = "r" } },
+  { key = 1, color = "#8D50BD", icon = "tabler-filled:layout-distribute-horizontal", icon_color = "#FFFFFF", label = "Auto layout", action = { keys = "shift+a" } },
+  { key = 2, color = "#9349B1", icon = "tabler:layout-off", icon_color = "#FFFFFF", label = "No layout", action = { keys = "alt+shift+a" } },
+  { key = 3, color = "#9842A4", icon = "tabler-filled:components", icon_color = "#FFFFFF", label = "Main", action = { keys = "ctrl+alt+shift+k" } },
+  { key = 4, color = "#9D3B97", icon = "tabler-filled:keyboard", icon_color = "#FFFFFF", label = "Shortcuts", action = { keys = "ctrl+shift+?" } },
+  { key = 5, color = "#8E4EBB", icon = "tabler:frame", icon_color = "#FFFFFF", label = "Frame", action = { keys = "f" } },
+  { key = 6, color = "#9447AF", icon = "tabler:typography", icon_color = "#FFFFFF", label = "Text", action = { keys = "t" } },
+  { key = 7, color = "#9941A2", icon = "tabler-filled:message", icon_color = "#FFFFFF", label = "Comment", action = { keys = "c" } },
+  { key = 8, color = "#9E3A94", icon = "tabler:zoom-scan", icon_color = "#FFFFFF", label = "Zoom to fit", action = { keys = "shift+1" } },
+  { key = 9, color = "#A13485", icon = "eye-off", icon_color = "#FFFFFF", label = "Hide UI", action = { keys = 'ctrl+\' } },
 ]
 
 [profiles.knobs.right]

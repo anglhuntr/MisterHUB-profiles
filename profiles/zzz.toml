@@ -19,16 +19,16 @@ effect = "static"
 [[profiles.pages]]
 name = "Zenless Zone Zero"
 keys = [
-  { key = 0, icon = "tabler-filled:map", icon_color = "#FFD54F", label = "Map", action = { game_keys = "m" } },
-  { key = 1, icon = "tabler:backpack", icon_color = "#FFD54F", label = "Storage", action = { game_keys = "b" } },
-  { key = 2, icon = "people", icon_color = "#FFD54F", label = "Agents", action = { game_keys = "c" } },
-  { key = 3, icon = "tabler-filled:world", icon_color = "#FFD54F", label = "Inter-Knot", action = { game_keys = "j" } },
-  { key = 4, icon = "tabler-filled:message", icon_color = "#FFD54F", label = "Messages", action = { game_keys = "q" } },
-  { key = 5, icon = "tabler-filled:compass", icon_color = "#90CAF9", label = "Navigation", action = { game_keys = "n" } },
-  { key = 6, icon = "tabler-filled:photo", icon_color = "#90CAF9", label = "Photos", action = { game_keys = "l" } },
-  { key = 7, icon = "tabler-filled:calendar-event", icon_color = "#90CAF9", label = "Events", action = { game_keys = "f1" } },
-  { key = 8, icon = "tabler-filled:book", icon_color = "#90CAF9", label = "Compendium", action = { game_keys = "f2" } },
-  { key = 9, icon = "tabler:antenna", icon_color = "#90CAF9", label = "Signal", action = { game_keys = "f4" } },
-  { key = 10, icon = "tabler-filled:shopping-cart", icon_color = "#CE93D8", label = "Store", action = { game_keys = "f5" } },
-  { key = 11, icon = "tabler:notebook", icon_color = "#CE93D8", label = "Handbook", action = { game_keys = "g" } },
+  { key = 0, color = "#AC6000", icon = "tabler-filled:map", icon_color = "#FFFFFF", label = "Map", action = { game_keys = "m" } },
+  { key = 1, color = "#AF5700", icon = "tabler:backpack", icon_color = "#FFFFFF", label = "Storage", action = { game_keys = "b" } },
+  { key = 2, color = "#B14F00", icon = "people", icon_color = "#FFFFFF", label = "Agents", action = { game_keys = "c" } },
+  { key = 3, color = "#B14700", icon = "tabler-filled:world", icon_color = "#FFFFFF", label = "Inter-Knot", action = { game_keys = "j" } },
+  { key = 4, color = "#B13F00", icon = "tabler-filled:message", icon_color = "#FFFFFF", label = "Messages", action = { game_keys = "q" } },
+  { key = 5, color = "#AF5600", icon = "tabler-filled:compass", icon_color = "#FFFFFF", label = "Navigation", action = { game_keys = "n" } },
+  { key = 6, color = "#B14D00", icon = "tabler-filled:photo", icon_color = "#FFFFFF", label = "Photos", action = { game_keys = "l" } },
+  { key = 7, color = "#B24500", icon = "tabler-filled:calendar-event", icon_color = "#FFFFFF", label = "Events", action = { game_keys = "f1" } },
+  { key = 8, color = "#B13E03", icon = "tabler-filled:book", icon_color = "#FFFFFF", label = "Compendium", action = { game_keys = "f2" } },
+  { key = 9, color = "#AF3720", icon = "tabler:antenna", icon_color = "#FFFFFF", label = "Signal", action = { game_keys = "f4" } },
+  { key = 10, color = "#B14C00", icon = "tabler-filled:shopping-cart", icon_color = "#FFFFFF", label = "Store", action = { game_keys = "f5" } },
+  { key = 11, color = "#B14400", icon = "tabler:notebook", icon_color = "#FFFFFF", label = "Handbook", action = { game_keys = "g" } },
 ]

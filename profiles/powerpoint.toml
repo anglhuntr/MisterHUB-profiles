@@ -18,16 +18,16 @@ effect = "static"
 [[profiles.pages]]
 name = "Present"
 keys = [
-  { key = 0, icon = "play", icon_color = "#FF8A65", label = "From start", action = { keys = "f5" } },
-  { key = 1, icon = "tabler-filled:player-skip-forward", icon_color = "#FF8A65", label = "From here", action = { keys = "shift+f5" } },
-  { key = 2, icon = "tabler:device-desktop-analytics", icon_color = "#FF8A65", label = "Presenter", action = { keys = "alt+f5" } },
-  { key = 3, icon = "tabler-filled:square", icon_color = "#FF8A65", label = "Black", action = { keys = "b" } },
-  { key = 4, icon = "tabler:square", icon_color = "#FF8A65", label = "White", action = { keys = "w" } },
-  { key = 5, icon = "tabler-filled:pointer", icon_color = "#FFD54F", label = "Laser", action = { keys = "ctrl+l" } },
-  { key = 6, icon = "tabler-filled:pencil", icon_color = "#FFD54F", label = "Pen", action = { keys = "ctrl+p" } },
-  { key = 7, icon = "tabler:eraser", icon_color = "#FFD54F", label = "Erase ink", action = { keys = "e" } },
-  { key = 8, icon = "tabler-filled:square-plus", icon_color = "#FFD54F", label = "New slide", action = { keys = "ctrl+m" } },
-  { key = 9, icon = "stop", label = "End show", color = "#BF360C", text_color = "#FFFFFF", action = { keys = "esc" } },
+  { key = 0, color = "#C34421", icon = "play", icon_color = "#FFFFFF", label = "From start", action = { keys = "f5" } },
+  { key = 1, color = "#C13D34", icon = "tabler-filled:player-skip-forward", icon_color = "#FFFFFF", label = "From here", action = { keys = "shift+f5" } },
+  { key = 2, color = "#BE3843", icon = "tabler:device-desktop-analytics", icon_color = "#FFFFFF", label = "Presenter", action = { keys = "alt+f5" } },
+  { key = 3, color = "#B93350", icon = "tabler-filled:square", icon_color = "#FFFFFF", label = "Black", action = { keys = "b" } },
+  { key = 4, color = "#B4305C", icon = "tabler:square", icon_color = "#FFFFFF", label = "White", action = { keys = "w" } },
+  { key = 5, color = "#C03C37", icon = "tabler-filled:pointer", icon_color = "#FFFFFF", label = "Laser", action = { keys = "ctrl+l" } },
+  { key = 6, color = "#BD3746", icon = "tabler-filled:pencil", icon_color = "#FFFFFF", label = "Pen", action = { keys = "ctrl+p" } },
+  { key = 7, color = "#B83252", icon = "tabler:eraser", icon_color = "#FFFFFF", label = "Erase ink", action = { keys = "e" } },
+  { key = 8, color = "#B22F5E", icon = "tabler-filled:square-plus", icon_color = "#FFFFFF", label = "New slide", action = { keys = "ctrl+m" } },
+  { key = 9, color = "#AC2E69", icon = "stop", icon_color = "#FFFFFF", label = "End show", action = { keys = "esc" } },
 ]
 
 [profiles.dial]

@@ -1,6 +1,7 @@
 # Rust. Source: rustmates.com Rust keybinds.
-# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+# The game's own keys are game hotkeys: each one key, pressed by its place on the keyboard and held a moment.
 # Rust uses Easy Anti-Cheat. No rule against keys sent from other programs was found either way.
+# Save clip, Shot and Record are Windows' own (Game Bar) and work in any game.
 [[profiles]]
 name = "Rust"
 icon = "tabler-filled:tool"
@@ -18,15 +19,14 @@ effect = "static"
 [[profiles.pages]]
 name = "Rust"
 keys = [
-  { key = 0, icon = "tabler:backpack", icon_color = "#FFAB91", label = "Inventory", action = { game_keys = "tab" } },
-  { key = 1, icon = "tabler-filled:message", icon_color = "#FFAB91", label = "Chat", action = { game_keys = "t" } },
-  { key = 2, icon = "terminal", icon_color = "#FFAB91", label = "Console", action = { game_keys = "f1" } },
-  { key = 3, icon = "refresh", icon_color = "#FFAB91", label = "Reload", action = { game_keys = "r" } },
-  { key = 4, icon = "tabler-filled:flag", icon_color = "#FFAB91", label = "Report", action = { game_keys = "f7" } },
-  { key = 5, icon = "tabler-filled:circle-number-1", icon_color = "#FFD54F", label = "Slot 1", action = { game_keys = "1" } },
-  { key = 6, icon = "tabler-filled:circle-number-2", icon_color = "#FFD54F", label = "Slot 2", action = { game_keys = "2" } },
-  { key = 7, icon = "tabler-filled:circle-number-3", icon_color = "#FFD54F", label = "Slot 3", action = { game_keys = "3" } },
-  { key = 8, icon = "tabler-filled:circle-number-4", icon_color = "#FFD54F", label = "Slot 4", action = { game_keys = "4" } },
-  { key = 9, icon = "tabler-filled:circle-number-5", icon_color = "#FFD54F", label = "Slot 5", action = { game_keys = "5" } },
-  { key = 10, icon = "tabler-filled:circle-number-6", icon_color = "#B0BEC5", label = "Slot 6", action = { game_keys = "6" } },
+  { key = 0, color = "#C4422C", icon = "tabler:backpack", icon_color = "#FFFFFF", label = "Inventory", action = { game_keys = "tab" } },
+  { key = 1, color = "#C13C3D", icon = "tabler-filled:message", icon_color = "#FFFFFF", label = "Chat", action = { game_keys = "t" } },
+  { key = 2, color = "#BD374B", icon = "terminal", icon_color = "#FFFFFF", label = "Console", action = { game_keys = "f1" } },
+  { key = 3, color = "#B83357", icon = "tabler-filled:flag", icon_color = "#FFFFFF", label = "Report", action = { game_keys = "f7" } },
+  { key = 4, color = "#B23063", icon = "tabler:history", icon_color = "#FFFFFF", label = "Save clip", action = { keys = "win+alt+g" } },
+  { key = 5, color = "#C03B40", icon = "tabler-filled:camera", icon_color = "#FFFFFF", label = "Shot", action = { keys = "win+alt+prtsc" } },
+  { key = 6, color = "#BC364D", icon = "record", icon_color = "#FFFFFF", label = "Record", action = { keys = "win+alt+r" } },
+  { key = 7, color = "#B7325A", show = "gpu" },
+  { key = 8, color = "#B13065", show = "cpu" },
+  { key = 9, color = "#AA2F70", show = "timer", action = { timer = 60 }, hold = { timer = "stop" } },
 ]

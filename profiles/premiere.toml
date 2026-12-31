@@ -17,16 +17,16 @@ effect = "static"
 [[profiles.pages]]
 name = "Edit"
 keys = [
-  { key = 0, icon = "play", icon_color = "#B39DDB", label = "Play", action = { keys = "space" } },
-  { key = 1, icon = "tabler:brackets-contain-start", icon_color = "#B39DDB", label = "Mark in", action = { keys = "i" } },
-  { key = 2, icon = "tabler:brackets-contain-end", icon_color = "#B39DDB", label = "Mark out", action = { keys = "o" } },
-  { key = 3, icon = "cut", icon_color = "#B39DDB", label = "Add edit", action = { keys = "ctrl+k" } },
-  { key = 4, icon = "tabler:scissors", icon_color = "#B39DDB", label = "Cut all", action = { keys = "ctrl+shift+k" } },
-  { key = 5, icon = "tabler:row-remove", icon_color = "#FFB74D", label = "Ripple delete", action = { keys = "shift+delete" } },
-  { key = 6, icon = "tabler:arrow-bar-to-right", icon_color = "#FFB74D", label = "Extend", action = { keys = "e" } },
-  { key = 7, icon = "tabler:loader", icon_color = "#FFB74D", label = "Render", action = { keys = "enter" } },
-  { key = 8, icon = "save", icon_color = "#FFB74D", label = "Save", action = { keys = "ctrl+s" } },
-  { key = 9, icon = "tabler:file-export", icon_color = "#FFB74D", label = "Export", action = { keys = "ctrl+m" } },
+  { key = 0, color = "#6966C7", icon = "play", icon_color = "#FFFFFF", label = "Play", action = { keys = "space" } },
+  { key = 1, color = "#725FC0", icon = "tabler:brackets-contain-start", icon_color = "#FFFFFF", label = "Mark in", action = { keys = "i" } },
+  { key = 2, color = "#7A58B8", icon = "tabler:brackets-contain-end", icon_color = "#FFFFFF", label = "Mark out", action = { keys = "o" } },
+  { key = 3, color = "#8052AF", icon = "cut", icon_color = "#FFFFFF", label = "Add edit", action = { keys = "ctrl+k" } },
+  { key = 4, color = "#864CA5", icon = "tabler:scissors", icon_color = "#FFFFFF", label = "Cut all", action = { keys = "ctrl+shift+k" } },
+  { key = 5, color = "#745EBF", icon = "tabler:row-remove", icon_color = "#FFFFFF", label = "Ripple", action = { keys = "shift+delete" } },
+  { key = 6, color = "#7B57B6", icon = "tabler:arrow-bar-to-right", icon_color = "#FFFFFF", label = "Extend", action = { keys = "e" } },
+  { key = 7, color = "#8251AD", icon = "tabler:loader", icon_color = "#FFFFFF", label = "Render", action = { keys = "enter" } },
+  { key = 8, color = "#874BA3", icon = "save", icon_color = "#FFFFFF", label = "Save", action = { keys = "ctrl+s" } },
+  { key = 9, color = "#8C4598", icon = "tabler:file-export", icon_color = "#FFFFFF", label = "Export", action = { keys = "ctrl+m" } },
 ]
 
 [profiles.dial]

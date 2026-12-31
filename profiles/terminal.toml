@@ -7,7 +7,7 @@ apps = ["windowsterminal"]
 
 [profiles.keypad]
 key_color = "#0C0C0C"
-text_color = "#CCCCCC"
+text_color = "#F1F3F7"
 
 [profiles.lighting]
 color = "#3A96DD"
@@ -16,16 +16,16 @@ effect = "static"
 [[profiles.pages]]
 name = "Terminal"
 keys = [
-  { key = 0, icon = "tabler-filled:square-plus", icon_color = "#61D6D6", label = "New tab", action = { keys = "ctrl+shift+t" } },
-  { key = 1, icon = "tabler-filled:app-window", icon_color = "#61D6D6", label = "New window", action = { keys = "ctrl+shift+n" } },
-  { key = 2, icon = "tabler-filled:chevron-down", icon_color = "#61D6D6", label = "Profiles", action = { keys = "ctrl+shift+space" } },
-  { key = 3, icon = "search", icon_color = "#61D6D6", label = "Find", action = { keys = "ctrl+shift+f" } },
-  { key = 4, icon = "settings", icon_color = "#61D6D6", label = "Settings", action = { keys = "ctrl+," } },
-  { key = 5, icon = "tabler-filled:layout-columns", icon_color = "#E07AD2", label = "Split", action = { keys = "alt+shift+d" } },
-  { key = 6, icon = "tabler-filled:layout-rows", icon_color = "#E07AD2", label = "Split down", action = { keys = "alt+shift+-" } },
-  { key = 7, icon = "tabler-filled:layout-sidebar-right", icon_color = "#E07AD2", label = "Split right", action = { keys = "alt+shift+plus" } },
-  { key = 8, icon = "tabler-filled:square-x", icon_color = "#E07AD2", label = "Close pane", action = { keys = "ctrl+shift+w" } },
-  { key = 9, icon = "fullscreen", icon_color = "#E07AD2", label = "Full screen", action = { keys = "f11" } },
+  { key = 0, color = "#137ABF", icon = "tabler-filled:square-plus", icon_color = "#FFFFFF", label = "New tab", action = { keys = "ctrl+shift+t" } },
+  { key = 1, color = "#2E73BF", icon = "tabler-filled:app-window", icon_color = "#FFFFFF", label = "Window", action = { keys = "ctrl+shift+n" } },
+  { key = 2, color = "#3F6CBD", icon = "tabler-filled:chevron-down", icon_color = "#FFFFFF", label = "Profiles", action = { keys = "ctrl+shift+space" } },
+  { key = 3, color = "#4B66BB", icon = "search", icon_color = "#FFFFFF", label = "Find", action = { keys = "ctrl+shift+f" } },
+  { key = 4, color = "#565FB7", icon = "settings", icon_color = "#FFFFFF", label = "Settings", action = { keys = "ctrl+," } },
+  { key = 5, color = "#3272BF", icon = "tabler-filled:layout-columns", icon_color = "#FFFFFF", label = "Split", action = { keys = "alt+shift+d" } },
+  { key = 6, color = "#416BBD", icon = "tabler-filled:layout-rows", icon_color = "#FFFFFF", label = "Split down", action = { keys = "alt+shift+-" } },
+  { key = 7, color = "#4E64BA", icon = "tabler-filled:layout-sidebar-right", icon_color = "#FFFFFF", label = "Split right", action = { keys = "alt+shift+plus" } },
+  { key = 8, color = "#585EB6", icon = "tabler-filled:square-x", icon_color = "#FFFFFF", label = "Close pane", action = { keys = "ctrl+shift+w" } },
+  { key = 9, color = "#6157B0", icon = "fullscreen", icon_color = "#FFFFFF", label = "Full screen", action = { keys = "f11" } },
 ]
 
 [profiles.dial]

@@ -16,16 +16,16 @@ effect = "static"
 [[profiles.pages]]
 name = "Notes"
 keys = [
-  { key = 0, icon = "tabler-filled:file-plus", icon_color = "#CE93D8", label = "New page", action = { keys = "ctrl+n" } },
-  { key = 1, icon = "tabler-filled:square-check", icon_color = "#CE93D8", label = "To do", action = { keys = "ctrl+1" } },
-  { key = 2, icon = "tabler-filled:star", icon_color = "#CE93D8", label = "Important", action = { keys = "ctrl+2" } },
-  { key = 3, icon = "tabler-filled:highlight", icon_color = "#CE93D8", label = "Highlight", action = { keys = "ctrl+alt+h" } },
-  { key = 4, icon = "tabler:h-1", icon_color = "#CE93D8", label = "Heading", action = { keys = "ctrl+alt+1" } },
-  { key = 5, icon = "tabler-filled:list", icon_color = "#FFE082", label = "Bullets", action = { keys = "ctrl+." } },
-  { key = 6, icon = "tabler:list-numbers", icon_color = "#FFE082", label = "Numbers", action = { keys = "ctrl+/" } },
-  { key = 7, icon = "tabler-filled:calendar", icon_color = "#FFE082", label = "Date", action = { keys = "alt+shift+d" } },
-  { key = 8, icon = "tabler-filled:link", icon_color = "#FFE082", label = "Link", action = { keys = "ctrl+k" } },
-  { key = 9, icon = "search", icon_color = "#FFE082", label = "Search", action = { keys = "ctrl+e" } },
+  { key = 0, color = "#8E53C1", icon = "tabler-filled:file-plus", icon_color = "#FFFFFF", label = "New page", action = { keys = "ctrl+n" } },
+  { key = 1, color = "#954CB5", icon = "tabler-filled:square-check", icon_color = "#FFFFFF", label = "To do", action = { keys = "ctrl+1" } },
+  { key = 2, color = "#9B45A9", icon = "tabler-filled:star", icon_color = "#FFFFFF", label = "Important", action = { keys = "ctrl+2" } },
+  { key = 3, color = "#9F3F9B", icon = "tabler-filled:highlight", icon_color = "#FFFFFF", label = "Highlight", action = { keys = "ctrl+alt+h" } },
+  { key = 4, color = "#A3388C", icon = "tabler:h-1", icon_color = "#FFFFFF", label = "Heading", action = { keys = "ctrl+alt+1" } },
+  { key = 5, color = "#964BB3", icon = "tabler-filled:list", icon_color = "#FFFFFF", label = "Bullets", action = { keys = "ctrl+." } },
+  { key = 6, color = "#9C44A6", icon = "tabler:list-numbers", icon_color = "#FFFFFF", label = "Numbers", action = { keys = "ctrl+/" } },
+  { key = 7, color = "#A03D98", icon = "tabler-filled:calendar", icon_color = "#FFFFFF", label = "Date", action = { keys = "alt+shift+d" } },
+  { key = 8, color = "#A33789", icon = "tabler-filled:link", icon_color = "#FFFFFF", label = "Link", action = { keys = "ctrl+k" } },
+  { key = 9, color = "#A6317A", icon = "search", icon_color = "#FFFFFF", label = "Search", action = { keys = "ctrl+e" } },
 ]
 
 [profiles.dial]

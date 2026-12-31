@@ -10,19 +10,19 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const app = process.argv[2];
 if (!app) throw new Error('Which folder is MisterHUB in? node tools/check.mjs <folder>');
 
-// The icons the app has: its built-in names, and the version of Tabler Icons it downloads.
-const src = readFileSync(join(app, 'crates/misterhub-daemon/src/icons.rs'), 'utf8');
-const builtIn = new Set([...src.matchAll(/\bc\(\s*"([a-z0-9-]+)"/g)].map((m) => m[1]));
-const url = /TABLER_URL: &str = "([^"]+)"/.exec(src)?.[1];
-if (builtIn.size < 20 || !url) throw new Error("Can't read the icon names in MisterHUB's icons.rs");
-const pack = async (css) => {
-  const r = await fetch(url + css);
-  if (!r.ok) throw new Error(`${url + css}: HTTP ${r.status}`);
-  return new Set([...(await r.text()).matchAll(/\.ti-([a-z0-9-]+):+before/g)].map((m) => m[1]));
-};
+// The icons the app has: its built-in names, and Tabler Icons, which it has built in.
+const src = join(app, 'crates/misterhub-daemon/src');
+const builtIn = new Set(
+  [...readFileSync(join(src, 'icons.rs'), 'utf8').matchAll(/\bc\(\s*"([a-z0-9-]+)"/g)].map((m) => m[1]),
+);
+if (builtIn.size < 20) throw new Error("Can't read the icon names in MisterHUB's icons.rs");
+const pack = (css) =>
+  new Set(
+    [...readFileSync(join(src, 'icons/tabler', css), 'utf8').matchAll(/\.ti-([a-z0-9-]+):+before/g)].map((m) => m[1]),
+  );
 const packs = {
-  tabler: await pack('dist/tabler-icons.min.css'),
-  'tabler-filled': await pack('dist/tabler-icons-filled.min.css'),
+  tabler: pack('tabler-icons.min.css'),
+  'tabler-filled': pack('tabler-icons-filled.min.css'),
 };
 
 // The key names in MisterHUB's parse_combo and special_key (Windows).

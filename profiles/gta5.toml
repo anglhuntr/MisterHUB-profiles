@@ -17,15 +17,15 @@ effect = "static"
 [[profiles.pages]]
 name = "GTA V"
 keys = [
-  { key = 0, icon = "tabler-filled:menu-2", icon_color = "#A5D6A7", label = "Interaction", action = { game_keys = "m" } },
-  { key = 1, icon = "tabler-filled:device-mobile", icon_color = "#A5D6A7", label = "Phone", action = { game_keys = "up" } },
-  { key = 2, icon = "tabler-filled:bolt", icon_color = "#A5D6A7", label = "Ability", action = { game_keys = "capslock" } },
-  { key = 3, icon = "tabler-filled:camera-rotate", icon_color = "#A5D6A7", label = "Camera", action = { game_keys = "v" } },
-  { key = 4, icon = "tabler-filled:bulb", icon_color = "#A5D6A7", label = "Headlights", action = { game_keys = "h" } },
-  { key = 5, icon = "tabler-filled:message", icon_color = "#FFD54F", label = "Chat", action = { game_keys = "t" } },
-  { key = 6, icon = "tabler-filled:messages", icon_color = "#FFD54F", label = "Team chat", action = { game_keys = "y" } },
-  { key = 7, icon = "tabler-filled:player-record", icon_color = "#FFD54F", label = "Record", action = { game_keys = "f1" } },
-  { key = 8, icon = "tabler:history", icon_color = "#FFD54F", label = "Replay", action = { game_keys = "f2" } },
-  { key = 9, icon = "stop", icon_color = "#FFD54F", label = "Stop record", action = { game_keys = "f3" } },
-  { key = 10, icon = "pause", icon_color = "#90CAF9", label = "Pause", action = { game_keys = "p" } },
+  { key = 0, color = "#3A883D", icon = "tabler-filled:menu-2", icon_color = "#FFFFFF", label = "Interaction", action = { game_keys = "m" } },
+  { key = 1, color = "#1C8748", icon = "tabler-filled:device-mobile", icon_color = "#FFFFFF", label = "Phone", action = { game_keys = "up" } },
+  { key = 2, color = "#008652", icon = "tabler-filled:bolt", icon_color = "#FFFFFF", label = "Ability", action = { game_keys = "capslock" } },
+  { key = 3, color = "#00845B", icon = "tabler-filled:camera-rotate", icon_color = "#FFFFFF", label = "Camera", action = { game_keys = "v" } },
+  { key = 4, color = "#008165", icon = "tabler-filled:bulb", icon_color = "#FFFFFF", label = "Headlights", action = { game_keys = "h" } },
+  { key = 5, color = "#13874A", icon = "tabler-filled:message", icon_color = "#FFFFFF", label = "Chat", action = { game_keys = "t" } },
+  { key = 6, color = "#008554", icon = "tabler-filled:messages", icon_color = "#FFFFFF", label = "Team chat", action = { game_keys = "y" } },
+  { key = 7, color = "#00835D", icon = "tabler-filled:player-record", icon_color = "#FFFFFF", label = "Record", action = { game_keys = "f1" } },
+  { key = 8, color = "#008166", icon = "tabler:history", icon_color = "#FFFFFF", label = "Replay", action = { game_keys = "f2" } },
+  { key = 9, color = "#007E6F", icon = "stop", icon_color = "#FFFFFF", label = "Stop record", action = { game_keys = "f3" } },
+  { key = 10, color = "#008556", icon = "pause", icon_color = "#FFFFFF", label = "Pause", action = { game_keys = "p" } },
 ]

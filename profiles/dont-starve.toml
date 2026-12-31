@@ -1,5 +1,6 @@
 # Don't Starve Together. Source: Don't Starve Wiki, Controls (single-player).
-# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+# The game's own keys are game hotkeys: each one key, pressed by its place on the keyboard and held a moment.
+# Save clip, Shot and Record are Windows' own (Game Bar) and work in any game.
 [[profiles]]
 name = "Don't Starve Together"
 icon = "tabler-filled:flame"
@@ -11,22 +12,22 @@ key_color = "#0E0E0E"
 text_color = "#EEEEEE"
 
 [profiles.lighting]
-color = "#8D6E63"
+color = "#C44E22"
 effect = "static"
 
 [[profiles.pages]]
 name = "Don't Starve Together"
 keys = [
-  { key = 0, icon = "tabler-filled:map", icon_color = "#BCAAA4", label = "Map", action = { game_keys = "tab" } },
-  { key = 1, icon = "tabler:sword", icon_color = "#BCAAA4", label = "Attack", action = { game_keys = "f" } },
-  { key = 2, icon = "tabler:hand-finger", icon_color = "#BCAAA4", label = "Action", action = { game_keys = "space" } },
-  { key = 3, icon = "pause", icon_color = "#BCAAA4", label = "Pause", action = { game_keys = "esc" } },
-  { key = 4, icon = "tabler-filled:square-rounded-number-1", icon_color = "#FFCC80", label = "Slot 1", action = { game_keys = "1" } },
-  { key = 5, icon = "tabler-filled:square-rounded-number-2", icon_color = "#FFCC80", label = "Slot 2", action = { game_keys = "2" } },
-  { key = 6, icon = "tabler-filled:square-rounded-number-3", icon_color = "#FFCC80", label = "Slot 3", action = { game_keys = "3" } },
-  { key = 7, icon = "tabler-filled:square-rounded-number-4", icon_color = "#FFCC80", label = "Slot 4", action = { game_keys = "4" } },
-  { key = 8, icon = "tabler-filled:square-rounded-number-5", icon_color = "#FFCC80", label = "Slot 5", action = { game_keys = "5" } },
-  { key = 9, icon = "tabler-filled:square-rounded-number-6", icon_color = "#FFCC80", label = "Slot 6", action = { game_keys = "6" } },
+  { key = 0, color = "#C44E22", icon = "tabler-filled:map", icon_color = "#FFFFFF", label = "Map", action = { game_keys = "tab" } },
+  { key = 1, color = "#B74B3B", icon = "pause", icon_color = "#FFFFFF", label = "Pause", action = { game_keys = "esc" } },
+  { key = 2, color = "#AB484C", icon = "tabler:history", icon_color = "#FFFFFF", label = "Save clip", action = { keys = "win+alt+g" } },
+  { key = 3, color = "#9F435A", icon = "tabler-filled:camera", icon_color = "#FFFFFF", label = "Shot", action = { keys = "win+alt+prtsc" } },
+  { key = 4, color = "#933F66", icon = "record", icon_color = "#FFFFFF", label = "Record", action = { keys = "win+alt+r" } },
+  { key = 5, color = "#B54A3F", show = "gpu" },
+  { key = 6, color = "#A8474F", show = "cpu" },
+  { key = 7, color = "#9C435D", show = "timer", action = { timer = 60 }, hold = { timer = "stop" } },
+  { key = 8, color = "#903E68", show = "ram" },
+  { key = 9, color = "#853772", show = "net_down" },
 ]
 
 [profiles.dial]

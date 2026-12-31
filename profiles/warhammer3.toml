@@ -17,14 +17,14 @@ effect = "static"
 [[profiles.pages]]
 name = "Total War: Warhammer III"
 keys = [
-  { key = 0, icon = "tabler-filled:player-skip-forward", icon_color = "#EF9A9A", label = "End turn", action = { game_keys = "enter" } },
-  { key = 1, icon = "tabler-filled:player-track-next", icon_color = "#EF9A9A", label = "Skip warnings", action = { game_keys = "shift+enter" } },
-  { key = 2, icon = "tabler-filled:map", icon_color = "#EF9A9A", label = "Strategic map", action = { game_keys = "tab" } },
-  { key = 3, icon = "tabler-filled:coin", icon_color = "#EF9A9A", label = "Finance", action = { game_keys = "-" } },
-  { key = 4, icon = "tabler-filled:building-castle", icon_color = "#EF9A9A", label = "Buildings", action = { game_keys = "3" } },
-  { key = 5, icon = "tabler:user-plus", icon_color = "#FFD54F", label = "Recruit", action = { game_keys = "4" } },
-  { key = 6, icon = "tabler:spy", icon_color = "#FFD54F", label = "Agents", action = { game_keys = "5" } },
-  { key = 7, icon = "forward", icon_color = "#FFD54F", label = "Next", action = { game_keys = "shift+." } },
-  { key = 8, icon = "save", icon_color = "#FFD54F", label = "Quick save", action = { game_keys = "ctrl+s" } },
-  { key = 9, icon = "upload", icon_color = "#FFD54F", label = "Quick load", action = { game_keys = "ctrl+l" } },
+  { key = 0, color = "#C44038", icon = "tabler-filled:player-skip-forward", icon_color = "#FFFFFF", label = "End turn", action = { game_keys = "enter" } },
+  { key = 1, color = "#C13B47", icon = "tabler-filled:player-track-next", icon_color = "#FFFFFF", label = "Skip", action = { game_keys = "shift+enter" } },
+  { key = 2, color = "#BC3654", icon = "tabler-filled:map", icon_color = "#FFFFFF", label = "Map", action = { game_keys = "tab" } },
+  { key = 3, color = "#B73360", icon = "tabler-filled:coin", icon_color = "#FFFFFF", label = "Finance", action = { game_keys = "-" } },
+  { key = 4, color = "#B0316B", icon = "tabler-filled:building-castle", icon_color = "#FFFFFF", label = "Buildings", action = { game_keys = "3" } },
+  { key = 5, color = "#C03A49", icon = "tabler:user-plus", icon_color = "#FFFFFF", label = "Recruit", action = { game_keys = "4" } },
+  { key = 6, color = "#BB3656", icon = "tabler:spy", icon_color = "#FFFFFF", label = "Agents", action = { game_keys = "5" } },
+  { key = 7, color = "#B53362", icon = "forward", icon_color = "#FFFFFF", label = "Next", action = { game_keys = "shift+." } },
+  { key = 8, color = "#AF316D", icon = "save", icon_color = "#FFFFFF", label = "Quick save", action = { game_keys = "ctrl+s" } },
+  { key = 9, color = "#A73077", icon = "upload", icon_color = "#FFFFFF", label = "Quick load", action = { game_keys = "ctrl+l" } },
 ]

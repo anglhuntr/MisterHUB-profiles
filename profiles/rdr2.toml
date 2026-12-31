@@ -1,5 +1,6 @@
 # Red Dead Redemption 2. Source: mejoress.com RDR2 keyboard controls.
-# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+# The game's own keys are game hotkeys: each one key, pressed by its place on the keyboard and held a moment.
+# Save clip, Shot and Record are Windows' own (Game Bar) and work in any game.
 [[profiles]]
 name = "Red Dead Redemption 2"
 icon = "tabler:horse"
@@ -17,12 +18,14 @@ effect = "static"
 [[profiles.pages]]
 name = "Red Dead Redemption 2"
 keys = [
-  { key = 0, icon = "tabler-filled:map", icon_color = "#EF9A9A", label = "Map", action = { game_keys = "m" } },
-  { key = 1, icon = "tabler:backpack", icon_color = "#EF9A9A", label = "Satchel", action = { game_keys = "b" } },
-  { key = 2, icon = "tabler:notebook", icon_color = "#EF9A9A", label = "Journal", action = { game_keys = "j" } },
-  { key = 3, icon = "tabler-filled:user", icon_color = "#EF9A9A", label = "Player menu", action = { game_keys = "l" } },
-  { key = 4, icon = "tabler:speakerphone", icon_color = "#EF9A9A", label = "Whistle", action = { game_keys = "h" } },
-  { key = 5, icon = "tabler:circle-dashed", icon_color = "#FFCC80", label = "Item wheel", action = { game_keys = "f4" } },
-  { key = 6, icon = "tabler-filled:camera", icon_color = "#FFCC80", label = "Photo mode", action = { game_keys = "f6" } },
-  { key = 7, icon = "pause", icon_color = "#FFCC80", label = "Pause", action = { game_keys = "p" } },
+  { key = 0, color = "#C44038", icon = "tabler-filled:map", icon_color = "#FFFFFF", label = "Map", action = { game_keys = "m" } },
+  { key = 1, color = "#C13B47", icon = "tabler:backpack", icon_color = "#FFFFFF", label = "Satchel", action = { game_keys = "b" } },
+  { key = 2, color = "#BC3654", icon = "tabler:notebook", icon_color = "#FFFFFF", label = "Journal", action = { game_keys = "j" } },
+  { key = 3, color = "#B73360", icon = "tabler-filled:user", icon_color = "#FFFFFF", label = "Player", action = { game_keys = "l" } },
+  { key = 4, color = "#B0316B", icon = "tabler:speakerphone", icon_color = "#FFFFFF", label = "Whistle", action = { game_keys = "h" } },
+  { key = 5, color = "#C03A49", icon = "tabler:circle-dashed", icon_color = "#FFFFFF", label = "Item wheel", action = { game_keys = "f4" } },
+  { key = 6, color = "#BB3656", icon = "tabler-filled:camera", icon_color = "#FFFFFF", label = "Photo", action = { game_keys = "f6" } },
+  { key = 7, color = "#B53362", icon = "pause", icon_color = "#FFFFFF", label = "Pause", action = { game_keys = "p" } },
+  { key = 8, color = "#AF316D", icon = "tabler:history", icon_color = "#FFFFFF", label = "Save clip", action = { keys = "win+alt+g" } },
+  { key = 9, color = "#A73077", icon = "tabler-filled:camera", icon_color = "#FFFFFF", label = "Shot", action = { keys = "win+alt+prtsc" } },
 ]

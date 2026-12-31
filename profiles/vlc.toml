@@ -16,16 +16,16 @@ effect = "static"
 [[profiles.pages]]
 name = "Watch"
 keys = [
-  { key = 0, icon = "play", icon_color = "#FFB74D", label = "Play", action = { keys = "space" } },
-  { key = 1, icon = "stop", icon_color = "#FFB74D", label = "Stop", action = { keys = "s" } },
-  { key = 2, icon = "tabler-filled:player-skip-back", icon_color = "#FFB74D", label = "Previous", action = { keys = "p" } },
-  { key = 3, icon = "tabler-filled:player-skip-forward", icon_color = "#FFB74D", label = "Next", action = { keys = "n" } },
-  { key = 4, icon = "fullscreen", icon_color = "#FFB74D", label = "Full screen", action = { keys = "f" } },
-  { key = 5, icon = "mute", icon_color = "#90CAF9", label = "Mute", action = { keys = "m" } },
-  { key = 6, icon = "tabler:language", icon_color = "#90CAF9", label = "Subtitles", action = { keys = "v" } },
-  { key = 7, icon = "music", icon_color = "#90CAF9", label = "Audio track", action = { keys = "b" } },
-  { key = 8, icon = "tabler-filled:camera", icon_color = "#90CAF9", label = "Snapshot", action = { keys = "shift+s" } },
-  { key = 9, icon = "tabler-filled:player-track-next", icon_color = "#90CAF9", label = "Frame", action = { keys = "e" } },
+  { key = 0, color = "#BB5100", icon = "play", icon_color = "#FFFFFF", label = "Play", action = { keys = "space" } },
+  { key = 1, color = "#BC4900", icon = "stop", icon_color = "#FFFFFF", label = "Stop", action = { keys = "s" } },
+  { key = 2, color = "#BB4100", icon = "tabler-filled:player-skip-back", icon_color = "#FFFFFF", label = "Previous", action = { keys = "p" } },
+  { key = 3, color = "#BA391D", icon = "tabler-filled:player-skip-forward", icon_color = "#FFFFFF", label = "Next", action = { keys = "n" } },
+  { key = 4, color = "#B73331", icon = "fullscreen", icon_color = "#FFFFFF", label = "Full screen", action = { keys = "f" } },
+  { key = 5, color = "#BC4700", icon = "mute", icon_color = "#FFFFFF", label = "Mute", action = { keys = "m" } },
+  { key = 6, color = "#BB3F01", icon = "tabler:language", icon_color = "#FFFFFF", label = "Subtitles", action = { keys = "v" } },
+  { key = 7, color = "#BA3822", icon = "music", icon_color = "#FFFFFF", label = "Audio track", action = { keys = "b" } },
+  { key = 8, color = "#B73134", icon = "tabler-filled:camera", icon_color = "#FFFFFF", label = "Snapshot", action = { keys = "shift+s" } },
+  { key = 9, color = "#B32C42", icon = "tabler-filled:player-track-next", icon_color = "#FFFFFF", label = "Frame", action = { keys = "e" } },
 ]
 
 [profiles.dial]

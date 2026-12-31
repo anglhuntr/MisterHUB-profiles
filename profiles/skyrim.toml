@@ -11,22 +11,21 @@ key_color = "#10141A"
 text_color = "#ECEFF1"
 
 [profiles.lighting]
-color = "#90A4AE"
+color = "#2F74B0"
 effect = "static"
 
 [[profiles.pages]]
 name = "Skyrim"
 keys = [
-  { key = 0, icon = "tabler:notebook", icon_color = "#B0BEC5", label = "Journal", action = { game_keys = "j" } },
-  { key = 1, icon = "tabler-filled:map", icon_color = "#B0BEC5", label = "Map", action = { game_keys = "m" } },
-  { key = 2, icon = "tabler:backpack", icon_color = "#B0BEC5", label = "Inventory", action = { game_keys = "i" } },
-  { key = 3, icon = "tabler-filled:sparkles", icon_color = "#B0BEC5", label = "Magic", action = { game_keys = "p" } },
-  { key = 4, icon = "tabler-filled:star", icon_color = "#B0BEC5", label = "Skills", action = { game_keys = "/" } },
-  { key = 5, icon = "tabler-filled:heart", icon_color = "#FFD54F", label = "Favorites", action = { game_keys = "q" } },
-  { key = 6, icon = "tabler-filled:hourglass", icon_color = "#FFD54F", label = "Wait", action = { game_keys = "t" } },
-  { key = 7, icon = "tabler:sword", icon_color = "#FFD54F", label = "Weapon", action = { game_keys = "r" } },
-  { key = 8, icon = "tabler:speakerphone", icon_color = "#FFD54F", label = "Shout", action = { game_keys = "z" } },
-  { key = 9, icon = "tabler:walk", icon_color = "#FFD54F", label = "Auto-move", action = { game_keys = "c" } },
-  { key = 10, icon = "save", icon_color = "#81D4FA", label = "Quick save", action = { game_keys = "f5" } },
-  { key = 11, icon = "upload", icon_color = "#81D4FA", label = "Quick load", action = { game_keys = "f9" } },
+  { key = 0, color = "#2F74B0", icon = "tabler:notebook", icon_color = "#FFFFFF", label = "Journal", action = { game_keys = "j" } },
+  { key = 1, color = "#3A70B1", icon = "tabler-filled:map", icon_color = "#FFFFFF", label = "Map", action = { game_keys = "m" } },
+  { key = 2, color = "#436BB3", icon = "tabler:backpack", icon_color = "#FFFFFF", label = "Inventory", action = { game_keys = "i" } },
+  { key = 3, color = "#4B66B4", icon = "tabler-filled:sparkles", icon_color = "#FFFFFF", label = "Magic", action = { game_keys = "p" } },
+  { key = 4, color = "#5261B6", icon = "tabler-filled:star", icon_color = "#FFFFFF", label = "Skills", action = { game_keys = "/" } },
+  { key = 5, color = "#3C6FB2", icon = "tabler-filled:heart", icon_color = "#FFFFFF", label = "Favorites", action = { game_keys = "q" } },
+  { key = 6, color = "#456AB3", icon = "tabler-filled:hourglass", icon_color = "#FFFFFF", label = "Wait", action = { game_keys = "t" } },
+  { key = 7, color = "#4C65B5", icon = "tabler:speakerphone", icon_color = "#FFFFFF", label = "Shout", action = { game_keys = "z" } },
+  { key = 8, color = "#5360B6", icon = "tabler:walk", icon_color = "#FFFFFF", label = "Auto-move", action = { game_keys = "c" } },
+  { key = 9, color = "#595BB7", icon = "save", icon_color = "#FFFFFF", label = "Quick save", action = { game_keys = "f5" } },
+  { key = 10, color = "#4769B3", icon = "upload", icon_color = "#FFFFFF", label = "Quick load", action = { game_keys = "f9" } },
 ]

@@ -1,5 +1,6 @@
 # Teamfight Tactics. Source: tentonhammer.com TFT shortcuts (old).
-# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+# The game's own keys are game hotkeys: each one key, pressed by its place on the keyboard and held a moment.
+# Save clip, Shot and Record are Windows' own (Game Bar) and work in any game.
 [[profiles]]
 name = "Teamfight Tactics"
 icon = "tabler-filled:chess"
@@ -17,13 +18,14 @@ effect = "static"
 [[profiles.pages]]
 name = "Teamfight Tactics"
 keys = [
-  { key = 0, icon = "refresh", icon_color = "#FFD54F", label = "Reroll", action = { game_keys = "d" } },
-  { key = 1, icon = "tabler-filled:arrow-big-up-lines", icon_color = "#FFD54F", label = "Buy XP", action = { game_keys = "f" } },
-  { key = 2, icon = "tabler-filled:coin", icon_color = "#FFD54F", label = "Sell", action = { game_keys = "e" } },
-  { key = 3, icon = "tabler:arrows-move", icon_color = "#FFD54F", label = "Move", action = { game_keys = "w" } },
-  { key = 4, icon = "tabler-filled:home", icon_color = "#FFD54F", label = "Home board", action = { game_keys = "space" } },
-  { key = 5, icon = "tabler-filled:mood-happy", icon_color = "#90CAF9", label = "Emote 1", action = { game_keys = "ctrl+1" } },
-  { key = 6, icon = "tabler-filled:mood-angry", icon_color = "#90CAF9", label = "Emote 2", action = { game_keys = "ctrl+2" } },
-  { key = 7, icon = "music", icon_color = "#90CAF9", label = "Emote 3", action = { game_keys = "ctrl+3" } },
-  { key = 8, icon = "tabler-filled:mood-crazy-happy", icon_color = "#90CAF9", label = "Emote 4", action = { game_keys = "ctrl+4" } },
+  { key = 0, color = "#976C00", icon = "refresh", icon_color = "#FFFFFF", label = "Reroll", action = { game_keys = "d" } },
+  { key = 1, color = "#9A6500", icon = "tabler-filled:arrow-big-up-lines", icon_color = "#FFFFFF", label = "Buy XP", action = { game_keys = "f" } },
+  { key = 2, color = "#9D5F00", icon = "tabler-filled:coin", icon_color = "#FFFFFF", label = "Sell", action = { game_keys = "e" } },
+  { key = 3, color = "#9E5806", icon = "tabler:arrows-move", icon_color = "#FFFFFF", label = "Move", action = { game_keys = "w" } },
+  { key = 4, color = "#9F5217", icon = "tabler-filled:home", icon_color = "#FFFFFF", label = "Home", action = { game_keys = "space" } },
+  { key = 5, color = "#9B6400", icon = "tabler-filled:mood-happy", icon_color = "#FFFFFF", label = "Emote 1", action = { game_keys = "ctrl+1" } },
+  { key = 6, color = "#9D5D00", icon = "tabler-filled:mood-angry", icon_color = "#FFFFFF", label = "Emote 2", action = { game_keys = "ctrl+2" } },
+  { key = 7, color = "#9F570A", icon = "music", icon_color = "#FFFFFF", label = "Emote 3", action = { game_keys = "ctrl+3" } },
+  { key = 8, color = "#9F5119", icon = "tabler-filled:mood-crazy-happy", icon_color = "#FFFFFF", label = "Emote 4", action = { game_keys = "ctrl+4" } },
+  { key = 9, color = "#9E4B25", icon = "tabler:history", icon_color = "#FFFFFF", label = "Save clip", action = { keys = "win+alt+g" } },
 ]

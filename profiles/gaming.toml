@@ -1,119 +1,45 @@
 # Gaming, for any game: Windows' Game Bar shortcuts, the mic, how hot the PC runs, and the
-# game's and Discord's volume on the knobs.
+# game's and Discord's volume on the knobs. Save clip keeps the last 30 seconds, with background
+# recording on in Windows' Settings (Gaming, Captures).
 # Source: Microsoft's Xbox Game Bar keyboard shortcuts.
 [[profiles]]
 name = "Gaming"
 icon = "tabler-filled:device-gamepad-2"
+base = "Base"
 
 [profiles.keypad]
-key_color = "#1B1B22"
+key_color = "#1A1416"
+text_color = "#F1F3F7"
 
 [profiles.lighting]
-color = "#E53935"
-effect = "breathing"
+color = "#D32F3F"
+effect = "static"
 
-[[profiles.keys]]
-key = 0
-icon = "mic"
-label = "Mic on"
-color = "#2E7D32"
-action = { mic = "mute" }
-
-[[profiles.keys.looks]]
-when = "mic_muted"
-icon = "mic-off"
-label = "Muted"
-color = "#C62828"
-
-[[profiles.keys]]
-key = 1
-icon = "game"
-label = "Game Bar"
-action = { keys = "win+g" }
-
-[[profiles.keys]]
-key = 2
-icon = "record"
-label = "Record"
-action = { keys = "win+alt+r" }
-
-[[profiles.keys]]
-key = 3
-icon = "video"
-label = "Last 30 s"
-action = { keys = "win+alt+g" }
-
-[[profiles.keys]]
-key = 4
-icon = "screenshot"
-label = "Shot"
-action = { keys = "win+alt+prtsc" }
-
-[[profiles.keys]]
-key = 5
-show = "cpu_temp"
-
-[[profiles.keys]]
-key = 6
-show = "gpu_temp"
-
-[[profiles.keys]]
-key = 7
-show = "cpu"
-
-[[profiles.keys]]
-key = 8
-show = "gpu"
-
-[[profiles.keys]]
-key = 9
-show = "ram"
-
-[[profiles.keys]]
-key = 10
-show = "timer"
-action = { timer = 60 }
-hold = { timer = "stop" }
-
-[[profiles.keys]]
-key = 11
-show = "now_playing"
-action = { media = "play_pause" }
-
-[[profiles.keys]]
-key = 12
-icon = "headphones"
-label = "Output"
-action = { output = "next" }
-
-[[profiles.keys]]
-key = 13
-show = "clock"
-
-[[profiles.keys]]
-key = 14
-icon = "chat"
-label = "Discord"
-app_icon = "Discord"
-action = { run = ["explorer.exe", "discord:"] }
-
-[profiles.dial]
-screen = "volume"
-turn = { volume = 2 }
-press = { media = "mute" }
+[[profiles.pages]]
+name = "Gaming"
+keys = [
+  { key = 0, color = "#D32F3F", icon = "tabler:history", icon_color = "#FFFFFF", label = "Save clip", action = { keys = "win+alt+g" } },
+  { key = 1, color = "#C33A5F", icon = "record", icon_color = "#FFFFFF", label = "Record", action = { keys = "win+alt+r" } },
+  { key = 2, color = "#B33F79", icon = "screenshot", icon_color = "#FFFFFF", label = "Shot", action = { keys = "win+alt+prtsc" } },
+  { key = 3, color = "#A34091", icon = "game", icon_color = "#FFFFFF", label = "Game Bar", action = { keys = "win+g" } },
+  { key = 4, color = "#943DA8", icon = "chat", icon_color = "#FFFFFF", label = "Discord", action = { run = ["explorer.exe", "discord:"] } },
+  { key = 5, color = "#BF3B65", show = "cpu_temp" },
+  { key = 6, color = "#AF3F7E", show = "gpu_temp" },
+  { key = 7, color = "#A04096", show = "cpu" },
+  { key = 8, color = "#913CAD", show = "gpu" },
+  { key = 9, color = "#8234C3", show = "ram" },
+  { key = 11, show = "app_volume", action = { media = "mute" } },
+]
 
 [profiles.knobs.left]
+label = "Game"
 turn = { app_volume = 2 }
 
 [profiles.knobs.middle]
+label = "Discord"
 turn = { app_volume = { app = "discord", step = 2 } }
 
 [profiles.knobs.right]
+label = "Mic"
 turn = { mic = 2 }
 press = { mic = "mute" }
-
-[profiles.wheels.left]
-turn = { volume = 2 }
-
-[profiles.wheels.right]
-turn = { scroll = 1 }

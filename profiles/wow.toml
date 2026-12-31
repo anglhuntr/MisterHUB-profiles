@@ -18,14 +18,14 @@ effect = "static"
 [[profiles.pages]]
 name = "World of Warcraft"
 keys = [
-  { key = 0, icon = "tabler-filled:user", icon_color = "#FFD54F", label = "Character", action = { game_keys = "c" } },
-  { key = 1, icon = "tabler-filled:book", icon_color = "#FFD54F", label = "Spellbook", action = { game_keys = "p" } },
-  { key = 2, icon = "tabler-filled:affiliate", icon_color = "#FFD54F", label = "Talents", action = { game_keys = "n" } },
-  { key = 3, icon = "tabler-filled:map", icon_color = "#FFD54F", label = "Map", action = { game_keys = "m" } },
-  { key = 4, icon = "tabler:backpack", icon_color = "#FFD54F", label = "Bags", action = { game_keys = "b" } },
-  { key = 5, icon = "tabler:packages", icon_color = "#90CAF9", label = "All bags", action = { game_keys = "shift+b" } },
-  { key = 6, icon = "tabler-filled:list-check", icon_color = "#90CAF9", label = "Quests", action = { game_keys = "l" } },
-  { key = 7, icon = "people", icon_color = "#90CAF9", label = "Social", action = { game_keys = "o" } },
-  { key = 8, icon = "tabler-filled:award", icon_color = "#90CAF9", label = "Reputation", action = { game_keys = "u" } },
-  { key = 9, icon = "tabler:swords", icon_color = "#90CAF9", label = "PvP", action = { game_keys = "shift+n" } },
+  { key = 0, color = "#A36600", icon = "tabler-filled:user", icon_color = "#FFFFFF", label = "Character", action = { game_keys = "c" } },
+  { key = 1, color = "#A85D00", icon = "tabler-filled:book", icon_color = "#FFFFFF", label = "Spellbook", action = { game_keys = "p" } },
+  { key = 2, color = "#AC5400", icon = "tabler-filled:affiliate", icon_color = "#FFFFFF", label = "Talents", action = { game_keys = "n" } },
+  { key = 3, color = "#AF4B00", icon = "tabler-filled:map", icon_color = "#FFFFFF", label = "Map", action = { game_keys = "m" } },
+  { key = 4, color = "#B04300", icon = "tabler:backpack", icon_color = "#FFFFFF", label = "Bags", action = { game_keys = "b" } },
+  { key = 5, color = "#A95B00", icon = "tabler:packages", icon_color = "#FFFFFF", label = "All bags", action = { game_keys = "shift+b" } },
+  { key = 6, color = "#AD5300", icon = "tabler-filled:list-check", icon_color = "#FFFFFF", label = "Quests", action = { game_keys = "l" } },
+  { key = 7, color = "#AF4A00", icon = "people", icon_color = "#FFFFFF", label = "Social", action = { game_keys = "o" } },
+  { key = 8, color = "#B04100", icon = "tabler-filled:award", icon_color = "#FFFFFF", label = "Reputation", action = { game_keys = "u" } },
+  { key = 9, color = "#B03900", icon = "tabler:swords", icon_color = "#FFFFFF", label = "PvP", action = { game_keys = "shift+n" } },
 ]

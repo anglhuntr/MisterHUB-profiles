@@ -16,16 +16,16 @@ effect = "static"
 [[profiles.pages]]
 name = "Tools"
 keys = [
-  { key = 0, icon = "tabler:brush", icon_color = "#90CAF9", label = "Brush", action = { keys = "b" } },
-  { key = 1, icon = "tabler:eraser", icon_color = "#90CAF9", label = "Eraser", action = { keys = "e" } },
-  { key = 2, icon = "tabler:marquee-2", icon_color = "#90CAF9", label = "Select", action = { keys = "s" } },
-  { key = 3, icon = "tabler:arrows-move", icon_color = "#90CAF9", label = "Move", action = { keys = "m" } },
-  { key = 4, icon = "tabler:typography", icon_color = "#90CAF9", label = "Text", action = { keys = "t" } },
-  { key = 5, icon = "tabler:bucket", icon_color = "#FFCC80", label = "Fill", action = { keys = "f" } },
-  { key = 6, icon = "tabler:square-off", icon_color = "#FFCC80", label = "Deselect", action = { keys = "ctrl+d" } },
-  { key = 7, icon = "tabler:crop", icon_color = "#FFCC80", label = "Crop", action = { keys = "ctrl+shift+x" } },
-  { key = 8, icon = "tabler:resize", icon_color = "#FFCC80", label = "Resize", action = { keys = "ctrl+r" } },
-  { key = 9, icon = "tabler-filled:square-plus", icon_color = "#FFCC80", label = "New layer", action = { keys = "ctrl+shift+n" } },
+  { key = 0, color = "#3473CA", icon = "tabler:brush", icon_color = "#FFFFFF", label = "Brush", action = { keys = "b" } },
+  { key = 1, color = "#456CC8", icon = "tabler:eraser", icon_color = "#FFFFFF", label = "Eraser", action = { keys = "e" } },
+  { key = 2, color = "#5365C5", icon = "tabler:marquee-2", icon_color = "#FFFFFF", label = "Select", action = { keys = "s" } },
+  { key = 3, color = "#5E5EC0", icon = "tabler:arrows-move", icon_color = "#FFFFFF", label = "Move", action = { keys = "m" } },
+  { key = 4, color = "#6757B9", icon = "tabler:typography", icon_color = "#FFFFFF", label = "Text", action = { keys = "t" } },
+  { key = 5, color = "#486BC7", icon = "tabler:bucket", icon_color = "#FFFFFF", label = "Fill", action = { keys = "f" } },
+  { key = 6, color = "#5564C4", icon = "tabler:square-off", icon_color = "#FFFFFF", label = "Deselect", action = { keys = "ctrl+d" } },
+  { key = 7, color = "#605DBF", icon = "tabler:crop", icon_color = "#FFFFFF", label = "Crop", action = { keys = "ctrl+shift+x" } },
+  { key = 8, color = "#6956B8", icon = "tabler:resize", icon_color = "#FFFFFF", label = "Resize", action = { keys = "ctrl+r" } },
+  { key = 9, color = "#704FB0", icon = "tabler-filled:square-plus", icon_color = "#FFFFFF", label = "New layer", action = { keys = "ctrl+shift+n" } },
 ]
 
 [profiles.dial]

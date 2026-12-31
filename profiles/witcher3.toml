@@ -1,6 +1,7 @@
 # The Witcher 3: Wild Hunt. Sources: CD Projekt Red's PC manual, gosunoob.com and Witcher 3
 # Wiki (Fextralife).
-# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+# The game's own keys are game hotkeys: each one key, pressed by its place on the keyboard and held a moment.
+# Save clip, Shot and Record are Windows' own (Game Bar) and work in any game.
 [[profiles]]
 name = "The Witcher 3"
 icon = "tabler:sword"
@@ -18,14 +19,14 @@ effect = "static"
 [[profiles.pages]]
 name = "The Witcher 3"
 keys = [
-  { key = 0, icon = "tabler-filled:map", icon_color = "#EF9A9A", label = "Map", action = { game_keys = "m" } },
-  { key = 1, icon = "tabler:backpack", icon_color = "#EF9A9A", label = "Inventory", action = { game_keys = "i" } },
-  { key = 2, icon = "tabler:notebook", icon_color = "#EF9A9A", label = "Journal", action = { game_keys = "j" } },
-  { key = 3, icon = "tabler:horse", icon_color = "#EF9A9A", label = "Call horse", action = { game_keys = "x" } },
-  { key = 4, icon = "save", icon_color = "#EF9A9A", label = "Quick save", action = { game_keys = "f5" } },
-  { key = 5, icon = "tabler-filled:menu-2", icon_color = "#FFD54F", label = "Menu", action = { game_keys = "backspace" } },
-  { key = 6, icon = "tabler-filled:user", icon_color = "#FFD54F", label = "Character", action = { game_keys = "k" } },
-  { key = 7, icon = "tabler-filled:book", icon_color = "#FFD54F", label = "Glossary", action = { game_keys = "g" } },
-  { key = 8, icon = "tabler:paw", icon_color = "#FFD54F", label = "Bestiary", action = { game_keys = "b" } },
-  { key = 9, icon = "tabler:bottle", icon_color = "#FFD54F", label = "Use slot 1", action = { game_keys = "r" } },
+  { key = 0, color = "#C44038", icon = "tabler-filled:map", icon_color = "#FFFFFF", label = "Map", action = { game_keys = "m" } },
+  { key = 1, color = "#C13B47", icon = "tabler:backpack", icon_color = "#FFFFFF", label = "Inventory", action = { game_keys = "i" } },
+  { key = 2, color = "#BC3654", icon = "tabler:notebook", icon_color = "#FFFFFF", label = "Journal", action = { game_keys = "j" } },
+  { key = 3, color = "#B73360", icon = "tabler:horse", icon_color = "#FFFFFF", label = "Call horse", action = { game_keys = "x" } },
+  { key = 4, color = "#B0316B", icon = "save", icon_color = "#FFFFFF", label = "Quick save", action = { game_keys = "f5" } },
+  { key = 5, color = "#C03A49", icon = "tabler-filled:menu-2", icon_color = "#FFFFFF", label = "Menu", action = { game_keys = "backspace" } },
+  { key = 6, color = "#BB3656", icon = "tabler-filled:user", icon_color = "#FFFFFF", label = "Character", action = { game_keys = "k" } },
+  { key = 7, color = "#B53362", icon = "tabler-filled:book", icon_color = "#FFFFFF", label = "Glossary", action = { game_keys = "g" } },
+  { key = 8, color = "#AF316D", icon = "tabler:paw", icon_color = "#FFFFFF", label = "Bestiary", action = { game_keys = "b" } },
+  { key = 9, color = "#A73077", icon = "tabler:history", icon_color = "#FFFFFF", label = "Save clip", action = { keys = "win+alt+g" } },
 ]

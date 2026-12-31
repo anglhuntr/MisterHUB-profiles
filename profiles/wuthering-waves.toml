@@ -18,16 +18,16 @@ effect = "static"
 [[profiles.pages]]
 name = "Wuthering Waves"
 keys = [
-  { key = 0, icon = "tabler-filled:menu-2", icon_color = "#80DEEA", label = "Menu", action = { game_keys = "esc" } },
-  { key = 1, icon = "tabler-filled:map", icon_color = "#80DEEA", label = "Map", action = { game_keys = "m" } },
-  { key = 2, icon = "tabler:backpack", icon_color = "#80DEEA", label = "Backpack", action = { game_keys = "b" } },
-  { key = 3, icon = "people", icon_color = "#80DEEA", label = "Resonators", action = { game_keys = "c" } },
-  { key = 4, icon = "tabler-filled:list-check", icon_color = "#80DEEA", label = "Quests", action = { game_keys = "j" } },
-  { key = 5, icon = "tabler:users-group", icon_color = "#FFD54F", label = "Team", action = { game_keys = "l" } },
-  { key = 6, icon = "tabler-filled:mail", icon_color = "#FFD54F", label = "Mail", action = { game_keys = "n" } },
-  { key = 7, icon = "tabler-filled:message", icon_color = "#FFD54F", label = "Chat", action = { game_keys = "enter" } },
-  { key = 8, icon = "tabler-filled:calendar-event", icon_color = "#FFD54F", label = "Events", action = { game_keys = "f1" } },
-  { key = 9, icon = "tabler-filled:book", icon_color = "#FFD54F", label = "Guidebook", action = { game_keys = "f2" } },
-  { key = 10, icon = "tabler-filled:star", icon_color = "#CE93D8", label = "Convene", action = { game_keys = "f3" } },
-  { key = 11, icon = "tabler:microphone-2", icon_color = "#CE93D8", label = "Podcast", action = { game_keys = "f4" } },
+  { key = 0, color = "#00879B", icon = "tabler-filled:menu-2", icon_color = "#FFFFFF", label = "Menu", action = { game_keys = "esc" } },
+  { key = 1, color = "#00829F", icon = "tabler-filled:map", icon_color = "#FFFFFF", label = "Map", action = { game_keys = "m" } },
+  { key = 2, color = "#007DA4", icon = "tabler:backpack", icon_color = "#FFFFFF", label = "Backpack", action = { game_keys = "b" } },
+  { key = 3, color = "#0077A7", icon = "people", icon_color = "#FFFFFF", label = "Resonators", action = { game_keys = "c" } },
+  { key = 4, color = "#0071A9", icon = "tabler-filled:list-check", icon_color = "#FFFFFF", label = "Quests", action = { game_keys = "j" } },
+  { key = 5, color = "#0081A0", icon = "tabler:users-group", icon_color = "#FFFFFF", label = "Team", action = { game_keys = "l" } },
+  { key = 6, color = "#007CA4", icon = "tabler-filled:mail", icon_color = "#FFFFFF", label = "Mail", action = { game_keys = "n" } },
+  { key = 7, color = "#0076A7", icon = "tabler-filled:message", icon_color = "#FFFFFF", label = "Chat", action = { game_keys = "enter" } },
+  { key = 8, color = "#0070A9", icon = "tabler-filled:calendar-event", icon_color = "#FFFFFF", label = "Events", action = { game_keys = "f1" } },
+  { key = 9, color = "#1A6AA9", icon = "tabler-filled:book", icon_color = "#FFFFFF", label = "Guidebook", action = { game_keys = "f2" } },
+  { key = 10, color = "#007BA5", icon = "tabler-filled:star", icon_color = "#FFFFFF", label = "Convene", action = { game_keys = "f3" } },
+  { key = 11, color = "#0075A7", icon = "tabler:microphone-2", icon_color = "#FFFFFF", label = "Podcast", action = { game_keys = "f4" } },
 ]

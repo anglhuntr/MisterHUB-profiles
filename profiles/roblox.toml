@@ -1,5 +1,6 @@
 # Roblox. Source: techdows.com Roblox controls guide.
-# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+# The game's own keys are game hotkeys: each one key, pressed by its place on the keyboard and held a moment.
+# Save clip, Shot and Record are Windows' own (Game Bar) and work in any game.
 [[profiles]]
 name = "Roblox"
 icon = "tabler:cube"
@@ -17,13 +18,14 @@ effect = "static"
 [[profiles.pages]]
 name = "Roblox"
 keys = [
-  { key = 0, icon = "tabler-filled:menu-2", icon_color = "#EF9A9A", label = "Menu", action = { game_keys = "esc" } },
-  { key = 1, icon = "tabler-filled:message", icon_color = "#EF9A9A", label = "Chat", action = { game_keys = "/" } },
-  { key = 2, icon = "people", icon_color = "#EF9A9A", label = "Players", action = { game_keys = "tab" } },
-  { key = 3, icon = "tabler:backpack", icon_color = "#EF9A9A", label = "Backpack", action = { game_keys = "`" } },
-  { key = 4, icon = "down", icon_color = "#EF9A9A", label = "Drop tool", action = { game_keys = "backspace" } },
-  { key = 5, icon = "terminal", icon_color = "#90CAF9", label = "Dev console", action = { game_keys = "f9" } },
-  { key = 6, icon = "fullscreen", icon_color = "#90CAF9", label = "Fullscreen", action = { game_keys = "f11" } },
-  { key = 7, icon = "tabler-filled:video", icon_color = "#90CAF9", label = "Record", action = { game_keys = "f12" } },
-  { key = 8, icon = "tabler-filled:camera", icon_color = "#90CAF9", label = "Screenshot", action = { game_keys = "printscreen" } },
+  { key = 0, color = "#C44134", icon = "tabler-filled:menu-2", icon_color = "#FFFFFF", label = "Menu", action = { game_keys = "esc" } },
+  { key = 1, color = "#C13B43", icon = "tabler-filled:message", icon_color = "#FFFFFF", label = "Chat", action = { game_keys = "/" } },
+  { key = 2, color = "#BD3650", icon = "people", icon_color = "#FFFFFF", label = "Players", action = { game_keys = "tab" } },
+  { key = 3, color = "#B7335D", icon = "tabler:backpack", icon_color = "#FFFFFF", label = "Backpack", action = { game_keys = "`" } },
+  { key = 4, color = "#B13168", icon = "down", icon_color = "#FFFFFF", label = "Drop tool", action = { game_keys = "backspace" } },
+  { key = 5, color = "#C03A46", icon = "terminal", icon_color = "#FFFFFF", label = "Dev console", action = { game_keys = "f9" } },
+  { key = 6, color = "#BC3653", icon = "fullscreen", icon_color = "#FFFFFF", label = "Fullscreen", action = { game_keys = "f11" } },
+  { key = 7, color = "#B6335F", icon = "tabler-filled:video", icon_color = "#FFFFFF", label = "Record", action = { game_keys = "f12" } },
+  { key = 8, color = "#AF316A", icon = "tabler-filled:camera", icon_color = "#FFFFFF", label = "Screenshot", action = { game_keys = "printscreen" } },
+  { key = 9, color = "#A83075", icon = "tabler:history", icon_color = "#FFFFFF", label = "Save clip", action = { keys = "win+alt+g" } },
 ]

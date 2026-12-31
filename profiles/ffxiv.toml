@@ -1,6 +1,7 @@
 # Final Fantasy XIV Online. Source: Console Games Wiki, FFXIV Controls.
-# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+# The game's own keys are game hotkeys: each one key, pressed by its place on the keyboard and held a moment.
 # The User Agreement bans automation software, so every key here is one key press.
+# Save clip, Shot and Record are Windows' own (Game Bar) and work in any game.
 [[profiles]]
 name = "Final Fantasy XIV"
 icon = "tabler:crystal-ball"
@@ -18,13 +19,14 @@ effect = "static"
 [[profiles.pages]]
 name = "Final Fantasy XIV"
 keys = [
-  { key = 0, icon = "tabler-filled:user", icon_color = "#9FA8DA", label = "Character", action = { game_keys = "c" } },
-  { key = 1, icon = "tabler-filled:shield", icon_color = "#9FA8DA", label = "Armoury", action = { game_keys = "ctrl+i" } },
-  { key = 2, icon = "tabler:backpack", icon_color = "#9FA8DA", label = "Inventory", action = { game_keys = "i" } },
-  { key = 3, icon = "tabler-filled:map", icon_color = "#9FA8DA", label = "Map", action = { game_keys = "m" } },
-  { key = 4, icon = "tabler:notebook", icon_color = "#9FA8DA", label = "Journal", action = { game_keys = "j" } },
-  { key = 5, icon = "search", icon_color = "#FFD54F", label = "Duty Finder", action = { game_keys = "u" } },
-  { key = 6, icon = "tabler:walk", icon_color = "#FFD54F", label = "Autorun", action = { game_keys = "r" } },
-  { key = 7, icon = "settings", icon_color = "#FFD54F", label = "Settings", action = { game_keys = "ctrl+k" } },
-  { key = 8, icon = "tabler-filled:camera", icon_color = "#FFD54F", label = "Screenshot", action = { game_keys = "printscreen" } },
+  { key = 0, color = "#5D6CC1", icon = "tabler-filled:user", icon_color = "#FFFFFF", label = "Character", action = { game_keys = "c" } },
+  { key = 1, color = "#6666BC", icon = "tabler-filled:shield", icon_color = "#FFFFFF", label = "Armoury", action = { game_keys = "ctrl+i" } },
+  { key = 2, color = "#6E5FB6", icon = "tabler:backpack", icon_color = "#FFFFFF", label = "Inventory", action = { game_keys = "i" } },
+  { key = 3, color = "#7559AF", icon = "tabler-filled:map", icon_color = "#FFFFFF", label = "Map", action = { game_keys = "m" } },
+  { key = 4, color = "#7B53A7", icon = "tabler:notebook", icon_color = "#FFFFFF", label = "Journal", action = { game_keys = "j" } },
+  { key = 5, color = "#6864BB", icon = "search", icon_color = "#FFFFFF", label = "Duty Finder", action = { game_keys = "u" } },
+  { key = 6, color = "#6F5EB5", icon = "tabler:walk", icon_color = "#FFFFFF", label = "Autorun", action = { game_keys = "r" } },
+  { key = 7, color = "#7658AD", icon = "settings", icon_color = "#FFFFFF", label = "Settings", action = { game_keys = "ctrl+k" } },
+  { key = 8, color = "#7C52A5", icon = "tabler-filled:camera", icon_color = "#FFFFFF", label = "Screenshot", action = { game_keys = "printscreen" } },
+  { key = 9, color = "#814C9B", icon = "tabler:history", icon_color = "#FFFFFF", label = "Save clip", action = { keys = "win+alt+g" } },
 ]

@@ -1,5 +1,6 @@
 # Stardew Valley. Source: the Stardew Valley Wiki, Controls.
-# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+# The game's own keys are game hotkeys: each one key, pressed by its place on the keyboard and held a moment.
+# Save clip, Shot and Record are Windows' own (Game Bar) and work in any game.
 [[profiles]]
 name = "Stardew Valley"
 icon = "tabler:plant"
@@ -17,13 +18,14 @@ effect = "static"
 [[profiles.pages]]
 name = "Stardew Valley"
 keys = [
-  { key = 0, icon = "tabler:notebook", icon_color = "#AED581", label = "Journal", action = { game_keys = "f" } },
-  { key = 1, icon = "tabler-filled:map", icon_color = "#AED581", label = "Map", action = { game_keys = "m" } },
-  { key = 2, icon = "tabler-filled:message", icon_color = "#AED581", label = "Chat", action = { game_keys = "t" } },
-  { key = 3, icon = "tabler-filled:mood-happy", icon_color = "#AED581", label = "Emotes", action = { game_keys = "y" } },
-  { key = 4, icon = "tabler-filled:menu-2", icon_color = "#AED581", label = "Menu", action = { game_keys = "esc" } },
-  { key = 5, icon = "tabler-filled:tool", icon_color = "#FFE082", label = "Use tool", action = { game_keys = "c" } },
-  { key = 6, icon = "tabler:hand-finger", icon_color = "#FFE082", label = "Action", action = { game_keys = "x" } },
-  { key = 7, icon = "tabler:switch-horizontal", icon_color = "#FFE082", label = "Toolbar", action = { game_keys = "tab" } },
-  { key = 8, icon = "tabler-filled:camera", icon_color = "#FFE082", label = "Screenshot", action = { game_keys = "f4" } },
+  { key = 0, color = "#528600", icon = "tabler:notebook", icon_color = "#FFFFFF", label = "Journal", action = { game_keys = "f" } },
+  { key = 1, color = "#3A861F", icon = "tabler-filled:map", icon_color = "#FFFFFF", label = "Map", action = { game_keys = "m" } },
+  { key = 2, color = "#138631", icon = "tabler-filled:message", icon_color = "#FFFFFF", label = "Chat", action = { game_keys = "t" } },
+  { key = 3, color = "#00853F", icon = "tabler-filled:mood-happy", icon_color = "#FFFFFF", label = "Emotes", action = { game_keys = "y" } },
+  { key = 4, color = "#00834C", icon = "tabler-filled:menu-2", icon_color = "#FFFFFF", label = "Menu", action = { game_keys = "esc" } },
+  { key = 5, color = "#348623", icon = "tabler:switch-horizontal", icon_color = "#FFFFFF", label = "Toolbar", action = { game_keys = "tab" } },
+  { key = 6, color = "#018534", icon = "tabler-filled:camera", icon_color = "#FFFFFF", label = "Screenshot", action = { game_keys = "f4" } },
+  { key = 7, color = "#008442", icon = "tabler:history", icon_color = "#FFFFFF", label = "Save clip", action = { keys = "win+alt+g" } },
+  { key = 8, color = "#00834F", icon = "record", icon_color = "#FFFFFF", label = "Record", action = { keys = "win+alt+r" } },
+  { key = 9, color = "#00815A", show = "gpu" },
 ]

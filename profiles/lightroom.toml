@@ -17,16 +17,16 @@ effect = "static"
 [[profiles.pages]]
 name = "Cull"
 keys = [
-  { key = 0, icon = "tabler-filled:flag", icon_color = "#81C784", label = "Pick", action = { keys = "p" } },
-  { key = 1, icon = "tabler:flag-off", icon_color = "#E57373", label = "Reject", action = { keys = "x" } },
-  { key = 2, icon = "tabler:flag-question", icon_color = "#B0BEC5", label = "Unflag", action = { keys = "u" } },
-  { key = 3, icon = "tabler-filled:layout-grid", icon_color = "#4FC3F7", label = "Grid", action = { keys = "g" } },
-  { key = 4, icon = "tabler-filled:photo", icon_color = "#4FC3F7", label = "Loupe", action = { keys = "e" } },
-  { key = 5, icon = "tabler-filled:wand", icon_color = "#FFD54F", label = "Auto tone", action = { keys = "ctrl+u" } },
-  { key = 6, icon = "copy", icon_color = "#FFD54F", label = "Copy look", action = { keys = "ctrl+shift+c" } },
-  { key = 7, icon = "tabler-filled:clipboard", icon_color = "#FFD54F", label = "Paste look", action = { keys = "ctrl+shift+v" } },
-  { key = 8, icon = "tabler-filled:adjustments-horizontal", icon_color = "#FFD54F", label = "Develop", action = { keys = "ctrl+alt+2" } },
-  { key = 9, icon = "tabler:file-export", icon_color = "#FFD54F", label = "Export", action = { keys = "ctrl+shift+e" } },
+  { key = 0, color = "#0079CD", icon = "tabler-filled:flag", icon_color = "#FFFFFF", label = "Pick", action = { keys = "p" } },
+  { key = 1, color = "#1472CD", icon = "tabler:flag-off", icon_color = "#FFFFFF", label = "Reject", action = { keys = "x" } },
+  { key = 2, color = "#346ACC", icon = "tabler:flag-question", icon_color = "#FFFFFF", label = "Unflag", action = { keys = "u" } },
+  { key = 3, color = "#4662C9", icon = "tabler-filled:layout-grid", icon_color = "#FFFFFF", label = "Grid", action = { keys = "g" } },
+  { key = 4, color = "#545BC5", icon = "tabler-filled:photo", icon_color = "#FFFFFF", label = "Loupe", action = { keys = "e" } },
+  { key = 5, color = "#1D70CD", icon = "tabler-filled:wand", icon_color = "#FFFFFF", label = "Auto tone", action = { keys = "ctrl+u" } },
+  { key = 6, color = "#3869CC", icon = "copy", icon_color = "#FFFFFF", label = "Copy look", action = { keys = "ctrl+shift+c" } },
+  { key = 7, color = "#4961C9", icon = "tabler-filled:clipboard", icon_color = "#FFFFFF", label = "Paste look", action = { keys = "ctrl+shift+v" } },
+  { key = 8, color = "#5659C4", icon = "tabler-filled:adjustments-horizontal", icon_color = "#FFFFFF", label = "Develop", action = { keys = "ctrl+alt+2" } },
+  { key = 9, color = "#6152BE", icon = "tabler:file-export", icon_color = "#FFFFFF", label = "Export", action = { keys = "ctrl+shift+e" } },
 ]
 
 [profiles.dial]

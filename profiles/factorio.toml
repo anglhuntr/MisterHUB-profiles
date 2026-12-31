@@ -19,72 +19,81 @@ name = "Play"
 
 [[profiles.pages.keys]]
 key = 0
+color = "#AF5D00"
 icon = "tabler-filled:map"
+icon_color = "#FFFFFF"
 label = "Map"
-color = "#FFA726"
-text_color = "#1C1710"
 action = { game_keys = "tab" }
 
 [[profiles.pages.keys]]
 key = 1
+color = "#B25400"
 icon = "tabler-filled:flask"
-icon_color = "#FFA726"
+icon_color = "#FFFFFF"
 label = "Research"
 action = { game_keys = "t" }
 
 [[profiles.pages.keys]]
 key = 2
+color = "#B44C00"
 icon = "tabler:chart-bar"
-icon_color = "#FFA726"
+icon_color = "#FFFFFF"
 label = "Stats"
 action = { game_keys = "p" }
 
 [[profiles.pages.keys]]
 key = 3
+color = "#B44400"
 icon = "tabler:topology-star-3"
-icon_color = "#FFA726"
+icon_color = "#FFFFFF"
 label = "Logistics"
 action = { game_keys = "l" }
 
 [[profiles.pages.keys]]
 key = 4
+color = "#B33C06"
 icon = "tabler-filled:template"
-icon_color = "#FFA726"
+icon_color = "#FFFFFF"
 label = "Blueprints"
 action = { game_keys = "b" }
 
 [[profiles.pages.keys]]
 key = 5
+color = "#B25200"
 icon = "train"
-icon_color = "#8BC34A"
+icon_color = "#FFFFFF"
 label = "Trains"
 action = { game_keys = "o" }
 
 [[profiles.pages.keys]]
 key = 6
+color = "#B44A00"
 icon = "eye"
-icon_color = "#8BC34A"
+icon_color = "#FFFFFF"
 label = "Alt view"
 action = { game_keys = "alt" }
 
 [[profiles.pages.keys]]
 key = 7
+color = "#B44200"
 icon = "robot"
-icon_color = "#8BC34A"
+icon_color = "#FFFFFF"
 label = "Roboport"
 action = { game_keys = "alt+f" }
 
 [[profiles.pages.keys]]
 key = 8
+color = "#B33B0E"
 icon = "tabler:backpack"
-icon_color = "#8BC34A"
+icon_color = "#FFFFFF"
 label = "Character"
 action = { game_keys = "e" }
 
 [[profiles.pages.keys]]
 key = 9
+color = "#B13426"
 icon = "tabler-filled:dots"
-icon_color = "#8BC34A"
+icon_color = "#FFFFFF"
 label = "More"
 action = { page = "next" }
 
@@ -93,71 +102,81 @@ name = "Build"
 
 [[profiles.pages.keys]]
 key = 0
+color = "#AF5D00"
 icon = "tabler-filled:file-plus"
-icon_color = "#FFA726"
+icon_color = "#FFFFFF"
 label = "Blueprint"
 action = { game_keys = "alt+b" }
 
 [[profiles.pages.keys]]
 key = 1
+color = "#B25400"
 icon = "tabler:hammer-off"
-icon_color = "#FFA726"
+icon_color = "#FFFFFF"
 label = "Deconstruct"
 action = { game_keys = "alt+d" }
 
 [[profiles.pages.keys]]
 key = 2
+color = "#B44C00"
 icon = "tabler-filled:arrow-big-up-lines"
-icon_color = "#FFA726"
+icon_color = "#FFFFFF"
 label = "Upgrade"
 action = { game_keys = "alt+u" }
 
 [[profiles.pages.keys]]
 key = 3
+color = "#B44400"
 icon = "undo"
-icon_color = "#FFA726"
+icon_color = "#FFFFFF"
 label = "Undo"
 action = { game_keys = "ctrl+z" }
 
 [[profiles.pages.keys]]
 key = 4
+color = "#B33C06"
 icon = "redo"
-icon_color = "#FFA726"
+icon_color = "#FFFFFF"
 label = "Redo"
 action = { game_keys = "ctrl+y" }
 
 [[profiles.pages.keys]]
 key = 5
+color = "#B25200"
 icon = "search"
-icon_color = "#8BC34A"
+icon_color = "#FFFFFF"
 label = "Search"
 action = { game_keys = "ctrl+f" }
 
 [[profiles.pages.keys]]
 key = 6
+color = "#B44A00"
 icon = "tabler:target-arrow"
-icon_color = "#8BC34A"
+icon_color = "#FFFFFF"
 label = "Artillery"
 action = { game_keys = "alt+t" }
 
 [[profiles.pages.keys]]
 key = 7
+color = "#B44200"
 icon = "tabler-filled:bolt"
-icon_color = "#8BC34A"
+icon_color = "#FFFFFF"
 label = "Discharge"
 action = { game_keys = "alt+y" }
 
 [[profiles.pages.keys]]
 key = 8
+color = "#B33B0E"
 icon = "pause"
-icon_color = "#8BC34A"
+icon_color = "#FFFFFF"
 label = "Pause"
 action = { game_keys = "pause" }
 
 [[profiles.pages.keys]]
 key = 9
+color = "#B13426"
 icon = "tabler:arrow-back-up"
-icon_color = "#8BC34A"
+icon_color = "#FFFFFF"
 label = "Back"
 action = { page = 1 }
 

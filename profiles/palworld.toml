@@ -1,5 +1,6 @@
 # Palworld. Source: shacknews.com Palworld PC keybindings.
-# Every key is a game hotkey: one key, pressed by its place on the keyboard and held a moment.
+# The game's own keys are game hotkeys: each one key, pressed by its place on the keyboard and held a moment.
+# Save clip, Shot and Record are Windows' own (Game Bar) and work in any game.
 [[profiles]]
 name = "Palworld"
 icon = "tabler-filled:paw"
@@ -17,12 +18,14 @@ effect = "static"
 [[profiles.pages]]
 name = "Palworld"
 keys = [
-  { key = 0, icon = "tabler:ball-football", icon_color = "#81D4FA", label = "Throw Sphere", action = { game_keys = "q" } },
-  { key = 1, icon = "tabler-filled:paw", icon_color = "#81D4FA", label = "Summon", action = { game_keys = "e" } },
-  { key = 2, icon = "tabler-filled:sparkles", icon_color = "#81D4FA", label = "Partner skill", action = { game_keys = "f" } },
-  { key = 3, icon = "tabler:switch-horizontal", icon_color = "#81D4FA", label = "Change sphere", action = { game_keys = "2" } },
-  { key = 4, icon = "tabler-filled:message-dots", icon_color = "#81D4FA", label = "Pal commands", action = { game_keys = "4" } },
-  { key = 5, icon = "tabler:rotate-clockwise", icon_color = "#FFD54F", label = "Roll", action = { game_keys = "ctrl" } },
-  { key = 6, icon = "refresh", icon_color = "#FFD54F", label = "Reload", action = { game_keys = "r" } },
-  { key = 7, icon = "down", icon_color = "#FFD54F", label = "Crouch", action = { game_keys = "c" } },
+  { key = 0, color = "#007FBC", icon = "tabler:ball-football", icon_color = "#FFFFFF", label = "Throw", action = { game_keys = "q" } },
+  { key = 1, color = "#0078BE", icon = "tabler-filled:paw", icon_color = "#FFFFFF", label = "Summon", action = { game_keys = "e" } },
+  { key = 2, color = "#1372BF", icon = "tabler-filled:sparkles", icon_color = "#FFFFFF", label = "Partner skill", action = { game_keys = "f" } },
+  { key = 3, color = "#2F6BBE", icon = "tabler:switch-horizontal", icon_color = "#FFFFFF", label = "Spheres", action = { game_keys = "2" } },
+  { key = 4, color = "#4064BC", icon = "tabler-filled:message-dots", icon_color = "#FFFFFF", label = "Orders", action = { game_keys = "4" } },
+  { key = 5, color = "#0077BE", icon = "tabler:history", icon_color = "#FFFFFF", label = "Save clip", action = { keys = "win+alt+g" } },
+  { key = 6, color = "#1B70BF", icon = "tabler-filled:camera", icon_color = "#FFFFFF", label = "Shot", action = { keys = "win+alt+prtsc" } },
+  { key = 7, color = "#3369BE", icon = "record", icon_color = "#FFFFFF", label = "Record", action = { keys = "win+alt+r" } },
+  { key = 8, color = "#4362BC", show = "gpu" },
+  { key = 9, color = "#4F5CB8", show = "cpu" },
 ]

@@ -19,12 +19,14 @@ effect = "static"
 [[profiles.pages]]
 name = "Honkai: Star Rail"
 keys = [
-  { key = 0, icon = "tabler-filled:menu-2", icon_color = "#B39DDB", label = "Menu", action = { game_keys = "esc" } },
-  { key = 1, icon = "tabler-filled:map", icon_color = "#B39DDB", label = "Map", action = { game_keys = "m" } },
-  { key = 2, icon = "tabler:backpack", icon_color = "#B39DDB", label = "Inventory", action = { game_keys = "b" } },
-  { key = 3, icon = "people", icon_color = "#B39DDB", label = "Characters", action = { game_keys = "c" } },
-  { key = 4, icon = "tabler-filled:list-check", icon_color = "#B39DDB", label = "Missions", action = { game_keys = "j" } },
-  { key = 5, icon = "tabler-filled:apps", icon_color = "#FFD54F", label = "Shortcuts", action = { game_keys = "tab" } },
-  { key = 6, icon = "robot", icon_color = "#FFD54F", label = "Auto battle", action = { game_keys = "v" } },
-  { key = 7, icon = "tabler-filled:help", icon_color = "#FFD54F", label = "Tutorial", action = { game_keys = "g" } },
+  { key = 0, color = "#8060B6", icon = "tabler-filled:menu-2", icon_color = "#FFFFFF", label = "Menu", action = { game_keys = "esc" } },
+  { key = 1, color = "#865AAD", icon = "tabler-filled:map", icon_color = "#FFFFFF", label = "Map", action = { game_keys = "m" } },
+  { key = 2, color = "#8B54A4", icon = "tabler:backpack", icon_color = "#FFFFFF", label = "Inventory", action = { game_keys = "b" } },
+  { key = 3, color = "#8F4F99", icon = "people", icon_color = "#FFFFFF", label = "Characters", action = { game_keys = "c" } },
+  { key = 4, color = "#924A8E", icon = "tabler-filled:list-check", icon_color = "#FFFFFF", label = "Missions", action = { game_keys = "j" } },
+  { key = 5, color = "#8759AB", icon = "tabler-filled:apps", icon_color = "#FFFFFF", label = "Shortcuts", action = { game_keys = "tab" } },
+  { key = 6, color = "#8C53A1", icon = "robot", icon_color = "#FFFFFF", label = "Auto battle", action = { game_keys = "v" } },
+  { key = 7, color = "#904E97", icon = "tabler-filled:help", icon_color = "#FFFFFF", label = "Tutorial", action = { game_keys = "g" } },
+  { key = 8, color = "#93498B", show = "gpu" },
+  { key = 9, color = "#95447F", show = "cpu" },
 ]

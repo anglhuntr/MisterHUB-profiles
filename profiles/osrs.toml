@@ -12,20 +12,20 @@ key_color = "#16120A"
 text_color = "#FFF8E1"
 
 [profiles.lighting]
-color = "#A1887F"
+color = "#B87010"
 effect = "static"
 
 [[profiles.pages]]
 name = "Old School RuneScape"
 keys = [
-  { key = 0, icon = "tabler:swords", icon_color = "#FFCC80", label = "Combat", action = { game_keys = "f1" } },
-  { key = 1, icon = "tabler:chart-bar", icon_color = "#FFCC80", label = "Skills", action = { game_keys = "f2" } },
-  { key = 2, icon = "tabler-filled:list-check", icon_color = "#FFCC80", label = "Quests", action = { game_keys = "f3" } },
-  { key = 3, icon = "tabler-filled:shield", icon_color = "#FFCC80", label = "Equipment", action = { game_keys = "f4" } },
-  { key = 4, icon = "tabler-filled:sparkles", icon_color = "#FFCC80", label = "Prayer", action = { game_keys = "f5" } },
-  { key = 5, icon = "tabler-filled:book", icon_color = "#90CAF9", label = "Spellbook", action = { game_keys = "f6" } },
-  { key = 6, icon = "tabler:backpack", icon_color = "#90CAF9", label = "Inventory", action = { game_keys = "esc" } },
-  { key = 7, icon = "settings", icon_color = "#90CAF9", label = "Settings", action = { game_keys = "f10" } },
-  { key = 8, icon = "tabler-filled:mood-happy", icon_color = "#90CAF9", label = "Emotes", action = { game_keys = "f11" } },
-  { key = 9, icon = "tabler-filled:map", icon_color = "#90CAF9", label = "World map", action = { game_keys = "ctrl+m" } },
+  { key = 0, color = "#B87010", icon = "tabler:swords", icon_color = "#FFFFFF", label = "Combat", action = { game_keys = "f1" } },
+  { key = 1, color = "#B66715", icon = "tabler:chart-bar", icon_color = "#FFFFFF", label = "Skills", action = { game_keys = "f2" } },
+  { key = 2, color = "#B35F18", icon = "tabler-filled:list-check", icon_color = "#FFFFFF", label = "Quests", action = { game_keys = "f3" } },
+  { key = 3, color = "#B0551A", icon = "tabler-filled:shield", icon_color = "#FFFFFF", label = "Equipment", action = { game_keys = "f4" } },
+  { key = 4, color = "#AE4C1C", icon = "tabler-filled:sparkles", icon_color = "#FFFFFF", label = "Prayer", action = { game_keys = "f5" } },
+  { key = 5, color = "#B56615", icon = "tabler-filled:book", icon_color = "#FFFFFF", label = "Spellbook", action = { game_keys = "f6" } },
+  { key = 6, color = "#B35D18", icon = "tabler:backpack", icon_color = "#FFFFFF", label = "Inventory", action = { game_keys = "esc" } },
+  { key = 7, color = "#B0541B", icon = "settings", icon_color = "#FFFFFF", label = "Settings", action = { game_keys = "f10" } },
+  { key = 8, color = "#AD4A1D", icon = "tabler-filled:mood-happy", icon_color = "#FFFFFF", label = "Emotes", action = { game_keys = "f11" } },
+  { key = 9, color = "#AA401E", icon = "tabler-filled:map", icon_color = "#FFFFFF", label = "World map", action = { game_keys = "ctrl+m" } },
 ]

@@ -17,16 +17,16 @@ effect = "static"
 [[profiles.pages]]
 name = "Guild Wars 2"
 keys = [
-  { key = 0, icon = "tabler-filled:user", icon_color = "#EF9A9A", label = "Hero", action = { game_keys = "h" } },
-  { key = 1, icon = "tabler:backpack", icon_color = "#EF9A9A", label = "Inventory", action = { game_keys = "i" } },
-  { key = 2, icon = "tabler-filled:map", icon_color = "#EF9A9A", label = "Map", action = { game_keys = "m" } },
-  { key = 3, icon = "people", icon_color = "#EF9A9A", label = "Guild", action = { game_keys = "g" } },
-  { key = 4, icon = "tabler:users", icon_color = "#EF9A9A", label = "Party", action = { game_keys = "p" } },
-  { key = 5, icon = "tabler-filled:coin", icon_color = "#FFD54F", label = "Trading", action = { game_keys = "o" } },
-  { key = 6, icon = "tabler:address-book", icon_color = "#FFD54F", label = "Contacts", action = { game_keys = "y" } },
-  { key = 7, icon = "tabler:swords", icon_color = "#FFD54F", label = "WvW", action = { game_keys = "b" } },
-  { key = 8, icon = "tabler-filled:gift", icon_color = "#FFD54F", label = "Wizard's Vault", action = { game_keys = "shift+h" } },
-  { key = 9, icon = "tabler:horse", icon_color = "#FFD54F", label = "Mount", action = { game_keys = "x" } },
-  { key = 10, icon = "tabler:layout-off", icon_color = "#90CAF9", label = "Hide UI", action = { game_keys = "ctrl+shift+h" } },
-  { key = 11, icon = "tabler-filled:camera", icon_color = "#90CAF9", label = "Screenshot", action = { game_keys = "printscreen" } },
+  { key = 0, color = "#C4403A", icon = "tabler-filled:user", icon_color = "#FFFFFF", label = "Hero", action = { game_keys = "h" } },
+  { key = 1, color = "#C13A49", icon = "tabler:backpack", icon_color = "#FFFFFF", label = "Inventory", action = { game_keys = "i" } },
+  { key = 2, color = "#BC3656", icon = "tabler-filled:map", icon_color = "#FFFFFF", label = "Map", action = { game_keys = "m" } },
+  { key = 3, color = "#B63362", icon = "people", icon_color = "#FFFFFF", label = "Guild", action = { game_keys = "g" } },
+  { key = 4, color = "#AF326D", icon = "tabler:users", icon_color = "#FFFFFF", label = "Party", action = { game_keys = "p" } },
+  { key = 5, color = "#C03A4C", icon = "tabler-filled:coin", icon_color = "#FFFFFF", label = "Trading", action = { game_keys = "o" } },
+  { key = 6, color = "#BB3658", icon = "tabler:address-book", icon_color = "#FFFFFF", label = "Contacts", action = { game_keys = "y" } },
+  { key = 7, color = "#B53364", icon = "tabler:swords", icon_color = "#FFFFFF", label = "WvW", action = { game_keys = "b" } },
+  { key = 8, color = "#AE316F", icon = "tabler-filled:gift", icon_color = "#FFFFFF", label = "Vault", action = { game_keys = "shift+h" } },
+  { key = 9, color = "#A63179", icon = "tabler:horse", icon_color = "#FFFFFF", label = "Mount", action = { game_keys = "x" } },
+  { key = 10, color = "#BA355B", icon = "tabler:layout-off", icon_color = "#FFFFFF", label = "Hide UI", action = { game_keys = "ctrl+shift+h" } },
+  { key = 11, color = "#B43366", icon = "tabler-filled:camera", icon_color = "#FFFFFF", label = "Screenshot", action = { game_keys = "printscreen" } },
 ]

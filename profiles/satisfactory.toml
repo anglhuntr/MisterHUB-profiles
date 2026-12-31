@@ -17,16 +17,16 @@ effect = "static"
 [[profiles.pages]]
 name = "Satisfactory"
 keys = [
-  { key = 0, icon = "tabler:hammer", icon_color = "#FFCC80", label = "Build", action = { game_keys = "q" } },
-  { key = 1, icon = "delete", icon_color = "#FFCC80", label = "Dismantle", action = { game_keys = "f" } },
-  { key = 2, icon = "tabler:backpack", icon_color = "#FFCC80", label = "Inventory", action = { game_keys = "tab" } },
-  { key = 3, icon = "tabler-filled:book", icon_color = "#FFCC80", label = "Codex", action = { game_keys = "o" } },
-  { key = 4, icon = "tabler-filled:map", icon_color = "#FFCC80", label = "Map", action = { game_keys = "m" } },
-  { key = 5, icon = "search", icon_color = "#90CAF9", label = "Search", action = { game_keys = "n" } },
-  { key = 6, icon = "tabler-filled:radar", icon_color = "#90CAF9", label = "Scanner", action = { game_keys = "v" } },
-  { key = 7, icon = "tabler:brush", icon_color = "#90CAF9", label = "Customizer", action = { game_keys = "x" } },
-  { key = 8, icon = "tabler-filled:bulb", icon_color = "#90CAF9", label = "Flashlight", action = { game_keys = "b" } },
-  { key = 9, icon = "tabler-filled:mood-happy", icon_color = "#90CAF9", label = "Emotes", action = { game_keys = "t" } },
-  { key = 10, icon = "tabler-filled:message", icon_color = "#A5D6A7", label = "Chat", action = { game_keys = "enter" } },
-  { key = 11, icon = "tabler-filled:camera", icon_color = "#A5D6A7", label = "Photo mode", action = { game_keys = "p" } },
+  { key = 0, color = "#B55600", icon = "tabler:hammer", icon_color = "#FFFFFF", label = "Build", action = { game_keys = "q" } },
+  { key = 1, color = "#B54F02", icon = "delete", icon_color = "#FFFFFF", label = "Dismantle", action = { game_keys = "f" } },
+  { key = 2, color = "#B5481E", icon = "tabler:backpack", icon_color = "#FFFFFF", label = "Inventory", action = { game_keys = "tab" } },
+  { key = 3, color = "#B3422F", icon = "tabler-filled:book", icon_color = "#FFFFFF", label = "Codex", action = { game_keys = "o" } },
+  { key = 4, color = "#B03D3C", icon = "tabler-filled:map", icon_color = "#FFFFFF", label = "Map", action = { game_keys = "m" } },
+  { key = 5, color = "#B54D0A", icon = "search", icon_color = "#FFFFFF", label = "Search", action = { game_keys = "n" } },
+  { key = 6, color = "#B44722", icon = "tabler-filled:radar", icon_color = "#FFFFFF", label = "Scanner", action = { game_keys = "v" } },
+  { key = 7, color = "#B24131", icon = "tabler:brush", icon_color = "#FFFFFF", label = "Customizer", action = { game_keys = "x" } },
+  { key = 8, color = "#AF3C3E", icon = "tabler-filled:bulb", icon_color = "#FFFFFF", label = "Flashlight", action = { game_keys = "b" } },
+  { key = 9, color = "#AB3749", icon = "tabler-filled:mood-happy", icon_color = "#FFFFFF", label = "Emotes", action = { game_keys = "t" } },
+  { key = 10, color = "#B44525", icon = "tabler-filled:message", icon_color = "#FFFFFF", label = "Chat", action = { game_keys = "enter" } },
+  { key = 11, color = "#B24034", icon = "tabler-filled:camera", icon_color = "#FFFFFF", label = "Photo", action = { game_keys = "p" } },
 ]

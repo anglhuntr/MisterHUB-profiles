@@ -17,29 +17,29 @@ effect = "static"
 [[profiles.pages]]
 name = "Code"
 keys = [
-  { key = 0, icon = "search", icon_color = "#B39DDB", label = "Go to all", action = { keys = "ctrl+t" } },
-  { key = 1, icon = "tabler:file-search", icon_color = "#B39DDB", label = "Find in files", action = { keys = "ctrl+shift+f" } },
-  { key = 2, icon = "tabler-filled:arrow-guide", icon_color = "#B39DDB", label = "Definition", action = { keys = "f12" } },
-  { key = 3, icon = "tabler:forms", icon_color = "#B39DDB", label = "Rename", action = { macro = [{ keys = "ctrl+r" }, { keys = "ctrl+r" }] } },
-  { key = 4, icon = "tabler:message-code", icon_color = "#B39DDB", label = "Comment", action = { keys = "ctrl+/" } },
-  { key = 5, icon = "tabler:align-left", icon_color = "#80CBC4", label = "Format", action = { macro = [{ keys = "ctrl+k" }, { keys = "ctrl+d" }] } },
-  { key = 6, icon = "tabler:hammer", icon_color = "#80CBC4", label = "Build", action = { keys = "ctrl+shift+b" } },
-  { key = 7, icon = "tabler-filled:sitemap", icon_color = "#80CBC4", label = "Solution", action = { keys = "ctrl+alt+l" } },
-  { key = 8, icon = "play", icon_color = "#80CBC4", label = "Run", action = { keys = "ctrl+f5" } },
-  { key = 9, icon = "tabler-filled:dots", icon_color = "#80CBC4", label = "Debug", action = { page = "next" } },
+  { key = 0, color = "#825BC1", icon = "search", icon_color = "#FFFFFF", label = "Go to all", action = { keys = "ctrl+t" } },
+  { key = 1, color = "#8955B7", icon = "tabler:file-search", icon_color = "#FFFFFF", label = "Find in files", action = { keys = "ctrl+shift+f" } },
+  { key = 2, color = "#8F4EAC", icon = "tabler-filled:arrow-guide", icon_color = "#FFFFFF", label = "Definition", action = { keys = "f12" } },
+  { key = 3, color = "#9448A0", icon = "tabler:forms", icon_color = "#FFFFFF", label = "Rename", action = { macro = [{ keys = "ctrl+r" }, { keys = "ctrl+r" }] } },
+  { key = 4, color = "#984294", icon = "tabler:message-code", icon_color = "#FFFFFF", label = "Comment", action = { keys = "ctrl+/" } },
+  { key = 5, color = "#8B53B5", icon = "tabler:align-left", icon_color = "#FFFFFF", label = "Format", action = { macro = [{ keys = "ctrl+k" }, { keys = "ctrl+d" }] } },
+  { key = 6, color = "#904DAA", icon = "tabler:hammer", icon_color = "#FFFFFF", label = "Build", action = { keys = "ctrl+shift+b" } },
+  { key = 7, color = "#95479E", icon = "tabler-filled:sitemap", icon_color = "#FFFFFF", label = "Solution", action = { keys = "ctrl+alt+l" } },
+  { key = 8, color = "#994191", icon = "play", icon_color = "#FFFFFF", label = "Run", action = { keys = "ctrl+f5" } },
+  { key = 9, color = "#9C3B84", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "Debug", action = { page = "next" } },
 ]
 
 [[profiles.pages]]
 name = "Debug"
 keys = [
-  { key = 0, icon = "tabler-filled:bug", icon_color = "#81C784", label = "Debug", action = { keys = "f5" } },
-  { key = 1, icon = "tabler-filled:circle-dot", icon_color = "#E57373", label = "Breakpoint", action = { keys = "f9" } },
-  { key = 2, icon = "tabler:arrow-forward", icon_color = "#B39DDB", label = "Step over", action = { keys = "f10" } },
-  { key = 3, icon = "tabler:arrow-down-right", icon_color = "#B39DDB", label = "Step into", action = { keys = "f11" } },
-  { key = 4, icon = "stop", icon_color = "#E57373", label = "Stop", action = { keys = "shift+f5" } },
-  { key = 5 },
-  { key = 6 },
-  { key = 7 },
-  { key = 8 },
-  { key = 9, icon = "undo", icon_color = "#80CBC4", label = "Back", action = { page = 1 } },
+  { key = 0, color = "#825BC1", icon = "tabler-filled:bug", icon_color = "#FFFFFF", label = "Debug", action = { keys = "f5" } },
+  { key = 1, color = "#8955B7", icon = "tabler-filled:circle-dot", icon_color = "#FFFFFF", label = "Breakpoint", action = { keys = "f9" } },
+  { key = 2, color = "#8F4EAC", icon = "tabler:arrow-forward", icon_color = "#FFFFFF", label = "Step over", action = { keys = "f10" } },
+  { key = 3, color = "#9448A0", icon = "tabler:arrow-down-right", icon_color = "#FFFFFF", label = "Step into", action = { keys = "f11" } },
+  { key = 4, color = "#984294", icon = "stop", icon_color = "#FFFFFF", label = "Stop", action = { keys = "shift+f5" } },
+  { key = 5, color = "#8B53B5", icon = "tabler:arrow-up-right", icon_color = "#FFFFFF", label = "Step out", action = { keys = "shift+f11" } },
+  { key = 6, color = "#904DAA", icon = "refresh", icon_color = "#FFFFFF", label = "Restart", action = { keys = "ctrl+shift+f5" } },
+  { key = 7, color = "#95479E", icon = "tabler-filled:eye", icon_color = "#FFFFFF", label = "QuickWatch", action = { keys = "shift+f9" } },
+  { key = 8, color = "#994191", icon = "forward", icon_color = "#FFFFFF", label = "To cursor", action = { keys = "ctrl+f10" } },
+  { key = 9, color = "#9C3B84", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
 ]

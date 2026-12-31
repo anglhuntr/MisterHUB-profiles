@@ -16,14 +16,14 @@ effect = "static"
 [[profiles.pages]]
 name = "Notion"
 keys = [
-  { key = 0, icon = "tabler-filled:file-plus", icon_color = "#E0E0E0", label = "New page", action = { keys = "ctrl+n" } },
-  { key = 1, icon = "search", icon_color = "#E0E0E0", label = "Search", action = { keys = "ctrl+p" } },
-  { key = 2, icon = "back", icon_color = "#E0E0E0", label = "Back", action = { keys = "ctrl+[" } },
-  { key = 3, icon = "forward", icon_color = "#E0E0E0", label = "Forward", action = { keys = "ctrl+]" } },
-  { key = 4, icon = "tabler-filled:link", icon_color = "#E0E0E0", label = "Copy link", action = { keys = "ctrl+l" } },
-  { key = 5, icon = "tabler:h-1", icon_color = "#FFB74D", label = "Heading 1", action = { keys = "ctrl+shift+1" } },
-  { key = 6, icon = "tabler:h-2", icon_color = "#FFB74D", label = "Heading 2", action = { keys = "ctrl+shift+2" } },
-  { key = 7, icon = "tabler-filled:square-check", icon_color = "#FFB74D", label = "To-do", action = { keys = "ctrl+shift+4" } },
-  { key = 8, icon = "code", icon_color = "#FFB74D", label = "Code", action = { keys = "ctrl+shift+8" } },
-  { key = 9, icon = "tabler:message-plus", icon_color = "#FFB74D", label = "Comment", action = { keys = "ctrl+shift+m" } },
+  { key = 0, color = "#565C6B", icon = "tabler-filled:file-plus", icon_color = "#FFFFFF", label = "New page", action = { keys = "ctrl+n" } },
+  { key = 1, color = "#505665", icon = "search", icon_color = "#FFFFFF", label = "Search", action = { keys = "ctrl+p" } },
+  { key = 2, color = "#4B505F", icon = "back", icon_color = "#FFFFFF", label = "Back", action = { keys = "ctrl+[" } },
+  { key = 3, color = "#454B59", icon = "forward", icon_color = "#FFFFFF", label = "Forward", action = { keys = "ctrl+]" } },
+  { key = 4, color = "#404553", icon = "tabler-filled:link", icon_color = "#FFFFFF", label = "Copy link", action = { keys = "ctrl+l" } },
+  { key = 5, color = "#4F5564", icon = "tabler:h-1", icon_color = "#FFFFFF", label = "Heading 1", action = { keys = "ctrl+shift+1" } },
+  { key = 6, color = "#4A4F5E", icon = "tabler:h-2", icon_color = "#FFFFFF", label = "Heading 2", action = { keys = "ctrl+shift+2" } },
+  { key = 7, color = "#444A58", icon = "tabler-filled:square-check", icon_color = "#FFFFFF", label = "To-do", action = { keys = "ctrl+shift+4" } },
+  { key = 8, color = "#3F4452", icon = "code", icon_color = "#FFFFFF", label = "Code", action = { keys = "ctrl+shift+8" } },
+  { key = 9, color = "#393E4D", icon = "tabler:message-plus", icon_color = "#FFFFFF", label = "Comment", action = { keys = "ctrl+shift+m" } },
 ]

@@ -21,20 +21,20 @@ name = "Browse"
 [[profiles.pages]]
 name = "Tools"
 keys = [
-  { key = 9, icon = "tabler-filled:dots", icon_color = "#FFB74D", label = "Edge", action = { page = "next" } },
+  { key = 9, color = "#1A6AA9", icon = "tabler-filled:dots", icon_color = "#FFFFFF", label = "Edge", action = { page = "next" } },
 ]
 
 [[profiles.pages]]
 name = "Edge"
 keys = [
-  { key = 0, icon = "tabler:speakerphone", icon_color = "#4DD0E1", label = "Read aloud", action = { keys = "ctrl+shift+u" } },
-  { key = 1, icon = "tabler-filled:book", icon_color = "#4DD0E1", label = "Reader", action = { keys = "f9" } },
-  { key = 2, icon = "tabler-filled:stack-2", icon_color = "#4DD0E1", label = "Collections", action = { keys = "ctrl+shift+y" } },
-  { key = 3, icon = "tabler-filled:layout-sidebar-right", icon_color = "#4DD0E1", label = "Side search", action = { keys = "ctrl+shift+e" } },
-  { key = 4, icon = "code", icon_color = "#4DD0E1", label = "Dev tools", action = { keys = "ctrl+shift+i" } },
-  { key = 5 },
-  { key = 6 },
-  { key = 7 },
-  { key = 8 },
-  { key = 9, icon = "undo", icon_color = "#FFB74D", label = "Back", action = { page = 1 } },
+  { key = 0, color = "#00879B", icon = "tabler:speakerphone", icon_color = "#FFFFFF", label = "Read aloud", action = { keys = "ctrl+shift+u" } },
+  { key = 1, color = "#00829F", icon = "tabler-filled:book", icon_color = "#FFFFFF", label = "Reader", action = { keys = "f9" } },
+  { key = 2, color = "#007DA4", icon = "tabler-filled:stack-2", icon_color = "#FFFFFF", label = "Collections", action = { keys = "ctrl+shift+y" } },
+  { key = 3, color = "#0077A7", icon = "tabler-filled:layout-sidebar-right", icon_color = "#FFFFFF", label = "Side search", action = { keys = "ctrl+shift+e" } },
+  { key = 4, color = "#0071A9", icon = "code", icon_color = "#FFFFFF", label = "Dev tools", action = { keys = "ctrl+shift+i" } },
+  { key = 5, color = "#0081A0", icon = "tabler-filled:copy", icon_color = "#FFFFFF", label = "Duplicate", action = { keys = "ctrl+shift+k" } },
+  { key = 6, color = "#007CA4", icon = "mute", icon_color = "#FFFFFF", label = "Mute tab", action = { keys = "ctrl+m" } },
+  { key = 7, color = "#0076A7", icon = "save", icon_color = "#FFFFFF", label = "Save page", action = { keys = "ctrl+s" } },
+  { key = 8, color = "#0070A9", show = "ram" },
+  { key = 9, color = "#1A6AA9", icon = "undo", icon_color = "#FFFFFF", label = "Back", action = { page = 1 } },
 ]

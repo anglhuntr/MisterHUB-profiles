@@ -16,16 +16,16 @@ effect = "static"
 [[profiles.pages]]
 name = "Cells"
 keys = [
-  { key = 0, icon = "tabler:sum", icon_color = "#81C784", label = "AutoSum", action = { keys = "alt+=" } },
-  { key = 1, icon = "tabler:math-function", icon_color = "#81C784", label = "Function", action = { keys = "shift+f3" } },
-  { key = 2, icon = "tabler:arrow-bar-to-down", icon_color = "#81C784", label = "Fill down", action = { keys = "ctrl+d" } },
-  { key = 3, icon = "tabler-filled:bolt", icon_color = "#81C784", label = "Flash Fill", action = { keys = "ctrl+e" } },
-  { key = 4, icon = "tabler:table-plus", icon_color = "#81C784", label = "Table", action = { keys = "ctrl+t" } },
-  { key = 5, icon = "tabler-filled:calendar", icon_color = "#FFE082", label = "Today", action = { keys = "ctrl+;" } },
-  { key = 6, icon = "tabler-filled:clock", icon_color = "#FFE082", label = "Now", action = { keys = "ctrl+shift+;" } },
-  { key = 7, icon = "tabler-filled:adjustments", icon_color = "#FFE082", label = "Format", action = { keys = "ctrl+1" } },
-  { key = 8, icon = "tabler:chart-bar", icon_color = "#FFE082", label = "Chart", action = { keys = "alt+f1" } },
-  { key = 9, icon = "refresh", icon_color = "#FFE082", label = "Calculate", action = { keys = "f9" } },
+  { key = 0, color = "#008C51", icon = "tabler:sum", icon_color = "#FFFFFF", label = "AutoSum", action = { keys = "alt+=" } },
+  { key = 1, color = "#008A5B", icon = "tabler:math-function", icon_color = "#FFFFFF", label = "Function", action = { keys = "shift+f3" } },
+  { key = 2, color = "#008865", icon = "tabler:arrow-bar-to-down", icon_color = "#FFFFFF", label = "Fill down", action = { keys = "ctrl+d" } },
+  { key = 3, color = "#00856F", icon = "tabler-filled:bolt", icon_color = "#FFFFFF", label = "Flash Fill", action = { keys = "ctrl+e" } },
+  { key = 4, color = "#008278", icon = "tabler:table-plus", icon_color = "#FFFFFF", label = "Table", action = { keys = "ctrl+t" } },
+  { key = 5, color = "#008A5D", icon = "tabler-filled:calendar", icon_color = "#FFFFFF", label = "Today", action = { keys = "ctrl+;" } },
+  { key = 6, color = "#008767", icon = "tabler-filled:clock", icon_color = "#FFFFFF", label = "Now", action = { keys = "ctrl+shift+;" } },
+  { key = 7, color = "#008571", icon = "tabler-filled:adjustments", icon_color = "#FFFFFF", label = "Format", action = { keys = "ctrl+1" } },
+  { key = 8, color = "#008179", icon = "tabler:chart-bar", icon_color = "#FFFFFF", label = "Chart", action = { keys = "alt+f1" } },
+  { key = 9, color = "#007D81", icon = "refresh", icon_color = "#FFFFFF", label = "Calculate", action = { keys = "f9" } },
 ]
 
 [profiles.dial]

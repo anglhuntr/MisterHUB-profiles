@@ -19,15 +19,15 @@ effect = "static"
 [[profiles.pages]]
 name = "Path of Exile"
 keys = [
-  { key = 0, icon = "tabler:backpack", icon_color = "#FFAB91", label = "Inventory", action = { game_keys = "i" } },
-  { key = 1, icon = "tabler-filled:affiliate", icon_color = "#FFAB91", label = "Passives", action = { game_keys = "p" } },
-  { key = 2, icon = "tabler-filled:user", icon_color = "#FFAB91", label = "Character", action = { game_keys = "c" } },
-  { key = 3, icon = "tabler-filled:sparkles", icon_color = "#FFAB91", label = "Skills", action = { game_keys = "g" } },
-  { key = 4, icon = "tabler-filled:world", icon_color = "#FFAB91", label = "Atlas", action = { game_keys = "ctrl+u" } },
-  { key = 5, icon = "tabler-filled:map", icon_color = "#FFD54F", label = "Map overlay", action = { game_keys = "tab" } },
-  { key = 6, icon = "tabler:switch-horizontal", icon_color = "#FFD54F", label = "Swap weapon", action = { game_keys = "x" } },
-  { key = 7, icon = "people", icon_color = "#FFD54F", label = "Social", action = { game_keys = "j" } },
-  { key = 8, icon = "settings", icon_color = "#FFD54F", label = "Options", action = { game_keys = "o" } },
-  { key = 9, icon = "tabler-filled:camera", icon_color = "#FFD54F", label = "Screenshot", action = { game_keys = "f8" } },
-  { key = 10, icon = "tabler:chart-bar", icon_color = "#B0BEC5", label = "Stats", action = { game_keys = "f1" } },
+  { key = 0, color = "#C34322", icon = "tabler:backpack", icon_color = "#FFFFFF", label = "Inventory", action = { game_keys = "i" } },
+  { key = 1, color = "#C13D34", icon = "tabler-filled:affiliate", icon_color = "#FFFFFF", label = "Passives", action = { game_keys = "p" } },
+  { key = 2, color = "#BE3743", icon = "tabler-filled:user", icon_color = "#FFFFFF", label = "Character", action = { game_keys = "c" } },
+  { key = 3, color = "#B93350", icon = "tabler-filled:sparkles", icon_color = "#FFFFFF", label = "Skills", action = { game_keys = "g" } },
+  { key = 4, color = "#B3305D", icon = "tabler-filled:world", icon_color = "#FFFFFF", label = "Atlas", action = { game_keys = "ctrl+u" } },
+  { key = 5, color = "#C03C38", icon = "tabler-filled:map", icon_color = "#FFFFFF", label = "Overlay", action = { game_keys = "tab" } },
+  { key = 6, color = "#BD3746", icon = "tabler:switch-horizontal", icon_color = "#FFFFFF", label = "Swap", action = { game_keys = "x" } },
+  { key = 7, color = "#B83253", icon = "people", icon_color = "#FFFFFF", label = "Social", action = { game_keys = "j" } },
+  { key = 8, color = "#B22F5F", icon = "settings", icon_color = "#FFFFFF", label = "Options", action = { game_keys = "o" } },
+  { key = 9, color = "#AC2E6A", icon = "tabler-filled:camera", icon_color = "#FFFFFF", label = "Screenshot", action = { game_keys = "f8" } },
+  { key = 10, color = "#BC3649", icon = "tabler:chart-bar", icon_color = "#FFFFFF", label = "Stats", action = { game_keys = "f1" } },
 ]
